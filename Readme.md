@@ -6,9 +6,9 @@ Introduction
 
 This application contains the following components:
 
-- Whois Query
--- command line query
--- full text search
+* Whois Query
+** command line query
+** full text search
 
 - Whois Update
 
