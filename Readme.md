@@ -1,6 +1,8 @@
+## Introduction
+
 Introduction
 
-Components
+## Components
 
 This application contains the following components:
 
@@ -34,5 +36,6 @@ This application contains the following components:
 - One Shot
 -- utility classes which are run once (e.g. to apply a data fix), under whois-oneshot component.
 
-Getting Started
+## Getting Started
+
 - please refer to the Getting Started guide here: * [Getting Started](https://github.com/RIPE-NCC/whois/wiki/Getting-Started)
