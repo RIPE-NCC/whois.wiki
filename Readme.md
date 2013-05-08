@@ -37,11 +37,11 @@ This application contains the following components:
 
 
 * Tests
- * unit tests: written in Java, under src/test/java within each component.
-    * * These tests are run by default during a normal build (mvn clean install).
- * integration tests: functional tests, written in Java, within each component.
+ - unit tests: written in Java, under src/test/java within each component.
+    * These tests are run by default during a normal build (mvn clean install).
+ - integration tests: functional tests, written in Java, within each component.
     * These tests are run by Maven using the command: mvn clean install -Pall
- * End to end tests: functional tests, written in Groovy, under whois-endtoend.
+ - End to end tests: functional tests, written in Groovy, under whois-endtoend.
     * These tests are run by Maven using the command: mvn clean install -Pendtoend
 
 * One Shot
