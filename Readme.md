@@ -38,4 +38,4 @@ This application contains the following components:
 
 ## Getting Started
 
-- please refer to the Getting Started guide here: * [Getting Started](https://github.com/RIPE-NCC/whois/wiki/Getting-Started)
+- please refer to the [Getting Started](https://github.com/RIPE-NCC/whois/wiki/Getting-Started) page.
