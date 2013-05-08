@@ -1,1 +1,1 @@
-Welcome to the whois wiki!
+* [Getting Started](https://github.com/RIPE-NCC/whois/wiki/Getting-Started)
