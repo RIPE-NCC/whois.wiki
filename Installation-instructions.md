@@ -5,6 +5,7 @@
 * mysql setup (for more instructions, see [Getting Started](https://github.com/RIPE-NCC/whois/wiki/Getting-Started)
 * snmp.acl set up (if snmp monitoring needed)
 * hazelcast.xml present (if non default hazelcast config needed)
+* log4j.xml set up (if specific logging is needed)
 * properties present and adjusted
 * var directory created
 
@@ -12,11 +13,15 @@
 
 If everything is set up correctly, your whois root directory looks like this:
 
-> drwxr-xr-x.  3 dbase database 4096 May  8 14:48 .
-> drwxr-x--x. 12 dbase database 4096 May  7 10:43 ..
-> -rw-------.  1 dbase database 9162 Apr  4 12:57 hazelcast.xml
-> lrwxrwxrwx.  1 dbase database   31 Apr  5 11:40 log4j.xml -> ../whois-common/log4j-whois.xml
-> -rw-r--r--.  1 dbase database 5715 Apr 26 11:20 properties
-> lrwxrwxrwx.  1 dbase database   24 Apr  5 11:41 snmp.acl -> ../whois-common/snmp.acl
-> drwxr-xr-x.  4 dbase database 4096 Apr  4 13:01 var
-> lrwxrwxrwx.  1 dbase database   25 Apr  5 11:41 whois.jar -> ../whois-common/whois.jar
+<pre>
+-rw-------. 1     9162 Apr  4 12:57 hazelcast.xml
+-rw-------. 1     4139 Apr 16 12:30 log4j.xml
+-rw-r--r--. 1     5715 Apr 26 11:20 properties
+-rw-------. 1       94 Aug  2  2012 snmp.acl
+drwxr-xr-x. 4     4096 Apr  4 13:01 var
+-rw-r--r--. 1 31206796 Apr 16 14:18 whois.jar
+</pre>
+
+# Init script
+
+You can find an init script example in the repository, called `whois.init`.
