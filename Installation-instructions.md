@@ -1,14 +1,14 @@
 # Requirements
-* your own whois.jar, compiled from source
-* role user to run whois-server (by default, dbase)
+* your own `whois.jar`, compiled from source
+* role user to run whois-server (by default, `dbase`)
 * whois root directory, owned by role user
 * mysql set up (for more instructions, see [Getting Started](https://github.com/RIPE-NCC/whois/wiki/Getting-Started)
-* snmp.acl set up (if snmp monitoring needed)
-* hazelcast.xml present (if non default hazelcast config needed)
-* log4j.xml set up
-* properties set up
-* logrotate.conf set up
-* var directory created
+* `snmp.acl` set up (if snmp monitoring needed)
+* `hazelcast.xml` present (if non default hazelcast config needed)
+* `log4j.xml` set up
+* `properties` set up
+* `logrotate.conf` set up
+* `var` directory created
 
 # Directory layout
 
