@@ -25,3 +25,4 @@ drwxr-xr-x. 4     4096 Apr  4 13:01 var
 # Init script
 
 You can find an init script example in the repository, called `whois.init`.
+The init script relies on inetnum 0/0 being present in the database, or it will give an error on startup.
