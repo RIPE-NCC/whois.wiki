@@ -31,6 +31,6 @@ The init script requires the following unix utilities:
 * `logrotate`
 * `pgrep`
 * `/usr/lib/sendmail`-compatible mailer, like exim
-* JMXTerm to access JMX console (jmxterm-1.0-alpha-4-uber.jar)
+* JMXTerm to access JMX console (`jmxterm-1.0-alpha-4-uber.jar`)
 
 
