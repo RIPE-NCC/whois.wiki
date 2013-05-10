@@ -17,6 +17,7 @@ If everything is set up correctly, your whois root directory looks like this:
 <pre>
 -rw-------. 1     9162 Apr  4 12:57 hazelcast.xml
 -rw-------. 1     4139 Apr 16 12:30 log4j.xml
+-rw-------. 1      381 Apr 16 12:30 logrotate.conf
 -rw-r--r--. 1     5715 Apr 26 11:20 properties
 -rw-------. 1       94 Aug  2  2012 snmp.acl
 drwxr-xr-x. 4     4096 Apr  4 13:01 var
