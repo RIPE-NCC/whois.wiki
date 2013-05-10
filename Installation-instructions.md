@@ -7,6 +7,7 @@
 * hazelcast.xml present (if non default hazelcast config needed)
 * log4j.xml set up
 * properties set up
+* logrotate.conf set up
 * var directory created
 
 # Directory layout
@@ -26,3 +27,10 @@ drwxr-xr-x. 4     4096 Apr  4 13:01 var
 
 You can find an init script example in the repository, called `whois.init`.
 The init script relies on inetnum 0/0 being present in the database, or it will give an error on startup.
+The init script requires the following unix utilities:
+* `logrotate`
+* `pgrep`
+* `/usr/lib/sendmail`-compatible mailer, like exim
+* JMXTerm to access JMX console (jmxterm-1.0-alpha-4-uber.jar)
+
+
