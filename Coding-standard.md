@@ -7,5 +7,6 @@ In general, we follow the standard Java Coding Standard: [Code Conventions for t
 * Use braces in all conditional logic, even one-liners. (use K&R indent style).
 * Don't embed tab characters, expand tabs to 4 spaces.
 
-
+### 3rd Party Libraries
+* Use Guava to create Maps, Lists and Sets (Maps.newHashMap(), Lists.newArrayList(), Sets.newHashSet()).
 
