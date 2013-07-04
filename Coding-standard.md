@@ -1,6 +1,9 @@
-In general, we follow the standard Java Coding Standard, defined here:
+In general, we follow the standard Java Coding Standard: [Code Conventions for the Java Programming Language](http://www.oracle.com/technetwork/java/codeconv-138413.html), with the following exceptions.
 
-[Code Conventions for the Java Programming Language](http://www.oracle.com/technetwork/java/codeconv-138413.html)
+# Code Format
+* Wrap long lines where it makes sense (at a method call), with a maximum length of 120 characters or so.
+* Don't include unnecessary comments, code should be self-documenting.
+* Use readable variable names, which are descriptive of the purpose.
 
-With the following exceptions.
+
 
