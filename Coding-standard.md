@@ -4,6 +4,8 @@ In general, we follow the standard Java Coding Standard: [Code Conventions for t
 * Wrap long lines where it makes sense (at a method call), with a maximum length of 120 characters or so.
 * Don't include unnecessary comments, code should be self-documenting.
 * Use readable variable names, which are descriptive of the purpose.
+* Use braces in all conditional logic, even one-liners. (use K&R indent style).
+* Don't embed tab characters, expand tabs to 4 spaces.
 
 
 
