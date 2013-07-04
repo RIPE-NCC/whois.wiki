@@ -10,6 +10,8 @@ In general, we follow the standard Java Coding Standard: [Code Conventions for t
 
 ### 3rd Party Libraries
 * Use Guava to create Maps, Lists and Sets (Maps.newHashMap(), Lists.newArrayList(), Sets.newHashSet()).
+* Use Apache Commons for:
+** Validate - to validate parameter values (isNull, isTrue, etc.)
 
 ### File Naming Conventions
 * Unit Test classes are named <Component>Test.java, located under src/test/java.
