@@ -19,13 +19,13 @@ export JAVA_HOME=/Library/Java/JavaVirtualMachines/1.6.0_33-b03-424.jdk/Contents
 
 ## Maven
 * Download and install Maven 3 (http://maven.apache.org)
-* Update init script
-
+* Update init script:
 ```bash
 # Maven
 function mci() { mvn clean install "$@" ;}
 export MAVEN_OPTS=-Xmx1024m
 ````
+* In the shell, 'mci' can be used instead of typing 'mvn clean install'
 
 ### Configure a mirror close to your location
 If you have access to the ripe repository, update your maven settings in `~/.m2/settings.xml`
@@ -127,21 +127,23 @@ sudo chown YOUR_USERNAME /export
 ```bash
 git clone git@github.com:RIPE-NCC/whois.git
 cd whois
-mci
+mvn clean install
 ````
 
 ## Goals
 
 There are multiple goals for different types of tests
 
-* unit tests: `mci`
-* integration tests: `mci -Pintegration`
-* unit + integration tests: `mci -Pall`
-* functional tests: `mci -Pendtoend`
+* unit tests: `mvn clean install`
+* integration tests: `mvn clean install -Pintegration`
+* unit + integration tests: `mvn clean install -Pall`
+* functional tests: `mvn clean install -Pendtoend`
 
 ## Release
 
-To make a release use `mci -Prelease`
+To make a release use `mvn clean install -Prelease`
+
+The release jar will be created in whois-db/target/whois-db-<pom-xml-version>.jar
 
 # Configuring your IDE
 
@@ -153,5 +155,5 @@ To make a release use `mci -Prelease`
 If there are compilation errors, make sure to perform a maven build first, since it will generate required sources:
 
 ```bash
-mci
+mvn clean install
 ````
