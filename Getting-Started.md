@@ -143,7 +143,7 @@ There are multiple goals for different types of tests
 
 To make a release use `mvn clean install -Prelease`
 
-The release jar will be created in ```whois-db/target/whois-db-<pom-xml-version>.jar````
+The release jar will be created in `whois-db/target/whois-db-<pom-xml-version>.jar`
 
 # Configuring your IDE
 
