@@ -20,13 +20,11 @@ export JAVA_HOME=/Library/Java/JavaVirtualMachines/1.6.0_33-b03-424.jdk/Contents
 ## Maven
 * Download and install Maven 3 (http://maven.apache.org)
 * Update init script:
-
 ```bash
 # Maven
 function mci() { mvn clean install "$@" ;}
 export MAVEN_OPTS=-Xmx1024m
 ````
-
  * In the shell, 'mci' can be used instead of typing 'mvn clean install'
  * Maven needs more memory by default to complete the build.
 
