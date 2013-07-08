@@ -26,6 +26,7 @@ function mci() { mvn clean install "$@" ;}
 export MAVEN_OPTS=-Xmx1024m
 ````
  * In the shell, 'mci' can be used instead of typing 'mvn clean install'
+ * Maven needs more memory by default to complete the build.
 
 ### Configure a mirror close to your location
 If you have access to the ripe repository, update your maven settings in `~/.m2/settings.xml`
