@@ -25,7 +25,7 @@ export JAVA_HOME=/Library/Java/JavaVirtualMachines/1.6.0_33-b03-424.jdk/Contents
 function mci() { mvn clean install "$@" ;}
 export MAVEN_OPTS=-Xmx1024m
 ````
-** In the shell, 'mci' can be used instead of typing 'mvn clean install'
+ * In the shell, 'mci' can be used instead of typing 'mvn clean install'
 
 ### Configure a mirror close to your location
 If you have access to the ripe repository, update your maven settings in `~/.m2/settings.xml`
