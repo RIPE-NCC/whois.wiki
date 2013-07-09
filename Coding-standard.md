@@ -1,12 +1,15 @@
-In general, we follow the standard Java Coding Standard: [Code Conventions for the Java Programming Language](http://www.oracle.com/technetwork/java/codeconv-138413.html), with the following exceptions.
+In general, we follow the standard Java Coding Standard: [Code Conventions for the Java Programming Language](http://www.oracle.com/technetwork/java/codeconv-138413.html), with the following additions.
 
 ### Code Format
-* Use modern IDE (import organisation, variable expansion, code generation features are essential)
-* Wrap long lines where it makes sense (at a method call). Disable automatic line wrapping in IDE; break it where you think it improves readability.
-* Don't include unnecessary comments, code should be self-documenting.
-* Use readable variable names, which are descriptive of the purpose.
+* Use modern IDE (import organisation, variable expansion, code generation features are essential). IntelliJ is recommended.
+* Wrap long lines where it makes sense. Disable automatic line wrapping in IDE; break it where you think it improves readability.
+* Don't include unnecessary comments, code should be self-documenting. Remember: comments have to be maintained too, but they are not covered by tests.
+* Use readable variable names, which are descriptive of the purpose. Rely on variable name completion of your IDE.
 * Don't embed tab characters, expand tabs to 4 spaces. No extra/trailing whitespace.
 * When in doubt, look at existing code & follow conventions.
+
+### Commits
+* You spend hours, days before making a commit. Do spend that 30 seconds to break it into meaningful parts (e.g. using git gui), and add good explanation as a commit message. Focus on why, not the how. Add warnings where you find necessary (e.g. 'will have to apply sql patch before deployment').
 
 ### File Naming Conventions
 * Unit Test classes are named `<Component>Test.java`, located under src/test/java.
