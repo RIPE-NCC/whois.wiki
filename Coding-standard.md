@@ -9,7 +9,9 @@ In general, we follow the standard Java Coding Standard: [Code Conventions for t
 * When in doubt, look at existing code & follow conventions.
 
 ### Commits
-* You spend hours, days before making a commit. Do spend that 30 seconds to break it into meaningful parts (e.g. using git gui), and add good explanation as a commit message. Focus on why, not the how. Add warnings where you find necessary (e.g. 'will have to apply sql patch before deployment').
+* You spend hours, days before making a commit. Do spend that 30 seconds to break it into meaningful parts (e.g. using git gui).
+* Add good explanation as a commit message. Focus on why, not the how.
+* Add warnings where you find necessary (e.g. 'will have to apply sql patch before deployment').
 
 ### File Naming Conventions
 * Unit Test classes are named `<Component>Test.java`, located under src/test/java.
