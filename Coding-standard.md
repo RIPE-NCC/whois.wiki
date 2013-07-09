@@ -10,6 +10,7 @@ In general, we follow the standard Java Coding Standard: [Code Conventions for t
 
 ### Commits
 * You spend hours, days before making a commit. Do spend that 30 seconds to break it into meaningful parts (e.g. using git gui).
+* Commit cosmetic changes separately (e.g. as 'reformatted code') to make code review easier.
 * Add good explanation as a commit message. Focus on why, not the how.
 * Add warnings where you find necessary (e.g. 'will have to apply sql patch before deployment').
 
