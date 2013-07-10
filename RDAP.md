@@ -1,5 +1,8 @@
 _This page is for documenting what we have implemented, and what we haven't._
 
+General:
+* remarks - will be populated only by the rpsl attibute _descr_. 
+
 For the IP object type:
 * parentHandle - on hold, will be implemented at a later stage.
 * links, rel=up - also on hold, will be implemented at the same time as parentHandle.
