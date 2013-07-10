@@ -2,6 +2,7 @@ _This page is for documenting what we have implemented, and what we haven't._
 
 General:
 * remarks - will be populated only by the rpsl attibute _descr_. 
+* events - will be populated only by the result from --list-versions. Hence EventActor will always be empty.
 
 For the IP object type:
 * parentHandle - on hold, will be implemented at a later stage.
