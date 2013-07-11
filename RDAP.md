@@ -3,7 +3,7 @@ _This page is for documenting what we have implemented, and what we haven't._
 General:
 * remarks - will be populated only by the rpsl attibute _descr_. 
 * events - will be populated only by the result from --list-versions. Hence EventActor will always be empty. EventActions _transfer_ and _expiration_ currently not used.
-* entities as part of major object type will only return the abuse contact (if found).
+* entities as part of major object type will only return the abuse contact (if found). Abuse contacts will only be looked for if the major object is ip or autnum.
 
 For the IP object type:
 * parentHandle - on hold, will be implemented at a later stage.
