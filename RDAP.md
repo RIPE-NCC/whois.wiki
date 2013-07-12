@@ -14,7 +14,7 @@ _This page is for documenting what we have implemented, and what we haven't._
 
 General:
 * remarks - will be populated only by the rpsl attibute _descr_. 
-* events - will be populated only by the result from --list-versions. Hence EventActor will always be empty. EventActions _transfer_ and _expiration_ currently not used.
+* events - will be populated only by timestamp from the last table. Hence EventActor will always be empty. EventActions _transfer_ and _expiration_ currently not used.
 * entities as part of major object type will only return the abuse contact (if found). Abuse contacts will only be looked for if the major object is ip or autnum.
 
 For the IP object type:
@@ -28,4 +28,4 @@ For the Autnum object type:
 
 
 For the Entity object type:
-* rpsl query looks for a person or role object.
+* rpsl query looks for a person, role or organisation object.
