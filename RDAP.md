@@ -2,7 +2,13 @@ _This page is for documenting what we have implemented, and what we haven't._
 
 ### Status
 
-
+| Feature        | Status        |
+| -------------- |:-------------:|
+| Domains        |               |
+| Nameservers    |               |
+| Entities       |               |
+| IP             |               |
+| AS Numbers     |               |
 
 ### In Progress
 
