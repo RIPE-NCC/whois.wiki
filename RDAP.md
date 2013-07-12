@@ -24,7 +24,7 @@ For the IP object type:
 
 For the Autnum object type:
 * return 404 when no exact match is found.
-* as-block is not to be used for this object type, start and end addresses will not be set (will be zero).
+* as-block is not to be used for this object type, start and end addresses will be set to zero.
 
 
 For the Entity object type:
