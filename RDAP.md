@@ -4,8 +4,8 @@ _This page is for documenting what we have implemented, and what we haven't._
 
 | Feature        | Status        |
 | -------------- |:-------------:|
-| Domains        |               |
-| Nameservers    |               |
+| Domains        |  unicodeName, variants, publicIds and status left out for now |
+| Nameservers    |  Done (always returns 404) |
 | Entities       |               |
 | IP             |               |
 | AS Numbers     |               |
