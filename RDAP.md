@@ -7,7 +7,7 @@ _This page is for documenting what we have implemented, and what we haven't._
 | Domains        |  unicodeName, variants, publicIds and status left out for now |
 | Nameservers    |  Done (always returns 404) |
 | Entities       |  roles, publicIds, asEventActor and status left out for now |
-| IP             |               |
+| IP             |  parentHandle left out, see below             |
 | AS Numbers     |               |
 
 ### In Progress
