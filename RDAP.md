@@ -13,7 +13,6 @@ _This page is for documenting what we have implemented, and what we haven't._
 | Redirections   |               |
 | Error responses|               |
 
-
 ### In Progress
 
 General:
@@ -33,3 +32,7 @@ For the Autnum object type:
 
 For the Entity object type:
 * rpsl query looks for a person, role or organisation object.
+
+### Open Questions
+
+* Search support for reverse domains?
