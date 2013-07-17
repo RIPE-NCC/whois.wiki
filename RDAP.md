@@ -40,3 +40,21 @@ For the Entity object type:
 * How will search support for reverse domains be specified? Discussion at the moment is around forward domains.
 * Which format should be used for the lang property? The draft-json-response-04 document mentions a language identifier as described by [RFC5646], but this appears to allow either 2 or 3 letter language codes.
 
+### Conformance
+
+This section describes the implementations conformance with the draft RFC documents.
+
+|dog | bird | cat
+----|------|----
+foo | foo  | foo
+bar | bar  ||
+baz | baz  | baz
+
+
+
+Header 1 | Header  2| Header 2 |
+ ------------ | :-----------: | -----------: |
+Content 1      |          *Spanning Cell*        ||
+Content  2     |   **Cell Bold**    |         Cell |
+New section   |     More      |         Data |
+And more      |            And more          
