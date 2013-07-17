@@ -35,4 +35,4 @@ For the Entity object type:
 
 ### Open Questions
 
-* Search support for reverse domains?
+* How will search support for reverse domains be specified? Discussion at the moment is around FQDN.
