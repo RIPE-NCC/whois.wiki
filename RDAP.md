@@ -8,7 +8,7 @@ _This page is for documenting what we have implemented, and what we haven't._
 | Nameservers    |  Done (always returns 404) |
 | Entities       |  roles, publicIds, asEventActor and status left out for now |
 | IP             |  parentHandle left out, see below             |
-| AS Numbers     |               |
+| AS Numbers     |  startAutnum and endAutnum not set on purpose, status and country left out for now |
 
 ### In Progress
 
@@ -24,7 +24,7 @@ For the IP object type:
 
 For the Autnum object type:
 * return 404 when no exact match is found.
-* as-block is not to be used for this object type, start and end addresses will be set to zero.
+* as-block is not to be used for this object type, start and end addresses will not be set at all.
 
 
 For the Entity object type:
