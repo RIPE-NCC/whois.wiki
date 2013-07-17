@@ -9,7 +9,6 @@ _This page is for documenting what we have implemented, and what we haven't._
 | Entities       |  roles, publicIds, asEventActor and status left out |
 | IP             |  parentHandle, see below and status left out |
 | AS Numbers     |  startAutnum and endAutnum not set on purpose, status and country left out |
-|                |               |
 | Redirections   |               |
 | Error responses|               |
 
@@ -44,17 +43,21 @@ For the Entity object type:
 
 This section describes the implementations conformance with the draft RFC documents.
 
-|dog | bird | cat
-----|------|----
-foo | foo  | foo
-bar | bar  ||
-baz | baz  | baz
+#### draft-ietf-weirds-json-response-04
 
+| Section | Implementation                                    |
+| :-----: | :------------------------------------------------ |
+| **6**   | **Object Classes**                                |
+| **6.1** | **The Entity Object Class**                       |
+| **6.2** | **The Nameserver Object Class**                   |
+| **6.3** | **The Domain Object Class**                       |
+| **6.4** | **The IP Network Object Class**                   |
+| **6.5** | **Autonomous System Number Entity Object Class**  |
 
+#### draft-ietf-weirds-using-http-07
 
-Header 1 | Header  2| Header 2 |
- ------------ | :-----------: | -----------: |
-Content 1      |          *Spanning Cell*        ||
-Content  2     |   **Cell Bold**    |         Cell |
-New section   |     More      |         Data |
-And more      |            And more          
+| Section | Implementation                                    |
+| :-----: | :------------------------------------------------ |
+| **4.1**   | **Accept Header**                                |
+| | Previous reference to application/rdap+json has been removed, we support this content-type in the Accept request header, and will return it in the Content-type response header (if specified in the request). We also support the application/json content type.|
+
