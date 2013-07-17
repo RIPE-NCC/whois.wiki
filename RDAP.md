@@ -12,6 +12,7 @@ _This page is for documenting what we have implemented, and what we haven't._
 |                |               |
 | Redirections   |               |
 | Error responses|               |
+| Language (RFC5646)|               |
 
 ### In Progress
 
