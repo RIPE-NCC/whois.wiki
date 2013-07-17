@@ -60,4 +60,5 @@ This section describes the implementations conformance with the draft RFC docume
 | :-----: | :------------------------------------------------ |
 | **4.1**   | **Accept Header**                                |
 | | Previous reference to application/rdap+json has been removed, we support this content-type in the Accept request header, and will return it in the Content-type response header (if specified in the request). We also support the application/json content type.|
+| **5.3** | We need to return 404 Not Found if no object found, rather than bad request. |
 
