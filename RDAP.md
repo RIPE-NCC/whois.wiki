@@ -9,6 +9,10 @@ _This page is for documenting what we have implemented, and what we haven't._
 | Entities       |  roles, publicIds, asEventActor and status left out for now |
 | IP             |  parentHandle left out, see below             |
 | AS Numbers     |  startAutnum and endAutnum not set on purpose, status and country left out for now |
+|                |               |
+| Redirections   |               |
+| Error responses|               |
+
 
 ### In Progress
 
