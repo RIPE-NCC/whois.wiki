@@ -4,11 +4,11 @@ _This page is for documenting what we have implemented, and what we haven't._
 
 | Feature        | Status        |
 | -------------- |:-------------:|
-| Domains        |  unicodeName, variants, publicIds and status left out for now |
+| Domains        |  unicodeName, variants, publicIds and status left out |
 | Nameservers    |  Done (always returns 404) |
-| Entities       |  roles, publicIds, asEventActor and status left out for now |
-| IP             |  parentHandle left out, see below             |
-| AS Numbers     |  startAutnum and endAutnum not set on purpose, status and country left out for now |
+| Entities       |  roles, publicIds, asEventActor and status left out |
+| IP             |  parentHandle, see below and status left out |
+| AS Numbers     |  startAutnum and endAutnum not set on purpose, status and country left out |
 |                |               |
 | Redirections   |               |
 | Error responses|               |
