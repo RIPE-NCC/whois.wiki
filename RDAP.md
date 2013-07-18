@@ -8,7 +8,7 @@ _This page is for documenting what we have implemented, and what we haven't._
 | Nameservers    |  Done (always returns 404) |
 | Entities       |  |
 | IP             |  |
-| AS Numbers     |  startAutnum and endAutnum not set on purpose, status and country left out |
+| AS Numbers     |  |
 | Redirections   |               |
 | Error responses|               |
 
@@ -63,7 +63,10 @@ This section describes the implementations conformance with the draft RFC docume
 | **6.2** | **The Nameserver Object Class**                   |
 | **6.3** | **The Domain Object Class** unicodeName, variants and publicIds left out |                  
 | **6.4** | **The IP Network Object Class** "type" is set to value of status attribute. For parentHandle, see above  |
-| **6.5** | **Autonomous System Number Entity Object Class**  TODO: "type" is hardcoded to "DIRECT ALLOCATION", should this field be set? TODO: whois-formatted response (including comments) to autnum request with invalid key ("/rdap/autnum/AS123") |
+| **6.5** | **Autonomous System Number Entity Object Class**  
+* TODO: "type" is hardcoded to "DIRECT ALLOCATION", should this field be set? 
+* TODO: whois-formatted response (including comments) to autnum request with invalid key ("/rdap/autnum/AS123")  
+* startAutnum and endAutnum, see above, country left out |
 | **9**   | **IANA Considerations** |
 | **9.1** | **Status:** Not currently used. |
 | **9.2** | **Event Actions** |
