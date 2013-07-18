@@ -50,6 +50,9 @@ This section describes the implementations conformance with the draft RFC docume
 | Section | Implementation                                    |
 | :-----: | :------------------------------------------------ |
 | **5.1** | **RDAP Conformance:** returns "rdap_level_0" with no custom extensions. |
+| **5.2** | **Links:** returns links. TODO: ip parent link. TODO: notices rel and href empty values. TODO: ip self value and href values. |
+| **5.3** | **Notices:** returns notices. TODO: empty title and description. TODO: need to have a self link in notices? TODO: no terms of use under notices. |
+| **5.3** | **Remarks:** populated from descr attributes in aut-num, inetnum, inet6num, organisation objects. TODO: use remarks attribute in person and role objects (currently empty). TODO: use descr attribute in domain objects. |
 | **6**   | **Object Classes**                                |
 | **6.1** | **The Entity Object Class**                       |
 | **6.2** | **The Nameserver Object Class**                   |
@@ -62,7 +65,7 @@ This section describes the implementations conformance with the draft RFC docume
 | Section | Implementation                                    |
 | :-----: | :------------------------------------------------ |
 | **4.1**   | **Accept Header**: Previous reference to application/rdap+json has been removed, we support this content-type in the Accept request header, and will return it in the Content-type response header (if specified in the request). We also support the application/json content type.|
-| **5.3** | We need to return 404 Not Found if no object found, rather than bad request. |
-| **5.4** | We need to test that 400 response code is returned on malformed queries |
+| **5.3** | TODO: We need to return 404 Not Found if no object found, rather than bad request. |
+| **5.4** | TODO: We need to test that 400 response code is returned on malformed queries |
 
 
