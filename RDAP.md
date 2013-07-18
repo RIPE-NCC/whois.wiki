@@ -62,7 +62,7 @@ This section describes the implementations conformance with the draft RFC docume
 | **6.2** | **The Nameserver Object Class**                   |
 | **6.3** | **The Domain Object Class**                       |
 | **6.4** | **The IP Network Object Class** "type" is set to value of status attribute. |
-| **6.5** | **Autonomous System Number Entity Object Class**  TODO: "type" is hardcoded to "DIRECT ALLOCATION", should this field be set? |
+| **6.5** | **Autonomous System Number Entity Object Class**  TODO: "type" is hardcoded to "DIRECT ALLOCATION", should this field be set? TODO: whois-formatted response (including comments) to autnum request with invalid key ("/rdap/autnum/AS123") |
 
 #### draft-ietf-weirds-using-http-07
 
