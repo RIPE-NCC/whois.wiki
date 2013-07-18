@@ -55,7 +55,7 @@ This section describes the implementations conformance with the draft RFC docume
 | **5.3** | **Remarks:** populated from descr attributes in aut-num, inetnum, inet6num, organisation objects. TODO: use remarks attribute in person and role objects (currently empty). TODO: use descr attribute in domain objects. |
 | **5.4** | **Language:** populated from language: attribute in inetnum, inet6num objects. TODO: need to support multiple attributes. TODO: need to support language attribute in organisation. |
 | **5.5** | **Event:** return a single event with last updated date from database (not read from the object itself). TODO: eventActor for last updated date is empty. |
-| **5.6** | **Status:** TODO: not currently set (list of values in section 9.1.) |
+| **5.6** | **Status:** Not currently set |
 | **5.7** | **Port 43:** set for entities (person, role, organisation) and domain. TODO: not set for inetnum or inet6num or autnum. | 
 | **6**   | **Object Classes**                                |
 | **6.1** | **The Entity Object Class**                       |
