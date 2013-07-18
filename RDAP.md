@@ -68,7 +68,7 @@ This section describes the implementations conformance with the draft RFC docume
 | **9.1** | **Status:** Not currently used. |
 | **9.2** | **Event Actions** |
 | **9.3** | **Roles:** Role field is empty for Person, Role, Organisation entity objects. An abuse contact entity will have an "abuse" role. An mnt-by attribute is mapped to a "registrant" role. An admin-c attribute is mapped to an "administrative" role. A tech-c attribute is mapped to a "technical" role. A zone-c attribute is mapped to a "zone" role. "billing", "registrar", "reseller", "sponsor", "proxy" roles are not used. |
-| **9.4** | **Variant Relations** |
+| **9.4** | **Variant Relations** Not currently set|
 
 #### draft-ietf-weirds-using-http-07
 
