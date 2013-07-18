@@ -4,10 +4,10 @@ _This page is for documenting what we have implemented, and what we haven't._
 
 | Feature        | Status        |
 | -------------- |:-------------:|
-| Domains        |  unicodeName, variants, publicIds and status left out |
+| Domains        |  |
 | Nameservers    |  Done (always returns 404) |
-| Entities       |  roles, publicIds, asEventActor and status left out |
-| IP             |  parentHandle, see below and status left out |
+| Entities       |  |
+| IP             |  |
 | AS Numbers     |  startAutnum and endAutnum not set on purpose, status and country left out |
 | Redirections   |               |
 | Error responses|               |
@@ -59,10 +59,10 @@ This section describes the implementations conformance with the draft RFC docume
 | **5.6** | **Status:** Not currently set |
 | **5.7** | **Port 43:** set for all rdap object types.| 
 | **6**   | **Object Classes**                                |
-| **6.1** | **The Entity Object Class**                       |
+| **6.1** | **The Entity Object Class** roles, publicIds and asEventActor left out|
 | **6.2** | **The Nameserver Object Class**                   |
-| **6.3** | **The Domain Object Class**                       |
-| **6.4** | **The IP Network Object Class** "type" is set to value of status attribute. |
+| **6.3** | **The Domain Object Class** unicodeName, variants and publicIds left out |                  
+| **6.4** | **The IP Network Object Class** "type" is set to value of status attribute. For parentHandle, see above  |
 | **6.5** | **Autonomous System Number Entity Object Class**  TODO: "type" is hardcoded to "DIRECT ALLOCATION", should this field be set? TODO: whois-formatted response (including comments) to autnum request with invalid key ("/rdap/autnum/AS123") |
 | **9**   | **IANA Considerations** |
 | **9.1** | **Status:** Not currently used. |
