@@ -49,6 +49,7 @@ This section describes the implementations conformance with the draft RFC docume
 
 | Section | Implementation                                    |
 | :-----: | :------------------------------------------------ |
+| **5.1** | **RDAP Conformance:** returns "rdap_level_0" with no custom extensions. |
 | **6**   | **Object Classes**                                |
 | **6.1** | **The Entity Object Class**                       |
 | **6.2** | **The Nameserver Object Class**                   |
@@ -60,8 +61,7 @@ This section describes the implementations conformance with the draft RFC docume
 
 | Section | Implementation                                    |
 | :-----: | :------------------------------------------------ |
-| **4.1**   | **Accept Header**                                |
-| | Previous reference to application/rdap+json has been removed, we support this content-type in the Accept request header, and will return it in the Content-type response header (if specified in the request). We also support the application/json content type.|
+| **4.1**   | **Accept Header**: Previous reference to application/rdap+json has been removed, we support this content-type in the Accept request header, and will return it in the Content-type response header (if specified in the request). We also support the application/json content type.|
 | **5.3** | We need to return 404 Not Found if no object found, rather than bad request. |
 | **5.4** | We need to test that 400 response code is returned on malformed queries |
 
