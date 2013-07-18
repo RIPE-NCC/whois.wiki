@@ -61,8 +61,8 @@ This section describes the implementations conformance with the draft RFC docume
 | **6.1** | **The Entity Object Class**                       |
 | **6.2** | **The Nameserver Object Class**                   |
 | **6.3** | **The Domain Object Class**                       |
-| **6.4** | **The IP Network Object Class**                   |
-| **6.5** | **Autonomous System Number Entity Object Class**  |
+| **6.4** | **The IP Network Object Class** "type" is set to value of status attribute. |
+| **6.5** | **Autonomous System Number Entity Object Class**  TODO: "type" is hardcoded to "DIRECT ALLOCATION", should this field be set? |
 
 #### draft-ietf-weirds-using-http-07
 
