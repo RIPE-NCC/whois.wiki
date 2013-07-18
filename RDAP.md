@@ -39,7 +39,7 @@ For the Entity object type:
 * How will search support for reverse domains be specified? Discussion at the moment is around forward domains.
 * Which format should be used for the lang property? The draft-json-response-04 document mentions a language identifier as described by [RFC5646], but this appears to allow either 2 or 3 letter language codes.
 * Media type "application/rdap+json" is not defined in draft-ietf-weirds-using-http-07, just a reference in the examples (removed from section 4.1).
-
+* draft-ietf-weirds-json-response-04 section 9.3 Roles define a "tech" role, but the examples in the same document use "technical"? Which word is correct?
 
 ### Conformance
 
@@ -76,4 +76,3 @@ This section describes the implementations conformance with the draft RFC docume
 | **4.1**   | **Accept Header**: Previous reference to application/rdap+json has been removed, we support this content-type in the Accept request header, and will return it in the Content-type response header (if specified in the request). We also support the application/json content type.|
 | **5.3** | TODO: We need to return 404 Not Found if no object found, rather than bad request. |
 | **5.4** | TODO: We need to test that 400 response code is returned on malformed queries |
-
