@@ -63,6 +63,11 @@ This section describes the implementations conformance with the draft RFC docume
 | **6.3** | **The Domain Object Class**                       |
 | **6.4** | **The IP Network Object Class** "type" is set to value of status attribute. |
 | **6.5** | **Autonomous System Number Entity Object Class**  TODO: "type" is hardcoded to "DIRECT ALLOCATION", should this field be set? TODO: whois-formatted response (including comments) to autnum request with invalid key ("/rdap/autnum/AS123") |
+| **9**   | **IANA Considerations** |
+| **9.1** | **Status:** Not currently used. |
+| **9.2** | **Event Actions** |
+| **9.3** | **Roles:** Role field is empty for Person, Role, Organisation entities. An abuse contact entity will have an "abuse" role. An mnt-by attribute is mapped to a "registrant" role. An admin-c attribute is mapped to an "administrative" role. A tech-c attribute is mapped to a "technical" role. A zone-c attribute is mapped to a "zone" role. |
+| **9.4** | **Variant Relations** |
 
 #### draft-ietf-weirds-using-http-07
 
@@ -71,5 +76,4 @@ This section describes the implementations conformance with the draft RFC docume
 | **4.1**   | **Accept Header**: Previous reference to application/rdap+json has been removed, we support this content-type in the Accept request header, and will return it in the Content-type response header (if specified in the request). We also support the application/json content type.|
 | **5.3** | TODO: We need to return 404 Not Found if no object found, rather than bad request. |
 | **5.4** | TODO: We need to test that 400 response code is returned on malformed queries |
-
 
