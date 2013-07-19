@@ -51,6 +51,11 @@ This section describes the implementations conformance with the draft RFC docume
 
 | Section | Implementation                                    |
 | :-----: | :------------------------------------------------ |
+| **1**   | **Introduction** |
+| **2**   | **Terminology and Definitions** |
+| **3**   | **Use of JSON** |
+| **4**   | **Common Data Types** |
+| **5**   | **Common Data Structures** |
 | **5.1** | **RDAP Conformance:** returns "rdap_level_0" with no custom extensions. |
 | **5.2** | **Links:** returns links. TODO: ip parent link. TODO: notices rel and href empty values. TODO: ip self value and href values. |
 | **5.3** | **Notices:** returns notices. TODO: empty title and description. TODO: need to have a self link in notices? TODO: fix self link (duplicate ip key) TODO: no terms of use under notices. TODO: do we need to state which source result came from? |
@@ -74,16 +79,34 @@ This section describes the implementations conformance with the draft RFC docume
 | **9.4** | **Variant Relations** Not currently set|
 | **10**  | **Security Considerations:** need code review. |
 | **11**  | **Internationalization Considerations** |
-| **11.1**| **Character encoding:** RIPE database is currently ISO-8859 (Latin-1) and not UTF-8 |
+| **11.1**| **Character encoding:** TODO: RIPE database is currently ISO-8859 (Latin-1) and not UTF-8 |
 | **11.2**| **URIs and IRIs** |
 | **11.3**| **Language tags** see section 5.4. |
 | **11.4**| **Internationalized Domain Names** TODO: may not be applicable. |
 | **12**  | **Privacy Considerations** For ip and organisation object types, related objects are not returned, except for abuse contact information. Person and Role entity responses include personal information, but subject to daily limit (as in whois). |
+| **Appendix A** | |
+| **Appendix B** | |
+| **Appendix C** | |
 
 #### draft-ietf-weirds-using-http-07
 
 | Section | Implementation                                    |
 | :-----: | :------------------------------------------------ |
-| **4.1**   | **Accept Header**: Previous reference to application/rdap+json has been removed, we support this content-type in the Accept request header, and will return it in the Content-type response header (if specified in the request). We also support the application/json content type.|
-| **5.3** | TODO: We need to return 404 Not Found if no object found, rather than bad request. |
+| **1**   | **Introduction** |
+| **2**   | **Terminology** |
+| **3**   | **Design Intents** |
+| **4**   | **Queries** |
+| **4.1** | **Accept Header**: Previous reference to application/rdap+json has been removed, we support this content-type in the Accept request header, and will return it in the Content-type response header (if specified in the request). We also support the application/json content type.|
+| **4.2** | **Query Parameters** |
+| **5**   | **Types of HTTP Response** |
+| **5.1** | **Positive Answers** |
+| **5.2** | **Redirects** |
+| **5.3** | **Negative Answers** TODO: We need to return 404 Not Found if no object found, rather than bad request. |
 | **5.4** | TODO: We need to test that 400 response code is returned on malformed queries |
+| **5.5** | **Rate Limits** A query limit on personal data (person|role) applies, if client hits limit then  429 is returned. |
+| **5.6** | **Cross-Origin Resource Sharing** |
+| **6**   | **Extensibility** |
+| **7**   | **Security Considerations** |
+| **8**   | **IANA Considerations** |
+
+---
