@@ -20,6 +20,7 @@ General:
 * remarks - will be populated only by the rpsl attibute _descr_. 
 * events - will be populated only by timestamp from the last table. Hence EventActor will always be empty. EventActions _transfer_ and _expiration_ currently not used.
 * entities as part of major object type will only return the abuse contact (if found). Abuse contacts will only be looked for if the major object is ip or autnum.
+* The first listed language of inet(6)num/organisation will be used as the rdap language field. 
 
 For the IP object type:
 * parentHandle - on hold, will be implemented at a later stage.
