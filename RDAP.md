@@ -64,12 +64,21 @@ This section describes the implementations conformance with the draft RFC docume
 | **6.2** | **The Nameserver Object Class**                   |
 | **6.3** | **The Domain Object Class** unicodeName, variants and publicIds left out |                  
 | **6.4** | **The IP Network Object Class** "type" is set to value of status attribute. For parentHandle, see above  |
-| **6.5** | **Autonomous System Number Entity Object Class** -TODO: "type" is hardcoded to "DIRECT ALLOCATION", should this field be set? -TODO: whois-formatted response (including comments) to autnum request with invalid key ("/rdap/autnum/AS123") -startAutnum and endAutnum, see above, country left out |
+| **6.5** | **Autonomous System Number Entity Object Class** -TODO: "type" is hardcoded to "DIRECT ALLOCATION", should this field be set? -TODO: whois-formatted response (including comments) to autnum request with invalid key ("/rdap/autnum/AS123") TODO: -startAutnum and endAutnum, see above, country left out |
+| **7**   | **Error response body** |
+| **8**   | **Responding to help queries** |
 | **9**   | **IANA Considerations** |
 | **9.1** | **Status:** Not currently used. |
 | **9.2** | **Event Actions** |
 | **9.3** | **Roles:** Role field is empty for Person, Role, Organisation entity objects. An abuse contact entity will have an "abuse" role. An mnt-by attribute is mapped to a "registrant" role. An admin-c attribute is mapped to an "administrative" role. A tech-c attribute is mapped to a "technical" role. A zone-c attribute is mapped to a "zone" role (TODO: custom value not defined in RFC). "billing", "registrar", "reseller", "sponsor", "proxy" roles are not used. |
 | **9.4** | **Variant Relations** Not currently set|
+| **10**  | **Security Considerations:** need code review. |
+| **11**  | **Internationalization Considerations** |
+| **11.1**| **Character encoding:** RIPE database is currently ISO-8859 (Latin-1) and not UTF-8 |
+| **11.2**| **URIs and IRIs** |
+| **11.3**| **Language tags** see section 5.4. |
+| **11.4**| **Internationalized Domain Names** TODO: may not be applicable. |
+| **12**  | **Privacy Considerations** For ip and organisation object types, related objects are not returned, except for abuse contact information. Person and Role entity responses include personal information, but subject to daily limit (as in whois). |
 
 #### draft-ietf-weirds-using-http-07
 
