@@ -88,6 +88,14 @@ This section describes the implementations conformance with the draft RFC docume
 | **Appendix B** | |
 | **Appendix C** | |
 
+#### draft-ietf-weirds-object-inventory-00
+
+#### draft-ietf-weirds-rdap-query-05
+
+#### draft-ietf-weirds-redirects-02
+
+#### draft-ietf-weirds-rdap-sec-04
+
 #### draft-ietf-weirds-using-http-07
 
 | Section | Implementation                                    |
