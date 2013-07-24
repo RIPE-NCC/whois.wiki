@@ -67,10 +67,9 @@ This section describes the implementations conformance with the draft RFC docume
   <tr><td>5.7</td><td><b>Port 43:</b>Set for all RDAP object types.</td></tr>
   <tr><td>6</td><td><b>Object Classes</b></td></tr>
   <tr><td>6.1</td><td><b>The Entity Object Class:</b> roles, publicIds and asEventActor left out</td></tr>
-  <tr><td>6.2</td><td><bThe Nameserver Object Class</b></td></tr>
+  <tr><td>6.2</td><td><b>The Nameserver Object Class</b></td></tr>
   <tr><td>6.3</td><td><b>The Domain Object Class:</b> unicodeName, variants and publicIds left out</td></tr>
   <tr><td>6.4</td><td><b>The IP Network Object Class:</b> "type" is set to value of status attribute. For parentHandle, see above</td></tr>
-
   <tr><td>6.5</td><td><b>Autonomous System Number Entity Object Class:</b> 
 <ul>
 <li>TODO: "type" is hardcoded to "DIRECT ALLOCATION", should this field be set?</li>
@@ -78,7 +77,6 @@ This section describes the implementations conformance with the draft RFC docume
 <li>TODO: -startAutnum and endAutnum, see above, country left out</li>
 </ul>
 </td></tr>
-
   <tr><td>7</td><td><b>Error response body</b></td></tr>
   <tr><td>8</td><td><b>Responding to help queries</b></td></tr>
   <tr><td>9</td><td><b>IANA Considerations</b></td></tr>
@@ -95,9 +93,6 @@ This section describes the implementations conformance with the draft RFC docume
 <li>"billing", "registrar", "reseller", "sponsor", "proxy" roles are not used.</li>
 </ul>
   </td></tr>
-
-
-
   <tr><td>9.4</td><td><b>Variant Relations:</b> not currently set.</td></tr>
   <tr><td>10</td><td><b>Security Considerations:</b> TODO: needs code review.</td></tr>
   <tr><td>11</td><td><b>Internationalization Considerations</b></td></tr>
