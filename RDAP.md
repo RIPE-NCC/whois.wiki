@@ -104,7 +104,7 @@ This section describes the implementations conformance with the draft RFC docume
 | **2**   | **Terminology** |
 | **3**   | **Design Intents** |
 | **4**   | **Queries** |
-| **4.1** | **Accept Header**: Previous reference to application/rdap+json has been removed, we support this content-type in the Accept request header, and will return it in the Content-type response header (if specified in the request). We also support the application/json content type.|
+| **4.1** | **Accept Header**: Previous reference to application/rdap+json has been removed, we support this content-type in the Accept request header, and will return it in the Content-type response header (if specified in the request). We also support the application/json content type. TODO: application/json is returned by default, is this correct? |
 | **4.2** | **Query Parameters** |
 | **5**   | **Types of HTTP Response** |
 | **5.1** | **Positive Answers** |
