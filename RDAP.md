@@ -51,18 +51,47 @@ This section describes the implementations conformance with the draft RFC docume
 
 <table>
   <tr><th><b>Section</b></th><th><b>Implementation</b></th></tr>
-
   <tr><td>1</td><td><b>Introduction</b></td></tr>
   <tr><td>2</td><td><b>Terminology and Definitions</b></td></tr>
   <tr><td>3</td><td><b>Use of JSON</b></td></tr>
   <tr><td>4</td><td><b>Common Data Types</b></td></tr>
   <tr><td>5</td><td><b>Common Data Structures</b></td></tr>
   <tr><td>5.1</td><td><b>RDAP Conformance:</b>returns "rdap_level_0" with no custom extensions.</td></tr>
-  <tr><td>5.2</td><td><bLinks:</b> returns links. TODO: ip parent link. TODO: notices rel and href empty values. TODO: ip self value and href values. </td></tr>
-  <tr><td>5.3</td><td><b>Notices:</b>returns notices. TODO: empty title and description. TODO: need to have a self link in notices? TODO: fix self link (duplicate ip key) TODO: no terms of use under notices. TODO: do we need to state which source result came from?</td></tr>
-  <tr><td>5.3</td><td><b>Remarks:</b> populated from descr attributes in aut-num, inetnum, inet6num, organisation, domain objects.  The remarks attribute in person and role objects are ignored, as they depend on context within the object.</td></tr>
-  <tr><td>5.4</td><td><b>Language:</b>populated from language: attribute in inetnum, inet6num objects. TODO: need to support multiple attributes. TODO: need to support language attribute in organisation.</td></tr>
-  <tr><td>5.5</td><td><b>Event:</b>return a single event with last updated date from database (not read from the object itself). TODO: eventActor for last updated date is empty.</td></tr>
+  <tr><td>5.2</td><td><bLinks:</b>
+<ul>
+<li>TODO: ip parent link.</li>
+<li>TODO: notices rel and href empty values.</li> 
+<li>TODO: ip self value and href values.</li>
+</ul>
+</td></tr>
+  <tr><td>5.3</td><td><b>Notices:</b>
+<ul>
+<li>TODO: empty title and description.</li>
+<li>TODO: need to have a self link in notices?</li> 
+<li>TODO: fix self link (duplicate ip key)</li>
+<li>TODO: no terms of use under notices.</li>
+<li>TODO: do we need to state which source result came from?</li>
+</ul>
+</td></tr>
+  <tr><td>5.3</td><td><b>Remarks:</b> 
+<ul>
+<li>populated from descr attributes in aut-num, inetnum, inet6num, organisation, domain objects. </li>
+<li>The remarks attribute in person and role objects are ignored, as they depend on context within the object.</li>
+</ul>
+</td></tr>
+  <tr><td>5.4</td><td><b>Language:</b>
+<ul>
+<li>populated from language: attribute in inetnum, inet6num objects.</li>
+<li>TODO: need to support multiple language attributes in object.</li>
+<li>TODO: need to support language attribute in organisation.</li>
+</ul>
+</td></tr>
+  <tr><td>5.5</td><td><b>Event:</b>
+<ul>
+<li>return a single event with last updated date from database (not read from the object itself).</li>
+<li>TODO: eventActor for last updated date is empty.</li>
+</ul>
+</td></tr>
   <tr><td>5.6</td><td><b>Status:</b>Not currently set</td></tr>
   <tr><td>5.7</td><td><b>Port 43:</b>Set for all RDAP object types.</td></tr>
   <tr><td>6</td><td><b>Object Classes</b></td></tr>
