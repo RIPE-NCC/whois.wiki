@@ -49,44 +49,67 @@ This section describes the implementations conformance with the draft RFC docume
 
 #### draft-ietf-weirds-json-response-04
 
-| Section | Implementation                                    |
-| :-----: | :------------------------------------------------ |
-| **1**   | **Introduction** |
-| **2**   | **Terminology and Definitions** |
-| **3**   | **Use of JSON** |
-| **4**   | **Common Data Types** |
-| **5**   | **Common Data Structures** |
-| **5.1** | **RDAP Conformance:** returns "rdap_level_0" with no custom extensions. |
-| **5.2** | **Links:** returns links. TODO: ip parent link. TODO: notices rel and href empty values. TODO: ip self value and href values. |
-| **5.3** | **Notices:** returns notices. TODO: empty title and description. TODO: need to have a self link in notices? TODO: fix self link (duplicate ip key) TODO: no terms of use under notices. TODO: do we need to state which source result came from? |
-| **5.3** | **Remarks:** populated from descr attributes in aut-num, inetnum, inet6num, organisation, domain objects.  The remarks attribute in person and role objects are ignored, as they depend on context within the object. |
-| **5.4** | **Language:** populated from language: attribute in inetnum, inet6num objects. TODO: need to support multiple attributes. TODO: need to support language attribute in organisation. |
-| **5.5** | **Event:** return a single event with last updated date from database (not read from the object itself). TODO: eventActor for last updated date is empty. |
-| **5.6** | **Status:** Not currently set |
-| **5.7** | **Port 43:** set for all rdap object types.| 
-| **6**   | **Object Classes**                                |
-| **6.1** | **The Entity Object Class** roles, publicIds and asEventActor left out|
-| **6.2** | **The Nameserver Object Class**                   |
-| **6.3** | **The Domain Object Class** unicodeName, variants and publicIds left out |                  
-| **6.4** | **The IP Network Object Class** "type" is set to value of status attribute. For parentHandle, see above  |
-| **6.5** | **Autonomous System Number Entity Object Class** -TODO: "type" is hardcoded to "DIRECT ALLOCATION", should this field be set? -TODO: whois-formatted response (including comments) to autnum request with invalid key ("/rdap/autnum/AS123") TODO: -startAutnum and endAutnum, see above, country left out |
-| **7**   | **Error response body** |
-| **8**   | **Responding to help queries** |
-| **9**   | **IANA Considerations** |
-| **9.1** | **Status:** Not currently used. |
-| **9.2** | **Event Actions** |
-| **9.3** | **Roles:** Role field is empty for Person, Role, Organisation entity objects. An abuse contact entity will have an "abuse" role. An mnt-by attribute is mapped to a "registrant" role. An admin-c attribute is mapped to an "administrative" role. A tech-c attribute is mapped to a "technical" role. A zone-c attribute is mapped to a "zone" role (TODO: custom value not defined in RFC). "billing", "registrar", "reseller", "sponsor", "proxy" roles are not used. |
-| **9.4** | **Variant Relations** Not currently set|
-| **10**  | **Security Considerations:** need code review. |
-| **11**  | **Internationalization Considerations** |
-| **11.1**| **Character encoding:** TODO: RIPE database is currently ISO-8859 (Latin-1) and not UTF-8 |
-| **11.2**| **URIs and IRIs** |
-| **11.3**| **Language tags** see section 5.4. |
-| **11.4**| **Internationalized Domain Names** TODO: may not be applicable. |
-| **12**  | **Privacy Considerations** For ip and organisation object types, related objects are not returned, except for abuse contact information. Person and Role entity responses include personal information, but subject to daily limit (as in whois). |
-| **Appendix A** | |
-| **Appendix B** | |
-| **Appendix C** | |
+<table>
+  <tr><th><b>Section</b></th><th><b>Implementation</b></th></tr>
+
+  <tr><td>1</td><td><b>Introduction</b></td></tr>
+  <tr><td>2</td><td><b>Terminology and Definitions</b></td></tr>
+  <tr><td>3</td><td><b>Use of JSON</b></td></tr>
+  <tr><td>4</td><td><b>Common Data Types</b></td></tr>
+  <tr><td>5</td><td><b>Common Data Structures</b></td></tr>
+  <tr><td>5.1</td><td><b>RDAP Conformance:</b>returns "rdap_level_0" with no custom extensions.</td></tr>
+  <tr><td>5.2</td><td><bLinks:</b> returns links. TODO: ip parent link. TODO: notices rel and href empty values. TODO: ip self value and href values. </td></tr>
+  <tr><td>5.3</td><td><b>Notices:</b>returns notices. TODO: empty title and description. TODO: need to have a self link in notices? TODO: fix self link (duplicate ip key) TODO: no terms of use under notices. TODO: do we need to state which source result came from?</td></tr>
+  <tr><td>5.3</td><td><b>Remarks:</b> populated from descr attributes in aut-num, inetnum, inet6num, organisation, domain objects.  The remarks attribute in person and role objects are ignored, as they depend on context within the object.</td></tr>
+  <tr><td>5.4</td><td><b>Language:</b>populated from language: attribute in inetnum, inet6num objects. TODO: need to support multiple attributes. TODO: need to support language attribute in organisation.</td></tr>
+  <tr><td>5.5</td><td><b>Event:</b>return a single event with last updated date from database (not read from the object itself). TODO: eventActor for last updated date is empty.</td></tr>
+  <tr><td>5.6</td><td><b>Status:</b>Not currently set</td></tr>
+  <tr><td>5.7</td><td><b>Port 43:</b>Set for all RDAP object types.</td></tr>
+  <tr><td>6</td><td><b>Object Classes</b></td></tr>
+  <tr><td>6.1</td><td><b>The Entity Object Class:</b> roles, publicIds and asEventActor left out</td></tr>
+  <tr><td>6.2</td><td><bThe Nameserver Object Class</b></td></tr>
+  <tr><td>6.3</td><td><b>The Domain Object Class:</b> unicodeName, variants and publicIds left out</td></tr>
+  <tr><td>6.4</td><td><b>The IP Network Object Class:</b> "type" is set to value of status attribute. For parentHandle, see above</td></tr>
+
+  <tr><td>6.5</td><td><b>Autonomous System Number Entity Object Class:</b> 
+<ul>
+<li>TODO: "type" is hardcoded to "DIRECT ALLOCATION", should this field be set?</li>
+<li>TODO: whois-formatted response (including comments) to autnum request with invalid key ("/rdap/autnum/AS123")</li>
+<li>TODO: -startAutnum and endAutnum, see above, country left out</li>
+</ul>
+</td></tr>
+
+  <tr><td>7</td><td><b>Error response body</b></td></tr>
+  <tr><td>8</td><td><b>Responding to help queries</b></td></tr>
+  <tr><td>9</td><td><b>IANA Considerations</b></td></tr>
+  <tr><td>9.1</td><td><b>Status:</b> not currently used.</td></tr>
+  <tr><td>9.2</td><td><b>Event Actions</b></td></tr>
+  <tr><td>9.3</td><td><b>Roles</b>
+<ul>
+<li>Role field is empty for Person, Role, Organisation entity objects.</li>
+<li>An abuse contact entity will have an "abuse" role.</li>
+<li>An mnt-by attribute is mapped to a "registrant" role.</li>
+<li>An admin-c attribute is mapped to an "administrative" role.</li>
+<li>A tech-c attribute is mapped to a "technical" role.</li>
+<li>A zone-c attribute is mapped to a "zone" role (TODO: custom value not defined in RFC).</li>
+<li>"billing", "registrar", "reseller", "sponsor", "proxy" roles are not used.</li>
+</ul>
+  </td></tr>
+
+
+
+  <tr><td>9.4</td><td><b>Variant Relations:</b> not currently set.</td></tr>
+  <tr><td>10</td><td><b>Security Considerations:</b> TODO: needs code review.</td></tr>
+  <tr><td>11</td><td><b>Internationalization Considerations</b></td></tr>
+  <tr><td>11.1</td><td><b>Character encoding:</b>TODO: RIPE database is currently ISO-8859 (Latin-1) and not UTF-8</td></tr>
+  <tr><td>11.2</td><td><b>URIs and IRIs</b></td></tr>
+  <tr><td>11.3</td><td><b>Language tags</b> see section 5.4.</td></tr>
+  <tr><td>11.4</td><td><b>Internationalized Domain Names</b> TODO: may not be applicable.</td></tr>
+  <tr><td>12</td><td><b>Privacy Considerations:</b> For ip and organisation object types, related objects are not returned, except for abuse contact information. Person and Role entity responses include personal information, but subject to daily limit (as in whois).</td></tr>
+  <tr><td>Appendix A</td><td></td></tr>
+  <tr><td>Appendix B</td><td></td></tr>
+  <tr><td>Appendix C</td><td></td></tr>
+</table>
 
 #### draft-ietf-weirds-object-inventory-00
 
@@ -115,16 +138,25 @@ This section describes the implementations conformance with the draft RFC docume
   <tr><td>5</td><td><b>Types of HTTP Response</b></td></tr>
   <tr><td>5.1</td><td><b>Positive Answers</b></td></tr>
   <tr><td>5.2</td><td><b>Redirects</b></td></tr>
-  <tr><td>5.3</td><td><b>Negative Answers</b>TODO: We need to return 404 Not Found if no object found, rather than bad request.</td></tr>
+  <tr><td>5.3</td><td><b>Negative Answers</b>
+<ul>
+<li>TODO: We need to return 404 Not Found if no object found, rather than bad request.</li>
+</ul>
+  </td></tr>
   <tr><td>5.4</td><td><b>Malformed Queries</b>
 <ul>
 <li>TODO: We need to test that 400 response code is returned on malformed queries.</li>
 </ul>
   </td></tr>
-  <tr><td>5.5</td><td><b>Rate Limits</b>A query limit on personal data (person|role) applies, if client hits limit then  429 is returned.</td></tr>
+  <tr><td>5.5</td><td><b>Rate Limits</b>
+<ul>
+<li>A query limit on personal data (person|role) applies, if client hits limit then  429 is returned.</li>
+</ul>
+  </td></tr>
   <tr><td>5.6</td><td><b>Cross-Origin Resource Sharing</b></td></tr>
   <tr><td>6</td><td><b>Extensibility</b></td></tr>
   <tr><td>7</td><td><b>Security Considerations</b></td></tr>
   <tr><td>8</td><td><b>IANA Considerations</b></td></tr>
 </table>
+
 ---
