@@ -116,7 +116,11 @@ This section describes the implementations conformance with the draft RFC docume
   <tr><td>5.1</td><td><b>Positive Answers</b></td></tr>
   <tr><td>5.2</td><td><b>Redirects</b></td></tr>
   <tr><td>5.3</td><td><b>Negative Answers</b>TODO: We need to return 404 Not Found if no object found, rather than bad request.</td></tr>
-  <tr><td>5.4</td><td><b>TODO: We need to test that 400 response code is returned on malformed queries </b></td></tr>
+  <tr><td>5.4</td><td><b>Malformed Queries</b>
+<ul>
+<li>TODO: We need to test that 400 response code is returned on malformed queries.</li>
+</ul>
+  </td></tr>
   <tr><td>5.5</td><td><b>Rate Limits</b>A query limit on personal data (person|role) applies, if client hits limit then  429 is returned.</td></tr>
   <tr><td>5.6</td><td><b>Cross-Origin Resource Sharing</b></td></tr>
   <tr><td>6</td><td><b>Extensibility</b></td></tr>
