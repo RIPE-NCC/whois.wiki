@@ -98,23 +98,29 @@ This section describes the implementations conformance with the draft RFC docume
 
 #### draft-ietf-weirds-using-http-07
 
-| Section | Implementation                                    |
-| :-----: | :------------------------------------------------ |
-| **1**   | **Introduction** |
-| **2**   | **Terminology** |
-| **3**   | **Design Intents** |
-| **4**   | **Queries** |
-| **4.1** | **Accept Header**: Previous reference to application/rdap+json has been removed, we support this content-type in the Accept request header, and will return it in the Content-type response header (if specified in the request). We also support the application/json content type. TODO: application/json is returned by default, is this correct? |
-| **4.2** | **Query Parameters** |
-| **5**   | **Types of HTTP Response** |
-| **5.1** | **Positive Answers** |
-| **5.2** | **Redirects** |
-| **5.3** | **Negative Answers** TODO: We need to return 404 Not Found if no object found, rather than bad request. |
-| **5.4** | TODO: We need to test that 400 response code is returned on malformed queries |
-| **5.5** | **Rate Limits** A query limit on personal data (person|role) applies, if client hits limit then  429 is returned. |
-| **5.6** | **Cross-Origin Resource Sharing** |
-| **6**   | **Extensibility** |
-| **7**   | **Security Considerations** |
-| **8**   | **IANA Considerations** |
-
+<table>
+  <tr><th><b>Section</b></th><th><b>Implementation</b></th></tr>
+  <tr><td>1</td><td><b>Introduction</b></td></tr>
+  <tr><td>2</td><td><b>Terminology</b></td></tr>
+  <tr><td>3</td><td><b>Design Intents</b></td></tr>
+  <tr><td>4</td><td><b>Queries</b></td></tr>
+  <tr><td>4.1</td><td><b>Accept Header:</b>
+<ul>
+<li>Previous reference to application/rdap+json has been removed, we support this content-type in the Accept request header, and will return it in the Content-type response header (if specified in the request).</li>
+<li>We also support the application/json content type.</li>
+<li>TODO: application/json is returned by default, is this correct?</li>
+</ul>
+ </td></tr>
+  <tr><td>4.2</td><td><b>Query Parameters</b></td></tr>
+  <tr><td>5</td><td><b>Types of HTTP Response</b></td></tr>
+  <tr><td>5.1</td><td><b>Positive Answers</b></td></tr>
+  <tr><td>5.2</td><td><b>Redirects</b></td></tr>
+  <tr><td>5.3</td><td><b>Negative Answers</b>TODO: We need to return 404 Not Found if no object found, rather than bad request.</td></tr>
+  <tr><td>5.4</td><td><b>TODO: We need to test that 400 response code is returned on malformed queries </b></td></tr>
+  <tr><td>5.5</td><td><b>Rate Limits</b>A query limit on personal data (person|role) applies, if client hits limit then  429 is returned.</td></tr>
+  <tr><td>5.6</td><td><b>Cross-Origin Resource Sharing</b></td></tr>
+  <tr><td>6</td><td><b>Extensibility</b></td></tr>
+  <tr><td>7</td><td><b>Security Considerations</b></td></tr>
+  <tr><td>8</td><td><b>IANA Considerations</b></td></tr>
+</table>
 ---
