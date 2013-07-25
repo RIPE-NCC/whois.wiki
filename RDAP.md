@@ -92,11 +92,11 @@ This section describes the implementations conformance with the draft RFC docume
 <li>TODO: eventActor for last updated date is empty.</li>
 </ul>
 </td></tr>
-  <tr><td>5.6</td><td><b>Status:</b>Not currently set</td></tr>
-  <tr><td>5.7</td><td><b>Port 43:</b>Set for all RDAP object types.</td></tr>
+  <tr><td>5.6</td><td><b>Status:</b> Not currently set</td></tr>
+  <tr><td>5.7</td><td><b>Port 43:</b> Set for all RDAP object types.</td></tr>
   <tr><td>6</td><td><b>Object Classes</b></td></tr>
   <tr><td>6.1</td><td><b>The Entity Object Class:</b> roles, publicIds and asEventActor left out</td></tr>
-  <tr><td>6.2</td><td><b>The Nameserver Object Class</b></td></tr>
+  <tr><td>6.2</td><td><b>The Nameserver Object Class:</b> not implemented.</td></tr>
   <tr><td>6.3</td><td><b>The Domain Object Class:</b> unicodeName, variants and publicIds left out</td></tr>
   <tr><td>6.4</td><td><b>The IP Network Object Class:</b> "type" is set to value of status attribute. For parentHandle, see above</td></tr>
   <tr><td>6.5</td><td><b>Autonomous System Number Entity Object Class:</b> 
