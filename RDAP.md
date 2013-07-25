@@ -93,7 +93,7 @@ This section describes the implementations conformance with the draft RFC docume
 </ul>
 </td></tr>
   <tr><td>5.6</td><td><b>Status:</b> Not currently set</td></tr>
-  <tr><td>5.7</td><td><b>Port 43:</b> Set for all RDAP object types.</td></tr>
+  <tr><td>5.7</td><td><b>Port 43:</b> Set for all RDAP object types to whois.ripe.net.</td></tr>
   <tr><td>5.8</td><td><b>Public IDs:</b> not implemented</td></tr>
   <tr><td>5.9</td><td><b>An Example:</b> tested that implementation works as per example, with the following differences:
 <ul>
