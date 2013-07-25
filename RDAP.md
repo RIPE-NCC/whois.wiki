@@ -94,6 +94,8 @@ This section describes the implementations conformance with the draft RFC docume
 </td></tr>
   <tr><td>5.6</td><td><b>Status:</b> Not currently set</td></tr>
   <tr><td>5.7</td><td><b>Port 43:</b> Set for all RDAP object types.</td></tr>
+  <tr><td>5.8</td><td><b>Public IDs:</b> not implemented</td></tr>
+  <tr><td>5.9</td><td><b>An Example</b>covered by test.</td></tr>
   <tr><td>6</td><td><b>Object Classes</b></td></tr>
   <tr><td>6.1</td><td><b>The Entity Object Class:</b> roles, publicIds and asEventActor left out</td></tr>
   <tr><td>6.2</td><td><b>The Nameserver Object Class:</b> not implemented.</td></tr>
