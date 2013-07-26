@@ -45,7 +45,6 @@ This section describes the implementations conformance with the draft RFC docume
   <tr><td>5.2</td><td><b>Links:</b>
 <ul>
 <li>TODO: ip parent link.</li>
-<li>TODO: ip self value and href values.</li>
 </ul>
 </td></tr>
   <tr><td>5.3</td><td><b>Notices:</b>
