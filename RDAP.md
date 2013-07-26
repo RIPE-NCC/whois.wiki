@@ -21,16 +21,15 @@ General:
 * events - will be populated only by timestamp from the last table. Hence EventActor will always be empty. EventActions _transfer_ and _expiration_ currently not used.
 * entities as part of major object type will only return the abuse contact (if found). Abuse contacts will only be looked for if the major object is ip or autnum.
 * The first listed language of inet(6)num/organisation will be used as the rdap language field. 
+* Request to /rdap/ will redirect to /rdap-doc/ with documentation in HTML.
 
 For the IP object type:
 * parentHandle - on hold, will be implemented at a later stage.
 * links, rel=up - also on hold, will be implemented at the same time as parentHandle.
 
-
 For the Autnum object type:
 * return 404 when no exact match is found.
 * as-block is not to be used for this object type, start and end addresses will not be set at all.
-
 
 For the Entity object type:
 * rpsl query looks for a person, role or organisation object.
@@ -68,9 +67,8 @@ This section describes the implementations conformance with the draft RFC docume
 <ul>
 <li>TODO: empty title and description.</li>
 <li>TODO: need to have a self link in notices?</li> 
-<li>TODO: fix self link (duplicate ip key)</li>
 <li>TODO: no terms of use under notices.</li>
-<li>TODO: do we need to state which source result came from?</li>
+<li>TODO: do we need to state which source result came from? (Always RIPE).</li>
 </ul>
 </td></tr>
   <tr><td>5.3</td><td><b>Remarks:</b> 
