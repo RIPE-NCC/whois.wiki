@@ -3,10 +3,6 @@ _This page is for documenting what we have implemented, and what we haven't._
 ### In Progress
 
 General:
-* remarks - will be populated only by the rpsl attibute _descr_. 
-* events - will be populated only by timestamp from the last table. Hence EventActor will always be empty. EventActions _transfer_ and _expiration_ currently not used.
-* entities as part of major object type will only return the abuse contact (if found). Abuse contacts will only be looked for if the major object is ip or autnum.
-* The first listed language of inet(6)num/organisation will be used as the rdap language field. 
 * Request to /rdap/ will redirect to /rdap-doc/ with documentation in HTML.
 
 For the IP object type:
@@ -63,7 +59,8 @@ This section describes the implementations conformance with the draft RFC docume
 </td></tr>
   <tr><td>5.4</td><td><b>Language Identifier:</b>
 <ul>
-<li>populated from language: attribute in inetnum, inet6num objects.</li>
+<li>populated from language: attribute in inetnum, inet6num, organisation objects.</li>
+<li>Only the first listed language will be used as the rdap language field.</li>
 <li>TODO: need to support multiple language attributes in object (does spec support multiple languages?).</li>
 </ul>
 </td></tr>
@@ -71,6 +68,7 @@ This section describes the implementations conformance with the draft RFC docume
 <ul>
 <li>return a single event with last updated date from database (not read from the object itself).</li>
 <li>TODO: eventActor for last updated date is empty.</li>
+<li>Events are populated only by timestamp from the last table. Hence EventActor will always be empty. EventActions _transfer_ and _expiration_ currently not used.</li>
 </ul>
 </td></tr>
   <tr><td>5.6</td><td><b>Status:</b> Not implemented</td></tr>
@@ -91,6 +89,7 @@ This section describes the implementations conformance with the draft RFC docume
 <li>vcard: kind field is set to "individual" for person, "group" for role, and "org" for organisation.</li>
 <li>vcard address value is null.</li>
 <li>Embedded entities are not used (i.e. referenced objects are not included).</li>
+<li>Embedded entities will only contain the abuse contact (if found) for an ip or autnum.</li>
 </ul>
 </td></tr>
   <tr><td>6.2</td><td><b>The Nameserver Object Class:</b> not implemented.</td></tr>
