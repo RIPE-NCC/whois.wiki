@@ -66,13 +66,7 @@ This section describes the implementations conformance with the draft RFC docume
   <tr><td>5.6</td><td><b>Status:</b> Not implemented</td></tr>
   <tr><td>5.7</td><td><b>Port 43:</b> Set for all RDAP object types to whois.ripe.net.</td></tr>
   <tr><td>5.8</td><td><b>Public IDs:</b> Not implemented</td></tr>
-  <tr><td>5.9</td><td><b>An Example:</b> tested that implementation works as per example, with the following differences:
-<ul>
-<li>handle is resource key (in range format), and not XXXX-RIR</li>
-<li>startAddress and endAddress include prefix length</li>
-<li>parentHandle is not populated</li>
-</ul>
-</td></tr>
+  <tr><td>5.9</td><td><b>An Example:</b> tested (see 6.4 for differences).</td></tr>
   <tr><td>6</td><td><b>Object Classes</b></td></tr>
   <tr><td>6.1</td><td><b>The Entity Object Class:</b> 
 <ul>
@@ -88,6 +82,7 @@ This section describes the implementations conformance with the draft RFC docume
   <tr><td>6.2</td><td><b>The Nameserver Object Class:</b> not implemented.</td></tr>
   <tr><td>6.3</td><td><b>The Domain Object Class:</b> 
 <ul>
+<li>Forward domain objects are not implemented.</li>
 <li>unicodeName, variants and publicIds not implemented.</li>
 <li>nameservers are populated from each nserver attribute.</li>
 <li>secureDNS is populated from ds-rdata attributes.</li>
@@ -102,8 +97,10 @@ This section describes the implementations conformance with the draft RFC docume
   <tr><td>6.4</td><td><b>The IP Network Object Class:</b> 
 <ul>
 <li>"type" is set to value of status attribute.</li>
-<li>parentHandle - on hold, will be implemented at a later stage.</li>
-<li>links, rel=up - also on hold, will be implemented at the same time as parentHandle.</li>
+<li>parentHandle is not implemented.</li>
+<li>links, rel=up is not implemented.</li>
+<li>handle is resource key (in range format), and not XXXX-RIR</li>
+<li>startAddress and endAddress include prefix length</li>
 </ul>
 </td></tr>
   <tr><td>6.5</td><td><b>Autonomous System Number Entity Object Class:</b> 
