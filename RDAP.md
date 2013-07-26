@@ -79,8 +79,7 @@ This section describes the implementations conformance with the draft RFC docume
   <tr><td>5.4</td><td><b>Language:</b>
 <ul>
 <li>populated from language: attribute in inetnum, inet6num objects.</li>
-<li>TODO: need to support multiple language attributes in object.</li>
-<li>TODO: need to support language attribute in organisation.</li>
+<li>TODO: need to support multiple language attributes in object (does spec support multiple languages?).</li>
 </ul>
 </td></tr>
   <tr><td>5.5</td><td><b>Event:</b>
