@@ -76,13 +76,13 @@ This section describes the implementations conformance with the draft RFC docume
 <li>Links are not supported in Remarks.</li>
 </ul>
 </td></tr>
-  <tr><td>5.4</td><td><b>Language:</b>
+  <tr><td>5.4</td><td><b>Language Identifier:</b>
 <ul>
 <li>populated from language: attribute in inetnum, inet6num objects.</li>
 <li>TODO: need to support multiple language attributes in object (does spec support multiple languages?).</li>
 </ul>
 </td></tr>
-  <tr><td>5.5</td><td><b>Event:</b>
+  <tr><td>5.5</td><td><b>Events:</b>
 <ul>
 <li>return a single event with last updated date from database (not read from the object itself).</li>
 <li>TODO: eventActor for last updated date is empty.</li>
