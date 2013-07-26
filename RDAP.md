@@ -3,18 +3,11 @@ _This page is for documenting what we have implemented, and what we haven't._
 ### In Progress
 
 General:
-* Request to /rdap/ will redirect to /rdap-doc/ with documentation in HTML.
+* Request to /rdap/ will redirect to /rdap-doc/ containing documentation in HTML format.
 
 For the IP object type:
 * parentHandle - on hold, will be implemented at a later stage.
 * links, rel=up - also on hold, will be implemented at the same time as parentHandle.
-
-For the Autnum object type:
-* return 404 when no exact match is found.
-* as-block is not to be used for this object type, start and end addresses will not be set at all.
-
-For the Entity object type:
-* rpsl query looks for a person, role or organisation object.
 
 ### Open Questions
 
@@ -90,6 +83,7 @@ This section describes the implementations conformance with the draft RFC docume
 <li>vcard address value is null.</li>
 <li>Embedded entities are not used (i.e. referenced objects are not included).</li>
 <li>Embedded entities will only contain the abuse contact (if found) for an ip or autnum.</li>
+<li>Entity object type will return a person, role or organisation object.</li>
 </ul>
 </td></tr>
   <tr><td>6.2</td><td><b>The Nameserver Object Class:</b> not implemented.</td></tr>
@@ -100,6 +94,8 @@ This section describes the implementations conformance with the draft RFC docume
 <li>TODO: "type" is hardcoded to "DIRECT ALLOCATION", should this field be set?</li>
 <li>TODO: whois-formatted response (including comments) to autnum request with invalid key ("/rdap/autnum/AS123")</li>
 <li>TODO: -startAutnum and endAutnum, see above, country left out</li>
+<li>404 response if no exact match is found.</li>
+<li>as-block is not to be used for this object type, start and end addresses will not be set at all.</li>
 </ul>
 </td></tr>
   <tr><td>7</td><td><b>Error response body</b></td></tr>
