@@ -86,7 +86,19 @@ This section describes the implementations conformance with the draft RFC docume
 </ul>
 </td></tr>
   <tr><td>6.2</td><td><b>The Nameserver Object Class:</b> not implemented.</td></tr>
-  <tr><td>6.3</td><td><b>The Domain Object Class:</b> unicodeName, variants and publicIds left out</td></tr>
+  <tr><td>6.3</td><td><b>The Domain Object Class:</b> 
+<ul>
+<li>unicodeName, variants and publicIds not implemented.</li>
+<li>nameservers are populated from each nserver attribute.</li>
+<li>secureDNS is populated from ds-rdata attributes.</li>
+<li>secureDNS.zoneSigned is not implemented.</li>
+<li>secureDNS.delegationSigned is set if a ds-rdata attribute is found.</li>
+<li>secureDNS.maxSigLife is not implemented.</li>
+<li>secureDNS.dsData is populated from each ds-rdata attribute.</li>
+<li>secureDNS.dsData.events are not implemented.</li>
+<li>secureDNS.keyData is not implemented.</li>
+</ul>
+</td></tr>
   <tr><td>6.4</td><td><b>The IP Network Object Class:</b> 
 <ul>
 <li>"type" is set to value of status attribute.</li>
