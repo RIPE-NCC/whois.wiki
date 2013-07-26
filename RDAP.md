@@ -2,12 +2,7 @@ _This page is for documenting what we have implemented, and what we haven't._
 
 ### In Progress
 
-General:
 * Request to /rdap/ will redirect to /rdap-doc/ containing documentation in HTML format.
-
-For the IP object type:
-* parentHandle - on hold, will be implemented at a later stage.
-* links, rel=up - also on hold, will be implemented at the same time as parentHandle.
 
 ### Open Questions
 
