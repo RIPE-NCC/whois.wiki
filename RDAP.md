@@ -59,13 +59,11 @@ This section describes the implementations conformance with the draft RFC docume
   <tr><td>5.2</td><td><b>Links:</b>
 <ul>
 <li>TODO: ip parent link.</li>
-<li>TODO: notices rel and href empty values.</li> 
 <li>TODO: ip self value and href values.</li>
 </ul>
 </td></tr>
   <tr><td>5.3</td><td><b>Notices:</b>
 <ul>
-<li>TODO: empty title and description.</li>
 <li>TODO: need to have a self link in notices?</li> 
 <li>TODO: no terms of use under notices.</li>
 <li>TODO: do we need to state which source result came from? (Always RIPE).</li>
