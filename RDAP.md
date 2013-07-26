@@ -25,7 +25,11 @@ This section describes the implementations conformance with the draft RFC docume
   <tr><td>3</td><td><b>Use of JSON</b></td></tr>
   <tr><td>4</td><td><b>Common Data Types</b></td></tr>
   <tr><td>5</td><td><b>Common Data Structures</b></td></tr>
-  <tr><td>5.1</td><td><b>RDAP Conformance:</b>returns "rdap_level_0" with no custom extensions.</td></tr>
+  <tr><td>5.1</td><td><b>RDAP Conformance:</b>
+<ul>
+<li>returns "rdap_level_0" with no custom extensions.</li>
+</ul>
+</td></tr>
   <tr><td>5.2</td><td><b>Links:</b>
 <ul>
 <li>TODO: ip parent link.</li>
