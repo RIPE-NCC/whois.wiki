@@ -132,7 +132,7 @@ This section describes the implementations conformance with the draft RFC docume
 <li>"billing", "registrar", "reseller", "sponsor", "proxy" roles are not used.</li>
 </ul>
   </td></tr>
-  <tr><td>9.4</td><td><b>Variant Relations:</b> not currently set.</td></tr>
+  <tr><td>9.4</td><td><b>Variant Relations:</b> not implemented.</td></tr>
   <tr><td>10</td><td><b>Security Considerations:</b> TODO: needs code review.</td></tr>
   <tr><td>11</td><td><b>Internationalization Considerations</b></td></tr>
   <tr><td>11.1</td><td><b>Character encoding:</b>TODO: RIPE database is currently ISO-8859 (Latin-1) and not UTF-8</td></tr>
