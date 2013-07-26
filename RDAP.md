@@ -88,7 +88,13 @@ This section describes the implementations conformance with the draft RFC docume
 </td></tr>
   <tr><td>6.2</td><td><b>The Nameserver Object Class:</b> not implemented.</td></tr>
   <tr><td>6.3</td><td><b>The Domain Object Class:</b> unicodeName, variants and publicIds left out</td></tr>
-  <tr><td>6.4</td><td><b>The IP Network Object Class:</b> "type" is set to value of status attribute. For parentHandle, see above</td></tr>
+  <tr><td>6.4</td><td><b>The IP Network Object Class:</b> 
+<ul>
+<li>"type" is set to value of status attribute.</li>
+<li>parentHandle - on hold, will be implemented at a later stage.</li>
+<li>links, rel=up - also on hold, will be implemented at the same time as parentHandle.</li>
+</ul>
+</td></tr>
   <tr><td>6.5</td><td><b>Autonomous System Number Entity Object Class:</b> 
 <ul>
 <li>TODO: "type" is hardcoded to "DIRECT ALLOCATION", should this field be set?</li>
