@@ -84,7 +84,11 @@ This section describes the implementations conformance with the draft RFC docume
 </ul>
 </td></tr>
   <tr><td>6</td><td><b>Object Classes</b></td></tr>
-  <tr><td>6.1</td><td><b>The Entity Object Class:</b> roles, publicIds and asEventActor left out</td></tr>
+  <tr><td>6.1</td><td><b>The Entity Object Class:</b> 
+<ul>
+<li>roles, publicIds and asEventActor not implemented.</li>
+</ul>
+</td></tr>
   <tr><td>6.2</td><td><b>The Nameserver Object Class:</b> not implemented.</td></tr>
   <tr><td>6.3</td><td><b>The Domain Object Class:</b> unicodeName, variants and publicIds left out</td></tr>
   <tr><td>6.4</td><td><b>The IP Network Object Class:</b> "type" is set to value of status attribute. For parentHandle, see above</td></tr>
