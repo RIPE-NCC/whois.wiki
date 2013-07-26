@@ -116,7 +116,11 @@ This section describes the implementations conformance with the draft RFC docume
   <tr><td>8</td><td><b>Responding to help queries</b> Not implemented.</td></tr>
   <tr><td>9</td><td><b>IANA Considerations</b></td></tr>
   <tr><td>9.1</td><td><b>Status:</b> not implemented.</td></tr>
-  <tr><td>9.2</td><td><b>Event Actions</b></td></tr>
+  <tr><td>9.2</td><td><b>Event Actions</b>
+<ul>
+<li>Only "last changed" action used, set to object last updated date.</li>
+</ul>
+</td></tr>
   <tr><td>9.3</td><td><b>Roles</b>
 <ul>
 <li>Role field is empty for Person, Role, Organisation entity objects.</li>
