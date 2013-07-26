@@ -90,6 +90,7 @@ This section describes the implementations conformance with the draft RFC docume
 <li>vcard: {n,bday,anniversary,gender,lang,title,role,tz} fields not implemented.</li>
 <li>vcard: kind field is set to "individual" for person, "group" for role, and "org" for organisation.</li>
 <li>vcard address value is null.</li>
+<li>Embedded entities are not used (i.e. referenced objects are not included).</li>
 </ul>
 </td></tr>
   <tr><td>6.2</td><td><b>The Nameserver Object Class:</b> not implemented.</td></tr>
