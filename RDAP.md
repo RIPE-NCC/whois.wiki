@@ -113,6 +113,9 @@ This section describes the implementations conformance with the draft RFC docume
 </ul>
 </td></tr>
   <tr><td>7</td><td><b>Error response body</b></td></tr>
+<ul>
+<li>Not implemented.</li>
+</ul>
   <tr><td>8</td><td><b>Responding to help queries</b></td></tr>
   <tr><td>9</td><td><b>IANA Considerations</b></td></tr>
   <tr><td>9.1</td><td><b>Status:</b> not currently used.</td></tr>
