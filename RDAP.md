@@ -73,6 +73,7 @@ This section describes the implementations conformance with the draft RFC docume
 <ul>
 <li>populated from descr attributes in aut-num, inetnum, inet6num, organisation, domain objects. </li>
 <li>The remarks attribute in person and role objects are ignored, as they depend on context within the object.</li>
+<li>Links are not supported in Remarks.</li>
 </ul>
 </td></tr>
   <tr><td>5.4</td><td><b>Language:</b>
