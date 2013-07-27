@@ -18,7 +18,6 @@ _This page is for documenting what we have implemented, and what we haven't._
 * TODO: if client specifies "application/rdap+json" then "application/json" is returned.
 * TODO: remarks -> description should be an array (not single value).
 
-
 ### Conformance
 
 This section describes the implementations conformance with the draft RFC documents.
