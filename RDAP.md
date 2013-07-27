@@ -11,6 +11,7 @@ _This page is for documenting what we have implemented, and what we haven't._
 * Can there be multiple lang properties? Possible to have multiple language attributes in RPSL.
 * Media type "application/rdap+json" is not defined in draft-ietf-weirds-using-http-07, just a reference in the examples (removed from section 4.1).
 * draft-ietf-weirds-json-response-04 section 9.3 Roles define a "tech" role, but the examples in the same document use "technical"? Which word is correct?
+* TODO: if client specifies "application/rdap+json" then "application/json" is returned.
 
 ### Conformance
 
