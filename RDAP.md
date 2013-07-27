@@ -21,6 +21,7 @@ _This page is for documenting what we have implemented, and what we haven't._
 * TODO: response content type is always application/rdap+json (even if client requests application/json).
 * TODO: For 301 Moved Permanently add new URL to Location header, not Content-location header.
 * TODO: define base URLs for other RIRs (including scheme name).
+* TODO: application/rdap+json format is incorrect (no arrays) - does not match application/json.
 
 ### Conformance
 
