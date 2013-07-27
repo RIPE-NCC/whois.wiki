@@ -17,6 +17,7 @@ _This page is for documenting what we have implemented, and what we haven't._
 
 * TODO: if client specifies "application/rdap+json" then "application/json" is returned.
 * TODO: remarks -> description should be an array (not single value).
+* TODO: how to handle invalid URLs - will normally be caught by Jetty or Jersey - we need to intercept and send a JSON error response.
 
 ### Conformance
 
