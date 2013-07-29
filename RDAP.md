@@ -9,9 +9,12 @@ _This page is for documenting what we have implemented, and what we haven't._
 * How will search support for reverse domains be specified? Discussion at the moment is around forward domains.
 * Which format should be used for the lang property? The draft-json-response-04 document mentions a language identifier as described by [RFC5646], but this appears to allow either 2 or 3 letter language codes.
 * Can there be multiple lang properties? Possible to have multiple language attributes in RPSL.
-* Media type "application/rdap+json" is not defined in draft-ietf-weirds-using-http-07, just a reference in the examples (removed from section 4.1).
 * draft-ietf-weirds-json-response-04 section 9.3 Roles define a "tech" role, but the examples in the same document use "technical"? Which word is correct?
 * Should we use IANA data instead of GRS delegated stats data as a canonical source of which region a resource is in? There have been errors in delegated stats, some for extended periods of time. (APNIC will be using IANA and not GRS).
+
+### Closed Questions
+* Q. Media type "application/rdap+json" is not defined in draft-ietf-weirds-using-http-07, just a reference in the examples (removed from section 4.1).
+** A. Draft documents will be updated with this definition later.
 
 ### Open Issues
 
