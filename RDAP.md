@@ -18,7 +18,7 @@ _This page is for documenting what we have implemented, and what we haven't._
 
 ### Closed Questions
 * Q. Media type "application/rdap+json" is not defined in draft-ietf-weirds-using-http-07, just a reference in the examples (removed from section 4.1).
-** A. Draft documents will be updated with this definition later.
+ * A. Draft documents will be updated with this definition later.
 
 ### Open Issues
 
