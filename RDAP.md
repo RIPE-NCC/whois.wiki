@@ -7,6 +7,7 @@ _This page is for documenting what we have implemented, and what we haven't._
 ### Open Questions
 
 * How will search support for reverse domains be specified? Discussion at the moment is around forward domains.
+ * Return closest match (encompassing domain).
 * Which format should be used for the lang property? The draft-json-response-04 document mentions a language identifier as described by [RFC5646], but this appears to allow either 2 or 3 letter language codes.
 * Can there be multiple lang properties? Possible to have multiple language attributes in RPSL.
 * draft-ietf-weirds-json-response-04 section 9.3 Roles define a "tech" role, but the examples in the same document use "technical"? Which word is correct?
