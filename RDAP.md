@@ -176,7 +176,7 @@ This section describes the implementations conformance with the draft RFC docume
 <ul>
 <li>Previous reference to application/rdap+json has been removed, we support this content-type in the Accept request header, and will return it in the Content-type response header (if specified in the request).</li>
 <li>We also support the application/json content type.</li>
-<li>TODO: application/json is returned by default, is this correct?</li>
+<li>TODO: the client may send Accept header "application/json", "application/rdap+json" or both - the server must return the "application/rdap+json" header in all these cases.
 </ul>
  </td></tr>
   <tr><td>4.2</td><td><b>Query Parameters</b></td></tr>
