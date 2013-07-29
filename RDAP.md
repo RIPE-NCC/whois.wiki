@@ -95,7 +95,9 @@ This section describes the implementations conformance with the draft RFC docume
 <li>roles, publicIds and asEventActor not implemented.</li>
 <li>vcard: {n,bday,anniversary,gender,lang,title,role,tz} fields not implemented.</li>
 <li>vcard: kind field is set to "individual" for person, "group" for role, and "org" for organisation.</li>
-<li>vcard address value is null.</li>
+<li>vcard address value is null.
+<ul><li>This is because the address attributes are unstructured, so is added as a property and not a value.</li></ul>
+</li>
 <li>Embedded entities are not used (i.e. referenced objects are not included).</li>
 <li>Embedded entities will only contain the abuse contact (if found) for an ip or autnum.</li>
 <li>Entity object type will return a person, role or organisation object.</li>
