@@ -30,6 +30,8 @@ _This page is for documenting what we have implemented, and what we haven't._
 * TODO: application/rdap+json format is incorrect (no arrays) - does not match application/json.
 * TODO: what to do with as blocks? Should we return 404 even if the range is allocated but the number is not yet assigned? 
 * TODO: what to do with single as numbers - set the start and end addresses - treat it as a range with a single number.
+* TODO: we should not be returning 0/0 for an ip request, but instead the most accurate resource range, or redirect to another RIR.
+* TODO: how to handle multi-line address attributes (add as label) - treat as unstructured data, with vcard value null/empty.
 
 ### Conformance
 
