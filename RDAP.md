@@ -23,12 +23,13 @@ _This page is for documenting what we have implemented, and what we haven't._
 ### Open Issues
 
 * TODO: if client specifies "application/rdap+json" then "application/json" is returned.
-* TODO: remarks -> description should be an array (not single value).
 * TODO: how to handle invalid URLs - will normally be caught by Jetty or Jersey - we need to intercept and send a JSON error response.
 * TODO: response content type is always application/rdap+json (even if client requests application/json).
 * TODO: For 301 Moved Permanently add new URL to Location header, not Content-location header.
 * TODO: define base URLs for other RIRs (including scheme name).
 * TODO: application/rdap+json format is incorrect (no arrays) - does not match application/json.
+* TODO: what to do with as blocks? Should we return 404 even if the range is allocated but the number is not yet assigned? 
+* TODO: what to do with single as numbers - set the start and end addresses - treat it as a range with a single number.
 
 ### Conformance
 
