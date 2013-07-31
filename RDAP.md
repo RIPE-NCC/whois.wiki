@@ -22,12 +22,9 @@ _This page is for documenting what we have implemented, and what we haven't._
 
 ### Open Issues
 
-* TODO: if client specifies "application/rdap+json" then "application/json" is returned.
-* TODO: how to handle invalid URLs - will normally be caught by Jetty or Jersey - we need to intercept and send a JSON error response.
-* TODO: response content type is always application/rdap+json (even if client requests application/json).
+* TODO: how to handle invalid URLs - will normally be caught by Jetty or Jersey - we need to intercept and send a JSON error response (if including body).
 * TODO: For 301 Moved Permanently add new URL to Location header, not Content-location header.
 * TODO: define base URLs for other RIRs (including scheme name).
-* TODO: application/rdap+json format is incorrect (no arrays) - does not match application/json.
 * TODO: what to do with as blocks? Should we return 404 even if the range is allocated but the number is not yet assigned? 
 * TODO: what to do with single as numbers - set the start and end addresses - treat it as a range with a single number.
 * TODO: we should not be returning 0/0 for an ip request, but instead the most accurate resource range, or redirect to another RIR.
@@ -187,8 +184,8 @@ This section describes the implementations conformance with the draft RFC docume
   <tr><td>4.1</td><td><b>Accept Header:</b>
 <ul>
 <li>Previous reference to application/rdap+json has been removed, we support this content-type in the Accept request header, and will return it in the Content-type response header (if specified in the request).</li>
-<li>We also support the application/json content type.</li>
-<li>TODO: the client may send Accept header "application/json", "application/rdap+json" or both - the server must return the "application/rdap+json" header in all these cases.
+<li>Both "application/json" and "application/rdap+json" content types are supported.</li>
+<li>If the client sends an accept header "application/json", the response content type will be "application/rdap+json"</li>
 </ul>
  </td></tr>
   <tr><td>4.2</td><td><b>Query Parameters</b></td></tr>
