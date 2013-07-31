@@ -14,6 +14,7 @@ _This page is for documenting what we have implemented, and what we haven't._
 * Can there be multiple lang properties? Possible to have multiple language attributes in RPSL.
 * draft-ietf-weirds-json-response-04 section 9.3 Roles define a "tech" role, but the examples in the same document use "technical"? Which word is correct?
 * Should we use IANA data instead of GRS delegated stats data as a canonical source of which region a resource is in? There have been errors in delegated stats, some for extended periods of time.
+ * However, we have confirmed there are currently no resource overlaps between GRS delegated stats.
 * What is the difference between tech-c and zone-c in a domain object? Are they being used differently - do we need to separate them.
 
 ### Closed Questions
