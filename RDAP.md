@@ -192,7 +192,11 @@ This section describes the implementations conformance with the draft RFC docume
   <tr><td>4.2</td><td><b>Query Parameters</b></td></tr>
   <tr><td>5</td><td><b>Types of HTTP Response</b></td></tr>
   <tr><td>5.1</td><td><b>Positive Answers</b></td></tr>
-  <tr><td>5.2</td><td><b>Redirects</b></td></tr>
+  <tr><td>5.2</td><td><b>Redirects</b>
+  <ul>
+  <li>TODO: what is the correct content-type on a 301 redirect (leave it out?)</li>
+  </ul>
+  </td></tr>
   <tr><td>5.3</td><td><b>Negative Answers</b>
 <ul>
 <li>TODO: We need to return 404 Not Found if no object found, rather than bad request.</li>
