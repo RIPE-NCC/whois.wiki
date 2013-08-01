@@ -44,7 +44,6 @@ _This page is for documenting what we have implemented, and what we haven't._
 * Remove syntax checking for entities, do not return bad request? 
  * Syntax format may differ between RIRs, allow for that (return 404 or 301,  not 400).
 
-
 ### Conformance
 
 This section describes the implementations conformance with the draft RFC documents.
