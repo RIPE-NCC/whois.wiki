@@ -197,9 +197,9 @@ This section describes the implementations conformance with the draft RFC docume
   <tr><td>4</td><td><b>Queries</b></td></tr>
   <tr><td>4.1</td><td><b>Accept Header:</b>
 <ul>
-<li>Previous reference to application/rdap+json has been removed, we support this content-type in the Accept request header, and will return it in the Content-type response header (if specified in the request).</li>
 <li>Both "application/json" and "application/rdap+json" content types are supported.</li>
-<li>If the client sends an accept header "application/json", the response content type will be "application/rdap+json"</li>
+<li>We always return the content type "application/rdap+json".</li>
+<li>If the client sends an accept header "application/json", the response content type will be "application/rdap+json".</li>
 </ul>
  </td></tr>
   <tr><td>4.2</td><td><b>Query Parameters</b></td></tr>
