@@ -1,4 +1,3 @@
-## Open your shell init script to make changes specified in each paragraphs
 
 * For Mac OS X create or update the file `~/.bash_profile`.
 * Some paths may need to be modified based on your local configuration.
@@ -6,18 +5,16 @@
 
 ## Java
 * Download and install JDK 1.7
-* Update init script
+* Add the following to `~/.bash_profile` (with the correct path)
 
 ```bash
-# Java
 export JAVA_HOME=/Library/Java/JavaVirtualMachines/1.7.0_33-b03-424.jdk/Contents/Home
 ````
 
 ## Maven
 * Download and install Maven 3 (http://maven.apache.org)
-* Update init script:
+* Update `~/.bash_profile`:
 ```bash
-# Maven
 function mci() { mvn clean install "$@" ;}
 export MAVEN_OPTS=-Xmx1024m
 ````
@@ -46,7 +43,7 @@ If you have access to the ripe repository, update your maven settings in `~/.m2/
 * Download Git completion (https://github.com/git/git/blob/master/contrib/completion/git-completion.bash)
 * Follow instructions in `git-completion.bash` for installation
 * Download and install Git bash (https://github.com/git/git/blob/master/contrib/completion/git-prompt.sh)
-* Update init script
+* Update `~/.bash_profile`
 
 ```bash
 # Git
@@ -58,7 +55,7 @@ PS1='\u@local:\w$(__git_ps1 " (%s)")\$ '
 ## MySQL
 
 ### Installation
-* Install Mysql locally (we are using 5.1.61 in production)
+* Install Mysql locally
 
 #### MacPorts (recommended)
 ```bash
@@ -78,7 +75,7 @@ sudo port load mysql5-server
 ````
 
 
-Add aliasses for starting / stopping in init script (optional)
+Add aliases for starting / stopping in `~/.bash_profile` (optional)
 
 ```bash
 #MySQL
