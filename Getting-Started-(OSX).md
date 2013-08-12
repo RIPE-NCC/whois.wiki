@@ -1,7 +1,6 @@
-
 * For Mac OS X create or update the file `~/.bash_profile`.
 * Some paths may need to be modified based on your local configuration.
-* Source init script after making changes `. ~/.bash_profile`.
+* Source init script after making changes: `. ~/.bash_profile`.
 
 ## Java
 * Download and install JDK 1.7
