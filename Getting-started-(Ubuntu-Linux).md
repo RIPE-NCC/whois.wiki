@@ -6,7 +6,7 @@ Note, we are exclusively using InnoDB from mysql. For development it is recommen
 
 ```
 innodb_flush_log_at_trx_commit=2
-````
+```
 
 # Add mysql user
 ```
