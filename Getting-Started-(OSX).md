@@ -9,12 +9,12 @@ Getting started with whois database development.
 * Source init script after making changes `. ~/.bash_profile`.
 
 ## Java
-* Download and install JDK 1.6
+* Download and install JDK 1.7
 * Update init script
 
 ```bash
 # Java
-export JAVA_HOME=/Library/Java/JavaVirtualMachines/1.6.0_33-b03-424.jdk/Contents/Home
+export JAVA_HOME=/Library/Java/JavaVirtualMachines/1.7.0_33-b03-424.jdk/Contents/Home
 ````
 
 ## Maven
