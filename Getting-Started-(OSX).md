@@ -1,7 +1,3 @@
-Getting started with whois database development.
-
-# Local environment
-
 ## Open your shell init script to make changes specified in each paragraphs
 
 * For Mac OS X create or update the file `~/.bash_profile`.
