@@ -18,7 +18,9 @@ There are multiple goals for different types of tests
 ## Release
 
 To make a release: `mvn clean install -Prelease`
+
 To perform a release: `mvn clean release:prepare release:perform -Prelease`
+
 (performing a release updates version in pom.xml, commits+pushes to git, tried to push artifacts to repo, etc..., whereas making a release will simply make a shaded jar using the current version in pom.xml, nothing else)
 
 The release jar will be created in `whois-db/target/whois-db-<pom-xml-version>.jar`
