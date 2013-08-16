@@ -7,5 +7,3 @@
 * [Installation instructions](https://github.com/RIPE-NCC/whois/wiki/Installation-instructions)
 
 * [Coding Standard](https://github.com/RIPE-NCC/whois/wiki/Coding-standard)
-
-* [RIPE REST API](https://github.com/RIPE-NCC/whois/wiki/RIPE-REST-API)
