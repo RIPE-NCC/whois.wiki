@@ -10,8 +10,12 @@ Lookup geolocation and language attributes for a particular IPv4 or IPv6 address
 The response format is specified using a HTTP Accept header. If not specified, the default response format is XML.
 
 Example request using the CURL command:
+<pre>
 curl https://rest.db.ripe.net/geolocation?source=test&ipkey=10.0.0.0
+</pre>
+
 Example XML response:
+<pre>
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <whois-resources xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 xmlns:xlink="http://www.w3.org/1999/xlink" service="geolocation-finder"
@@ -26,6 +30,8 @@ xsi:noNamespaceSchemaLocation="http://rest.db.ripe.net/api-doc/whois-resources.x
 </language>
 </geolocation-attributes>
 </whois-resources>
+</pre>
+
 Example JSON response:
 {
 "whois-resources": {
