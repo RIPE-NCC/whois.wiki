@@ -46,14 +46,17 @@ Clients can also append an extension of `.xml` or `.json` to the request URL ins
 
 # Status Codes
 
-Client applications should use the HTTP status code to detect the result of an operation. Any error message text is intended as a description only, and may change at any time.
+Client applications should use the HTTP status code to detect the result of an operation. A plain-text error message may be returned on error, however, it is intended as a description only, and may change at any time.
 
 Possible reasons for various HTTP status codes are as follows:
 
-HTTP Status Code	Cause
-Bad Request (400)	The service is unable to understand and process the query.
-Forbidden (403)	Query limit exceeded.
-Not Found (404)	No results were found on a search request, or an attempt was made to change a non-existant object.
-Conflict (409)	The request couldn't be accepted because some integrity constraint was violated.
-Internal Server Error (500)	The server encountered an unexpected condition which prevented it from fulfilling the request.
-A complete list of HTTP status codes is available here: http://www.iana.org/assignments/http-status-codes .
+
+HTTP Status Code | Cause
+--- | ---
+Bad Request (400) | The service is unable to understand and process the query.
+Forbidden (403) | Query limit exceeded.
+Not Found (404) | No results were found on a search request, or an attempt was made to change a non-existant object.
+Conflict (409) | The request couldn't be accepted because some integrity constraint was violated.
+Internal Server Error (500) | The server encountered an unexpected condition which prevented it from fulfilling the request.
+
+A complete list of HTTP status codes is available here: http://www.iana.org/assignments/http-status-codes.
