@@ -1,5 +1,3 @@
-### /geolocation
-
 ***
 Mount Point: /geolocation
 ***
