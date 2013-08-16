@@ -1,4 +1,4 @@
-* [Getting started with OSX](Getting-Started-on-OSX)
+* [Getting started with OSX](wiki/Getting-Started-on-OSX)
 
 * [Getting started with Ubuntu Linux](Getting-started-on-Ubuntu-Linux)
 
