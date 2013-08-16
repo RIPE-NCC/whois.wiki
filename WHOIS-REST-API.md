@@ -35,16 +35,16 @@ Unlike the other update interfaces (Mail Update and Syncupdates), the Update Ser
 
 All services support the standard HTTP/1.1 content negotiation method.
 
-The client should specify the desired response format using the "Accept" header in the HTTP request. If unspecified, it defaults to XML. The HTTP response will include a "Content-Type" header, and the response body will be encoded in the requested format.
+The client should specify the desired response format using the `Accept:` header in the HTTP request. If unspecified, it defaults to XML. The HTTP response will include a `Content-Type:` header, and the response body will be encoded in the requested format.
 
 The possible values that you can specify for the Accept header are:
 
 * `application/xml` or `text/xml` for XML
 * `application/json` or `text/json` for JSON
 
-Clients can also append an extension of .xml or .json to the request URL instead of setting an Accept header. The server will return a response in the appropriate format for that given extension.
-Status Codes
-In compliance with the REST paradigm any error information is returned in the form of a standard HTTP response with an HTTP status code describing the error and a plain-text body message describing the error.
+Clients can also append an extension of `.xml` or `.json` to the request URL instead of setting an `Accept:` header. The server will return a response in the appropriate format for that given extension.
+
+# Status Codes
 
 Client applications should use the HTTP status code to detect the result of an operation. Any error message text is intended as a description only, and may change at any time.
 
