@@ -1,4 +1,5 @@
 Lookup geolocation and language attributes for a particular IPv4 or IPv6 address.
+Returns geolocation information for the specified address.
 
 ### Resources
 
@@ -14,10 +15,8 @@ Lookup geolocation and language attributes for a particular IPv4 or IPv6 address
 	
 ### Response Body
 
-|element:|whois-resources|
-|media types:|application/xml, text/json, text/xml, application/json|
-
-Returns geolocation information for the specified address.
+* element: `whois-resources`
+* media types: `application/xml`, `text/json`, `text/xml`, `application/json`
 
 ### Status Codes
 |code|description|
