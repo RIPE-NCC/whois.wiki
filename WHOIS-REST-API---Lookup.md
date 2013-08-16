@@ -1,3 +1,5 @@
+### lookup {source} {objectType} {key}
+
 ***
 Mount Point: /lookup
 ***
@@ -171,4 +173,3 @@ Returns the lookup result.
 |----|-----------|
 |200|Object found for the specified key|
 |404|The query didn't return any valid object|
-
