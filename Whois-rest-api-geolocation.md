@@ -1,5 +1,3 @@
-## Description
-
 Lookup geolocation and language attributes for a particular IPv4 or IPv6 address.
 
 The response format is specified using a HTTP Accept header. If not specified, the default response format is XML.
