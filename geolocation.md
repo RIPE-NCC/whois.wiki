@@ -10,9 +10,10 @@ Lookup geolocation and language attributes for a particular IPv4 or IPv6 address
 The response format is specified using a HTTP Accept header. If not specified, the default response format is XML.
 
 Example request using the CURL command:
-<pre>
+```bash
 curl https://rest.db.ripe.net/geolocation?source=test&ipkey=10.0.0.0
-</pre>
+````
+
 
 Example XML response:
 <pre>
