@@ -1,4 +1,4 @@
-* [Getting started with OSX](https://github.com/RIPE-NCC/whois/wiki/Getting-Started-%28OSX%29)
+* [Getting started with OSX](Getting-Started-(OSX))
 
 * [Getting started with Ubuntu Linux](https://github.com/RIPE-NCC/whois/wiki/Getting-started-%28Ubuntu-Linux%29)
 
