@@ -8,16 +8,14 @@ Lookup geolocation and language attributes for a particular IPv4 or IPv6 address
 * `https://rest-test.db.ripe.net/geolocation`
 
 ### Parameters
-|name|description|type|default|
-|----|-----------|----|-------|
-|source|Source name (TEST or RIPE)|query|	
-|ipkey|IPv4 or IPv6 address|query|
+|name|description|
+|----|-----------|
+|ipkey|IPv4 or IPv6 address|
 	
 ### Response Body
 
-|element|whois-resources|
-|--------|---------------|
-|media types|application/xml, text/json, text/xml, application/json|
+|element:|whois-resources|
+|media types:|application/xml, text/json, text/xml, application/json|
 
 Returns geolocation information for the specified address.
 
