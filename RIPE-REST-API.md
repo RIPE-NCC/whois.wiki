@@ -1,35 +1,39 @@
-Introduction
-Welcome to the RIPE Database REST API documentation.
+# Introduction
 
-These pages are auto-generated from the source code at compilation time, so should accurately describe the current behaviour of the deployed code.
+All the services are also accessible via HTTPS. Where sensitive data (e.g. passwords) is involved, HTTPS is mandatory.
 
-These REST services are invoked via HTTP requests, using the HTTP method that is most appropriate. The HTTP response contains a status code, some headers and the body data.
 
-All the services are accessible via HTTPS.
-As the update services use cleartext passwords for authentication, it is highly recommended to use HTTPS.
-Query Services
-geolocation
-lookup
-metadata (list sources)
-metadata (object template for given object type)
-search
-versions
-version
+## Query Services
+
 The Query Services are REST interfaces that can be used to search for, or directly lookup, RIPE database objects.
 
-Update Services
-REST Services
-create
-modify
-update
-delete
+* geolocation
+* lookup
+* metadata (list sources)
+* metadata (object template for given object type)
+* search
+* versions
+* version
+
+
+## Update Services
+
+* create
+* modify
+* update
+* delete
+
 The Update Services are REST interfaces that you can use to create, update and delete RIPE database objects.
 
 Unlike the other update interfaces (Mail Update and Syncupdates), the Update Services accepts only a single object per request.
 
-Syncupdates
-syncupdates
-Content Negotiation
+## Syncupdates
+
+* syncupdates
+
+
+## Content Negotiation
+
 All services support the standard HTTP/1.1 content negotiation method.
 
 The client should specify the desired response format using the "Accept" header in the HTTP request. If the response format is not specified, then the default response format will be XML. The HTTP response will include a "Content-Type" header, and the response body will be encoded in the requested format.
