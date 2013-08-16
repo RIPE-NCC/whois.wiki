@@ -1,4 +1,4 @@
-### lookup {source} {objectType} {key}
+### /lookup/{source}/{objectType}/{key}
 
 ***
 Mount Point: /lookup
