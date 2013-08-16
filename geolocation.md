@@ -77,6 +77,7 @@ For further background information on the Geolocation feature, refer to the RIPE
 ### Response Body
 
 |element:|whois-resources|
+|--------|---------------|
 |media types:|application/xml
 text/json
 text/xml
