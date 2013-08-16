@@ -15,7 +15,7 @@ curl https://rest.db.ripe.net/geolocation?source=test&ipkey=10.0.0.0
 ```
 
 Example XML response:
-```
+```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <whois-resources xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 xmlns:xlink="http://www.w3.org/1999/xlink" service="geolocation-finder"
@@ -33,7 +33,7 @@ xsi:noNamespaceSchemaLocation="http://rest.db.ripe.net/api-doc/whois-resources.x
 ```
 
 Example JSON response:
-```
+```json
 {
 "whois-resources": {
 "service": "geolocation-finder",
@@ -78,10 +78,7 @@ For further background information on the Geolocation feature, refer to the RIPE
 
 |element:|whois-resources|
 |--------|---------------|
-|media types:|application/xml
-text/json
-text/xml
-application/json|
+|media types:|application/xml, text/json, text/xml, application/json|
 
 Returns geolocation information for the specified address.
 
