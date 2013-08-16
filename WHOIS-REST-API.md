@@ -35,7 +35,7 @@ Unlike the other update interfaces (Mail Update and Syncupdates), the Update Ser
 
 All services support the standard HTTP/1.1 content negotiation method.
 
-The client should specify the desired response format using the "Accept" header in the HTTP request. If the response format is not specified, then the default response format will be XML. The HTTP response will include a "Content-Type" header, and the response body will be encoded in the requested format.
+The client should specify the desired response format using the "Accept" header in the HTTP request. If unspecified, it defaults to XML. The HTTP response will include a "Content-Type" header, and the response body will be encoded in the requested format.
 
 The possible values that you can specify for the Accept header are:
 "application/xml" or "text/xml" for XML
