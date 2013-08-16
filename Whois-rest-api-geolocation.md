@@ -35,12 +35,12 @@ xsi:noNamespaceSchemaLocation="http://rest.db.ripe.net/api-doc/whois-resources.x
 Example JSON response:
 ```json
 {
-"whois-resources": {
-"service": "geolocation-finder",
-"link": {
-"xlink:type": "locator",
-"xlink:href": "https://rest.db.ripe.net/geolocation?source=test&ipkey=10.0.0.0"
-},
+  "whois-resources": {
+  "service": "geolocation-finder",
+  "link": {
+    "xlink:type": "locator",
+    "xlink:href": "https://rest.db.ripe.net/geolocation?source=test&ipkey=10.0.0.0"
+   },
 "geolocation-attributes": {
 "location": [
 {
@@ -76,9 +76,9 @@ For further background information on the Geolocation feature, refer to the RIPE
 	
 ### Response Body
 
-|element:|whois-resources|
+|element|whois-resources|
 |--------|---------------|
-|media types:|application/xml, text/json, text/xml, application/json|
+|media types|application/xml, text/json, text/xml, application/json|
 
 Returns geolocation information for the specified address.
 
@@ -87,7 +87,3 @@ Returns geolocation information for the specified address.
 |----|-----------|
 |200|Geolocation and/or language data was found for the specified address|
 |404|No geolocation data found, or the address does not exist|
-
-
-
-
