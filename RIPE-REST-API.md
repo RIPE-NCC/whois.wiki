@@ -8,7 +8,7 @@ All the services are also accessible via HTTPS. Where sensitive data (e.g. passw
 The Query Services are REST interfaces that can be used to search for, or directly lookup, RIPE database objects.
 
 * [geolocation](WHOIS-REST-API-geolocation)
-* [lookup](lookup)
+* [lookup](WHOIS-REST-API-lookup)
 * metadata (list sources)
 * metadata (object template for given object type)
 * search
