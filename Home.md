@@ -7,3 +7,5 @@
 * [Installation instructions](https://github.com/RIPE-NCC/whois/wiki/Installation-instructions)
 
 * [Coding Standard](https://github.com/RIPE-NCC/whois/wiki/Coding-standard)
+
+[I'm a reference-style link][Arbitrary case-insensitive reference text]
