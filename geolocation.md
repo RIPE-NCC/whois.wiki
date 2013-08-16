@@ -10,13 +10,12 @@ Lookup geolocation and language attributes for a particular IPv4 or IPv6 address
 The response format is specified using a HTTP Accept header. If not specified, the default response format is XML.
 
 Example request using the CURL command:
-```bash
+```
 curl https://rest.db.ripe.net/geolocation?source=test&ipkey=10.0.0.0
-````
-
+```
 
 Example XML response:
-<pre>
+```
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <whois-resources xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 xmlns:xlink="http://www.w3.org/1999/xlink" service="geolocation-finder"
@@ -31,9 +30,10 @@ xsi:noNamespaceSchemaLocation="http://rest.db.ripe.net/api-doc/whois-resources.x
 </language>
 </geolocation-attributes>
 </whois-resources>
-</pre>
+```
 
 Example JSON response:
+```
 {
 "whois-resources": {
 "service": "geolocation-finder",
@@ -63,22 +63,26 @@ Example JSON response:
 }
 }
 }
+```
+
 For further background information on the Geolocation feature, refer to the RIPE Labs article here: https://labs.ripe.net/Members/denis/geolocation-prototype-for-ripe-database
 
 
-Parameters
-name	description	type	default
-source	 Source name (TEST or RIPE)	query	
-ipkey	 IPv4 or IPv6 address	query	
-Response Body
+### Parameters
+|name|description|type|default|
+|source|Source name (TEST or RIPE)|query|	
+|ipkey|IPv4 or IPv6 address|query|
+	
+### Response Body
 element:	whois-resources
 media types:	application/xml
 text/json
 text/xml
 application/json
+
 Returns geolocation information for the specified address.
 
-Status Codes
-code	description
-200	 Geolocation and/or language data was found for the specified address
-404	 No geolocation data found, or the address does not exist
+### Status Codes
+|code|description|
+|200|Geolocation and/or language data was found for the specified address|
+|404|No geolocation data found, or the address does not exist|
