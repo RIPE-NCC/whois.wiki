@@ -9,19 +9,18 @@ The Query Services are REST interfaces that can be used to search for, or direct
 
 * [geolocation](WHOIS-REST-API-geolocation)
 * [lookup](WHOIS-REST-API-lookup)
-* metadata (list sources)
-* metadata (object template for given object type)
-* search
-* versions
-* [version version (testing)](WHOIS-REST-API-version)
+* [metadata](WHOIS-REST-API-metadata)
+* [search](WHOIS-REST-API-search)
+* [versions](WHOIS-REST-API-versions)
+* [version](WHOIS-REST-API-version)
 
 
 ## Update Services
 
-* create
-* modify
-* update
-* delete
+* [create](WHOIS-REST-API-create)
+* [modify](WHOIS-REST-API-modify)
+* [update](WHOIS-REST-API-update)
+* [delete](WHOIS-REST-API-delete)
 
 The Update Services are REST interfaces that you can use to create, update and delete RIPE database objects.
 
@@ -29,7 +28,7 @@ Unlike the other update interfaces (Mail Update and Syncupdates), the Update Ser
 
 ## Syncupdates
 
-* syncupdates
+* [syncupdates](WHOIS-REST-API-syncupdates)
 
 
 ## Content Negotiation
