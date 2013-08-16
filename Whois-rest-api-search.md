@@ -80,7 +80,16 @@ Example of response in XML:
 
 Example JSON response:
 ```json
-
+{"whois-resources": {
+"parameters": {
+"inverse-lookup": {
+"inverse-attribute": []
+},
+"type-filters": {
+"type-filter": []
+},
+"flags": {
+"flag": [
 {
 "value": "B"
 }
@@ -261,5 +270,4 @@ Returns the query result.
 |200|Search successful|
 |400|Illegal input - incorrect value in one or more of the parameters|
 |404|No object(s) found|
-
 
