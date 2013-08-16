@@ -80,3 +80,158 @@ Returns all available sources.
 |----|-----------|
 |200|Request successful
 |
+
+
+***
+
+### /metadata/templates/{objectType}
+
+***
+Mount Point: /metadata/templates/{objectType}
+***
+
+### GET
+***
+
+The RPSL template for given object type.
+
+Example querying for the template of PERSON:
+```
+http://rest.db.ripe.net/metadata/templates/person.xml
+```
+
+Example XML response:
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<template-resources xmlns:xlink="http://www.w3.org/1999/xlink" service="getObjectTemplate">
+<link xlink:type="locator" xlink:href="http://rest.db.ripe.net/metadata/templates/person"/>
+<templates>
+<template type="person">
+<source id="ripe"/>
+<attributes>
+<attribute name="person" requirement="MANDATORY" cardinality="SINGLE" keys="LOOKUP_KEY"/>
+<attribute name="address" requirement="MANDATORY" cardinality="MULTIPLE" keys=""/>
+<attribute name="phone" requirement="MANDATORY" cardinality="MULTIPLE" keys=""/>
+<attribute name="fax-no" requirement="OPTIONAL" cardinality="MULTIPLE" keys=""/>
+<attribute name="e-mail" requirement="OPTIONAL" cardinality="MULTIPLE" keys="LOOKUP_KEY"/>
+<attribute name="org" requirement="OPTIONAL" cardinality="MULTIPLE" keys="INVERSE_KEY"/>
+<attribute name="nic-hdl" requirement="MANDATORY" cardinality="SINGLE" keys="PRIMARY_KEY LOOKUP_KEY"/>
+<attribute name="remarks" requirement="OPTIONAL" cardinality="MULTIPLE" keys=""/>
+<attribute name="notify" requirement="OPTIONAL" cardinality="MULTIPLE" keys="INVERSE_KEY"/>
+<attribute name="abuse-mailbox" requirement="OPTIONAL" cardinality="MULTIPLE" keys="INVERSE_KEY"/>
+<attribute name="mnt-by" requirement="MANDATORY" cardinality="MULTIPLE" keys="INVERSE_KEY"/>
+<attribute name="changed" requirement="MANDATORY" cardinality="MULTIPLE" keys=""/>
+<attribute name="source" requirement="MANDATORY" cardinality="SINGLE" keys=""/>
+</attributes>
+</template>
+</templates>
+</template-resources>
+```
+
+Example JSON response:
+```json
+{
+"template-resources" : {
+"service" : "getObjectTemplate",
+"link" : {
+"xlink:type" : "locator",
+"xlink:href" : "http://rest.db.ripe.net/metadata/templates/person"
+},
+"templates" : {
+"template" : [ {
+"type" : "person",
+"source" : {
+"id" : "ripe"
+},
+"attributes" : {
+"attribute" : [ {
+"name" : "person",
+"requirement" : "MANDATORY",
+"cardinality" : "SINGLE",
+"keys" : [ "LOOKUP_KEY" ]
+}, {
+"name" : "address",
+"requirement" : "MANDATORY",
+"cardinality" : "MULTIPLE",
+"keys" : [ ]
+}, {
+"name" : "phone",
+"requirement" : "MANDATORY",
+"cardinality" : "MULTIPLE",
+"keys" : [ ]
+}, {
+"name" : "fax-no",
+"requirement" : "OPTIONAL",
+"cardinality" : "MULTIPLE",
+"keys" : [ ]
+}, {
+"name" : "e-mail",
+"requirement" : "OPTIONAL",
+"cardinality" : "MULTIPLE",
+"keys" : [ "LOOKUP_KEY" ]
+}, {
+"name" : "org",
+"requirement" : "OPTIONAL",
+"cardinality" : "MULTIPLE",
+"keys" : [ "INVERSE_KEY" ]
+}, {
+"name" : "nic-hdl",
+"requirement" : "MANDATORY",
+"cardinality" : "SINGLE",
+"keys" : [ "PRIMARY_KEY", "LOOKUP_KEY" ]
+}, {
+"name" : "remarks",
+"requirement" : "OPTIONAL",
+"cardinality" : "MULTIPLE",
+"keys" : [ ]
+}, {
+"name" : "notify",
+"requirement" : "OPTIONAL",
+"cardinality" : "MULTIPLE",
+"keys" : [ "INVERSE_KEY" ]
+}, {
+"name" : "abuse-mailbox",
+"requirement" : "OPTIONAL",
+"cardinality" : "MULTIPLE",
+"keys" : [ "INVERSE_KEY" ]
+}, {
+"name" : "mnt-by",
+"requirement" : "MANDATORY",
+"cardinality" : "MULTIPLE",
+"keys" : [ "INVERSE_KEY" ]
+}, {
+"name" : "changed",
+"requirement" : "MANDATORY",
+"cardinality" : "MULTIPLE",
+"keys" : [ ]
+}, {
+"name" : "source",
+"requirement" : "MANDATORY",
+"cardinality" : "SINGLE",
+"keys" : [ ]
+} ]
+}
+} ]
+}
+}
+}
+```
+
+### Parameters
+|name|description|type|default|
+|----|-----------|----|-------|
+|objectType|The object type for which the template is requested|
+
+### Response Body
+
+|element:|(custom)|
+|--------|---------------|
+|media types:|application/xml, application/json|
+
+Returns the object template for requested type
+
+### Status Codes
+|code|description|
+|----|-----------|
+|200|Request successful|
+|400|Illegal input - incorrect objectType|
