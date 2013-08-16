@@ -13,7 +13,7 @@ The Query Services are REST interfaces that can be used to search for, or direct
 * metadata (object template for given object type)
 * search
 * versions
-* [version](WHOIS-REST-API-version)
+* [version version](WHOIS-REST-API-version)
 
 
 ## Update Services
