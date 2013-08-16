@@ -70,19 +70,27 @@ For further background information on the Geolocation feature, refer to the RIPE
 
 ### Parameters
 |name|description|type|default|
+|----|-----------|----|-------|
 |source|Source name (TEST or RIPE)|query|	
 |ipkey|IPv4 or IPv6 address|query|
 	
 ### Response Body
-element:	whois-resources
-media types:	application/xml
+
+|element:|whois-resources|
+|media types:|application/xml
 text/json
 text/xml
-application/json
+application/json|
 
 Returns geolocation information for the specified address.
 
 ### Status Codes
 |code|description|
+|----|-----------|
 |200|Geolocation and/or language data was found for the specified address|
 |404|No geolocation data found, or the address does not exist|
+
+
+
+
+
