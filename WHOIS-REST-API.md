@@ -56,20 +56,3 @@ Not Found (404)	No results were found on a search request, or an attempt was mad
 Conflict (409)	The request couldn't be accepted because some integrity constraint was violated.
 Internal Server Error (500)	The server encountered an unexpected condition which prevented it from fulfilling the request.
 A complete list of HTTP status codes is available here: http://www.iana.org/assignments/http-status-codes .
-
-REST Resources
-This API supports a Representational State Transfer (REST) model for accessing a set of resources through a fixed set of operations. The following resources are accessible through the RESTful model:
-
-/create
-/delete/{objectType}/{key}
-/geolocation
-/lookup/{source}/{objectType}/{key}
-/metadata/sources
-/metadata/templates/{objectType}
-/modify/{objectType}/{key}
-/search
-/syncupdates/{source}
-/update/{objectType}/{key}
-/version/{version}/{key}
-/versions/{key}
-There is also a WADL document describing the REST API.
