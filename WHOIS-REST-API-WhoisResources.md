@@ -28,5 +28,32 @@ When returning data, it is done in a uniform format to avoid needless repetition
 ```
 
 ```json
-
+{
+    "service": "...",
+    "link": {
+        "type": "...",
+        "href": "..."
+    },
+    "parameters": { },
+    "objects": {
+        "object": [
+            { },
+            { }
+        ]
+    },
+    "sources": {
+        "source": [
+            { },
+            { }
+        ]
+    },
+    "grs-sources": {
+        "source": [
+            { },
+            { }
+        ]
+    },
+    "geolocation-attributes": { },
+    "versions": { }
+}
 ```
