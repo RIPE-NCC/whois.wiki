@@ -18,17 +18,17 @@ Example XML response:
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <whois-resources xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-xmlns:xlink="http://www.w3.org/1999/xlink" service="geolocation-finder"
-xsi:noNamespaceSchemaLocation="http://rest.db.ripe.net/api-doc/whois-resources.xsd">
-<link xlink:type="locator" xlink:href="https://rest.db.ripe.net/geolocation?source=test&ipkey=10.0.0.0"/>
-<geolocation-attributes>
-<location value="52.375599 4.899902">
-<link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/test/inetnum/10.0.0.0 - 10.255.255.255"/>
-</location>
-<language value="EN">
-<link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/test/inetnum/10.0.0.0 - 10.255.255.255"/>
-</language>
-</geolocation-attributes>
+                 xmlns:xlink="http://www.w3.org/1999/xlink" service="geolocation-finder"
+                 xsi:noNamespaceSchemaLocation="http://rest.db.ripe.net/api-doc/whois-resources.xsd">
+    <link xlink:type="locator" xlink:href="https://rest.db.ripe.net/geolocation?source=test&ipkey=10.0.0.0"/>
+    <geolocation-attributes>
+        <location value="52.375599 4.899902">
+            <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/test/inetnum/10.0.0.0 - 10.255.255.255"/>
+        </location>
+        <language value="EN">
+            <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/test/inetnum/10.0.0.0 - 10.255.255.255"/>
+        </language>
+    </geolocation-attributes>
 </whois-resources>
 ```
 
