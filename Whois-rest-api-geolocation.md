@@ -1,15 +1,33 @@
-***
-Mount Point: /geolocation
-***
-
-### GET
-***
+## Description
 
 Lookup geolocation and language attributes for a particular IPv4 or IPv6 address.
 
 The response format is specified using a HTTP Accept header. If not specified, the default response format is XML.
 
-Example request using the CURL command:
+
+### Parameters
+|name|description|type|default|
+|----|-----------|----|-------|
+|source|Source name (TEST or RIPE)|query|	
+|ipkey|IPv4 or IPv6 address|query|
+	
+### Response Body
+
+|element|whois-resources|
+|--------|---------------|
+|media types|application/xml, text/json, text/xml, application/json|
+
+Returns geolocation information for the specified address.
+
+### Status Codes
+|code|description|
+|----|-----------|
+|200|Geolocation and/or language data was found for the specified address|
+|404|No geolocation data found, or the address does not exist|
+
+
+## Examples
+
 ```
 curl https://rest.db.ripe.net/geolocation?source=test&ipkey=10.0.0.0
 ```
@@ -66,24 +84,3 @@ Example JSON response:
 ```
 
 For further background information on the Geolocation feature, refer to the RIPE Labs article here: https://labs.ripe.net/Members/denis/geolocation-prototype-for-ripe-database
-
-
-### Parameters
-|name|description|type|default|
-|----|-----------|----|-------|
-|source|Source name (TEST or RIPE)|query|	
-|ipkey|IPv4 or IPv6 address|query|
-	
-### Response Body
-
-|element|whois-resources|
-|--------|---------------|
-|media types|application/xml, text/json, text/xml, application/json|
-
-Returns geolocation information for the specified address.
-
-### Status Codes
-|code|description|
-|----|-----------|
-|200|Geolocation and/or language data was found for the specified address|
-|404|No geolocation data found, or the address does not exist|
