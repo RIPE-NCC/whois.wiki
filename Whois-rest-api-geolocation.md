@@ -1,7 +1,14 @@
+
 Lookup geolocation and language attributes for a particular IPv4 or IPv6 address.
 
 The response format is specified using a HTTP Accept header. If not specified, the default response format is XML.
 
+### Resources
+
+* `http://rest.db.ripe.net/geolocation`
+* `https://rest.db.ripe.net/geolocation`
+* `http://rest-test.db.ripe.net/geolocation`
+* `https://rest-test.db.ripe.net/geolocation`
 
 ### Parameters
 |name|description|type|default|
