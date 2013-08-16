@@ -1,6 +1,6 @@
-* [Getting started with OSX](Getting-Started-\(OSX\))
+* [Getting started with OSX](Getting Started on OSX)
 
-* [Getting started with Ubuntu Linux](https://github.com/RIPE-NCC/whois/wiki/Getting-started-%28Ubuntu-Linux%29)
+* [Getting started with Ubuntu Linux](Getting started on Ubuntu Linux)
 
 * [Development](https://github.com/RIPE-NCC/whois/wiki/Development)
 
