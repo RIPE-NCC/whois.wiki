@@ -26,11 +26,6 @@ The Update Services are REST interfaces that you can use to create, update and d
 
 Unlike the other update interfaces (Mail Update and Syncupdates), the Update Services accepts only a single object per request.
 
-## Syncupdates
-
-* [syncupdates](WHOIS-REST-API-syncupdates)
-
-
 ## Content Negotiation
 
 All services support the standard HTTP/1.1 content negotiation method.
