@@ -68,16 +68,41 @@ Components:
 "objects": {                                                                                 
     "object": {                                                                              
         "type": "person",                                                                    
-        "link": {},                                                                                   
-        "source": {},                                                                                   
+        "link": {
+            "xlink:type": "locator",
+            "xlink:href": "http://rest-test.db.ripe.net/lookup/test/person/TP1-TEST"
+        },                                                                                   
+        "source": {
+            "id": "test"
+        },                                                                                   
         "primary-key": {                                                                     
             "attribute": [                                                                   
-                {}                                                                            
+                {
+                    "name": "nic-hdl",
+                    "value": "TP1-TEST"
+                }                                                                           
             ]                                                                                
         },                                                                                   
         "attributes": {                                                                      
             "attribute": [                                                                   
-                {}                                                                                                                                     
+                    {
+                        "name": "nic-hdl",
+                        "value": "TP1-TEST"
+                    },
+                    {
+                        "link": {
+                            "xlink:type": "locator",
+                            "xlink:href": "http://rest-test.db.ripe.net/lookup/test/mntner/OWNER-MNT"
+                        },
+                        "name": "mnt-by",
+                        "value": "OWNER-MNT",
+                        "referenced-type": "mntner"
+                    },
+                    {
+                        "name": "source",
+                        "value": "TEST",
+                        "comment": "Filtered"
+                    }                                                                                                                                    
             ]                                                                                
         },                                                                                   
         "tags": {                                                                            
