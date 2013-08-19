@@ -61,7 +61,7 @@ Components:
 * [sources](#sources) 
 * [grs-sources](#grs-sources)
 * [geo-location](WHOIS-REST-API-Geolocation)
-* [versions](#versions)
+* [versions](Whois-rest-api-versions)
 
 <a id="objects"></a>An example of the objects component:
 ```json
@@ -114,23 +114,4 @@ Components:
            }
         ]
     }
-```
-
-<a id="versions"></a>An example of the versions component, only applicable for a /versions/{key} request:
-```json
-"versions": {
-    "type": "aut-num",
-    "key": "ASXXX",
-    "version": [
-        {
-            "deleted": "2013-08-19 10:41"
-        },
-        {
-            "deleted": null,
-            "revision": 1,
-            "date": "2013-08-19 10:42",
-            "operation": "ADD/UPD"
-        }
-    ]
-}
 ```
