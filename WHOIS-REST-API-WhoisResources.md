@@ -77,6 +77,7 @@ Flag: the _value_ of a query flag<br>
 Query-strings: wraps a set of _query-string_<br>
 Query-string: the _value_ of the query string<br>
 Sources: wraps a set of _source_<br>
+Source: _id_ of RIPE database source<br> 
 
 <a id="objects">Objects</a>: a set of (RPSL-) _object_ representations. <br>
 Type: the RPSL object type<br>
