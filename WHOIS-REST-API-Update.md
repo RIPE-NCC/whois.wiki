@@ -127,7 +127,7 @@ Example of a JSON success response:
         "type": "person",
         "link": {
           "xlink:type": "locator",
-          "xlink:href": "http:\/\/rest.db.ripe.net\/lookup\/ripe\/person\/PP1-RIPE"
+          "xlink:href": "http://rest.db.ripe.net/lookup/ripe/person/PP1-RIPE"
         },
         "source": {
           "id": "ripe"
@@ -165,7 +165,7 @@ Example of a JSON success response:
             {
               "link": {
                 "xlink:type": "locator",
-                "xlink:href": "http:\/\/rest.db.ripe.net\/lookup\/ripe\/mntner\/OWNER-MNT"
+                "xlink:href": "http://rest.db.ripe.net/lookup/ripe/mntner/OWNER-MNT"
               },
               "name": "mnt-by",
               "value": "OWNER-MNT",
