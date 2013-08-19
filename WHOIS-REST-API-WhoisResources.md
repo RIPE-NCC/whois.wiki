@@ -71,13 +71,14 @@ Type: the RPSL object type<br>
 Link: pointer to the resource<br>
 Source: indication of which RIPE source object is registered in<br>
 Primary-key: searchable key in the RIPE database<br>
-Attributes: set of attribute describing the RPSL object
+Attributes: set of attribute describing the RPSL object<br>
 Attribute: can be divided by mandatory:
 * name, value
 and non-mandatory:
 * link, referenced-type: used to describe pointer to resource where _referenced-type_ is the RIPE object type.
-* comment
-Tags: set of tag
+* comment<br>
+
+Tags: set of tag<br>
 Tag: extra data about a particular object in the RIPE database. Consists of _id_ - the name of the tag, and _data_
 
  
