@@ -1,15 +1,47 @@
-***
-Mount Point: /search
-***
-
-### GET
-***
-
 The search interface resembles a standard Whois client query with the extra features of multi-registry client, multiple response styles that can be selected via content negotiation and with an extensible URL parameters schema.
 
 Query using multiple sources: It is possible to specify multiple sources for the same request. This will execute the request on all the specified sources. Queries are executed on the online Whois servers, not on mirrored data, so they return live objects directly from the trusted sources. In case of system exception on any of the sources the client will get an appropriate error code in response.
 
-Examples:
+### Resources
+
+* `http://rest.db.ripe.net/search`
+* `https://rest.db.ripe.net/search`
+* `http://rest-test.db.ripe.net/search`
+* `https://rest-test.db.ripe.net/search`
+
+### URI Format: /search
+
+### URI Parameters
+
+None.
+
+### Query Parameters
+|name|description|
+|----|-----------|
+|source|Mandatory. It's possible to specify multiple sources.|
+|query-string|Mandatory.|
+|inverse-attribute|If specified the query is an inverse lookup on the given attribute, if not specified the query is a direct lookup search.|
+|include-tag|Only show RPSL objects with given tags. Can be multiple.|
+|exclude-tag|Only show RPSL objects that do not have given tags. Can be multiple.|
+|type-filter|If specified the results will be filtered by object-type, multiple type-filters can be specified.|
+|flags|Optional query-flags. Use separate flags parameters for each option (see examples)|
+
+### Response Body
+
+* element: `whois-resources`
+* media types: `application/xml`, `text/json`, `text/xml`, `application/json`
+
+Returns the query result.
+
+### Status Codes
+|code|description|
+|----|-----------|
+|200|Search successful|
+|400|Illegal input - incorrect value in one or more of the parameters|
+|404|No object(s) found|
+
+## Examples
+
 * Valid inverse lookup query on an org value, filtering by inetnum:
 ```
 http://rest.db.ripe.net/search?inverse-attribute=org&type-filter=inetnum&source=ripe&query-string=ORG-NCC1-RIPE
@@ -33,7 +65,7 @@ http://rest.db.ripe.net/search?source=ripe&query-string=aardvark-mnt&flags=no-fi
 
 Further documentation on the standard Whois Database Query flags can be found on the RIPE Whois Database Query Reference Manual.
 
-Example of response in XML:
+Example XML response:
 ```xml
 <?xml version='1.0' encoding='UTF-8'?>
 <whois-resources>
@@ -240,34 +272,4 @@ Example JSON response:
 }
 }}
 ```
-
-The service URL must be:
-'http://rest.db.ripe.net/search'
-and the following can be specified as HTTP parameters:
-
-### Parameters
-|name|description|type|default|
-|----|-----------|----|-------|
-|source|Mandatory. It's possible to specify multiple sources.|query|	
-|query-string|Mandatory.|query|	
-|inverse-attribute|If specified the query is an inverse lookup on the given attribute, if not specified the query is a direct lookup search.|query|
-|include-tag|Only show RPSL objects with given tags. Can be multiple.|query|
-|exclude-tag|Only show RPSL objects that do not have given tags. Can be multiple.|query|	
-|type-filter|If specified the results will be filtered by object-type, multiple type-filters can be specified.|query|
-|flags|Optional query-flags. Use separate flags parameters for each option (see examples above)|query|	
-
-### Response Body
-
-|element:|whois-resources|
-|--------|---------------|
-|media types:|application/xml, text/json, text/xml, application/json|
-
-Returns the query result.
-
-### Status Codes
-|code|description|
-|----|-----------|
-|200|Search successful|
-|400|Illegal input - incorrect value in one or more of the parameters|
-|404|No object(s) found|
 
