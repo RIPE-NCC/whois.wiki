@@ -69,7 +69,7 @@ Type: the RPSL object type<br>
 Link: pointer to the resource<br>
 Source: indication of which RIPE source object is registered in<br>
 Primary-key: searchable key in the RIPE database<br>
-Attributes: set of attribute describing the RPSL object<br>
+Attributes: set of _attribute_ describing the RPSL object<br>
 Attribute: can be divided by mandatory:
 * name, value
 <br>and non-mandatory:
