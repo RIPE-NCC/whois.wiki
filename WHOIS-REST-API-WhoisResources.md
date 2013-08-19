@@ -57,3 +57,28 @@ When returning data, it is done in a uniform format to avoid needless repetition
     "versions": { }
 }
 ```
+
+The source and grs-source component:
+```json
+    "sources": {
+        "source": [
+            {
+                "name": "RIPE",
+                "id": "ripe"
+            },
+            {
+               "name": "TEST",
+               "id": "test"
+            }
+        ]
+    },
+    "grs-sources": {
+        "source": [
+           {
+                "name": "TEST-GRS",
+                "id": "test-grs",
+                "grs-id": "test-grs"
+           }
+        ]
+    }
+```
