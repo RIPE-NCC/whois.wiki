@@ -33,7 +33,7 @@ Response body is empty.
 |code|description|
 |----|-----------|
 |204|Successful delete.|
-|400|Bad request - invalid syntax for objectType or key.|
+|400|Bad request - invalid syntax for object type or key.|
 |401|Incorrect password.|
 |404|Object not found.|
 
@@ -41,5 +41,5 @@ Response body is empty.
 
 Example Request:
 ```
-curl -X DELETE https://rest.db.ripe.net/delete/ripe/person/pp1-test?password=123
+curl -X DELETE https://rest.db.ripe.net/delete/ripe/person/pp1-ripe?password=123
 ```
