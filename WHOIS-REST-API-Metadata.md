@@ -1,4 +1,9 @@
-### /metadata/sources
+### Metadata
+
+* [Metadata (list sources)](#listsources)
+* [Metadata (object template)](#objecttemplate)
+
+### <a id="listsources">/metadata/sources</a>
 
 ***
 Mount Point: /metadata/sources
@@ -84,10 +89,10 @@ Returns all available sources.
 
 ***
 
-### /metadata/templates/{objectType}
+### <a id="objecttemplate">/metadata/templates</a>
 
 ***
-Mount Point: /metadata/templates/{objectType}
+URI Format: /metadata/templates/{objectType}
 ***
 
 ### GET
