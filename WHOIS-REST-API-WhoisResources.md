@@ -72,7 +72,7 @@ Primary-key: searchable key in the RIPE database<br>
 Attributes: set of attribute describing the RPSL object<br>
 Attribute: can be divided by mandatory:
 * name, value
-and non-mandatory:
+<br>and non-mandatory:
 * link, referenced-type: used to describe pointer to resource where _referenced-type_ is the RIPE object type.
 * comment<br>
 
