@@ -63,7 +63,7 @@ http://rest.db.ripe.net/search?source=ripe&source=apnic&query-string=google&type
 http://rest.db.ripe.net/search?source=ripe&query-string=aardvark-mnt&flags=no-filtering&flags=brief&flags=no-referenced
 ```
 
-Further documentation on the standard Whois Database Query flags can be found on the RIPE Whois Database Query Reference Manual.
+Further documentation on the standard Whois Database Query flags can be found on the [RIPE Whois Database Query Reference Manual](http://www.ripe.net/data-tools/support/documentation/ripe-database-query-reference-manual).
 
 Example XML response:
 ```xml
@@ -272,4 +272,3 @@ Example JSON response:
 }
 }}
 ```
-
