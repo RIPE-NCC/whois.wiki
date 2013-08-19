@@ -80,8 +80,8 @@ Tags: set of tag<br>
 Tag: extra data about a particular object in the RIPE database. Consists of _id_ - the name of the tag, and _data_<br>
 
 <a id="geolocation">Geolocation-attributes</a> extra information for inetnum / inet6num RPSL objects.<br>
-Location: a link (see Link) and a value<br>
-Language: a link (see Link) and a value<br>
+Location: a link (see Link) and a longitude latitude value<br>
+Language: a link (see Link) and an ISO 639-1 language code<br>
 
 
 <a id="sources">Sources</a>: a set of available _source_ for the RIPE database<br>
@@ -89,7 +89,7 @@ Language: a link (see Link) and a value<br>
 Source: _name_, _id_ and when applicable, _grs-id_ <br>
 
 <a id="versions">Versions</a> enumeration of the changes of a particular object. Will only be in the [versions](Whois-Rest-api-versions) response payload. Consists of _type_ (see Type), _key_ (see Primary key) and _version_<br>
-Version: information about a particular version of the object. It can either be _deleted_, in which case there's only a date, or _changed_.<br>
+Version: information about a particular version of the object. It can either be _deleted_, in which case there's only a date, or show information about the revision.<br>
 
 
 
