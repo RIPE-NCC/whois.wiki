@@ -1,7 +1,3 @@
-# Documentation
-
-* [RIPE Whois REST API](wiki/WHOIS-REST-API)
-
 # Development
 
 * [Getting started with OSX](wiki/Getting-Started-on-OSX)
