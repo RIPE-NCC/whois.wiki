@@ -20,7 +20,7 @@ None.
 ### Query Parameters
 |name|description|
 |----|-----------|
-|source|Mandatory. It's possible to specify multiple sources (one source per parameter).|
+|source|Mandatory. RIPE, TEST or GRS source name. It's possible to specify multiple sources (one source per parameter). |
 |query-string|Mandatory.|
 |inverse-attribute|If specified the query is an inverse lookup on the given attribute, if not specified the query is a direct lookup search.|
 |include-tag|Only show RPSL objects with given tags. Can be multiple.|
