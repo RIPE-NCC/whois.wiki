@@ -216,10 +216,16 @@ Example XML request:
 Example XML request:
 ```xml
 <whois-modify>
-<remove attribute-type="remarks"/>
-</whois-modify>
-Remove the Nth attribute:
-<whois-modify>
-<remove index="6"/>
+    <remove attribute-type="remarks"/>
 </whois-modify>
 ```
+
+#### Remove the Nth attribute
+
+Example XML request:
+```xml
+<whois-modify>
+    <remove index="6"/>
+</whois-modify>
+```
+
