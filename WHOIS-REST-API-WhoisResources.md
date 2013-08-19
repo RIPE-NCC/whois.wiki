@@ -60,7 +60,7 @@ Components:
 * [objects](#objects)
 * [sources](#sources) 
 * [grs-sources](#grs-sources)
-* [geo-location](#geo-location)
+* [geo-location](WHOIS-REST-API-Geolocation)
 * [versions](#versions)
 
 <a id="sources"></a>An example of the sources component:
