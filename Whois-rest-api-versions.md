@@ -1,4 +1,4 @@
-Lists versions of an RPSL object.
+Lists all versions of an RPSL object (including the date and operation for each version).
 
 ### Resources
 
