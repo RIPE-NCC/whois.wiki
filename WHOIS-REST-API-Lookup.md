@@ -1,15 +1,37 @@
-### /lookup/{source}/{objectType}/{key}
-
-***
-Mount Point: /lookup
-***
-
-### GET
-***
-
 The lookup service returns a single object specified by the source, object type and primary-key arguments.
 
-Example query:
+### Resources
+
+* `http://rest.db.ripe.net/lookup`
+* `https://rest.db.ripe.net/lookup`
+* `http://rest-test.db.ripe.net/lookup`
+* `https://rest-test.db.ripe.net/lookup`
+
+### URI Format: /lookup/{source}/{objectType}/{key}
+
+### URI Parameters
+|name|description|
+|----|-----------|
+|source|Source name (RIPE or TEST).|
+|objectType|Object type of given object.|	
+|key|Primary key of the given object.|	
+
+### Response Body
+
+* element: `whois-resources`
+* media types: `application/xml`, `text/json`, `text/xml`, `application/json`
+
+Returns the lookup result.
+
+### Status Codes
+|code|description|
+|----|-----------|
+|200|Object found for the specified key|
+|404|The query didn't return any valid object|
+
+## Examples
+
+Example request:
 ```
 http://rest.db.ripe.net/lookup/ripe/mntner/RIPE-DBM-MNT
 ```
@@ -152,24 +174,3 @@ Example JSON response:
 }
 }
 ```
-
-### Parameters
-|name|description|type|default|
-|----|-----------|----|-------|
-|source|Source name (RIPE or TEST).|path|
-|objectType|Object type of given object.|path|	
-|key|Primary key of the given object.|path|	
-
-### Response Body
-
-|element:|whois-resources|
-|--------|---------------|
-|media types:|application/xml, text/json, text/xml, application/json|
-
-Returns the lookup result.
-
-### Status Codes
-|code|description|
-|----|-----------|
-|200|Object found for the specified key|
-|404|The query didn't return any valid object|
