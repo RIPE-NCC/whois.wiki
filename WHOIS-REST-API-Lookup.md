@@ -13,7 +13,7 @@ The lookup service returns a single object specified by the source, object type 
 |name|description|
 |----|-----------|
 |source|Source name (RIPE, TEST or GRS source name).|
-|objectType|Object type of given object.|	
+|objectType|Type of given object.|	
 |key|Primary key of the given object.|	
 
 ### Response Body
