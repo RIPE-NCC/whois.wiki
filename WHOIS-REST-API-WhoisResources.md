@@ -26,7 +26,6 @@ When returning data, it is done in a uniform format to avoid needless repetition
     <versions>...</versions>
 </whois-resources>
 ```
-
 ```json
 {
     "service": "...",
@@ -57,8 +56,14 @@ When returning data, it is done in a uniform format to avoid needless repetition
     "versions": { }
 }
 ```
+Components:
+* [objects](#objects)
+* [sources](#sources) 
+* [grs-sources](#grs-sources)
+* [geo-location](#geo-location)
+* [versions](#versions)
 
-The source and grs-source component:
+<a id="sources"></a>An example of the sources component:
 ```json
     "sources": {
         "source": [
@@ -71,7 +76,11 @@ The source and grs-source component:
                "id": "test"
             }
         ]
-    },
+    }
+```
+
+<a id="sources"></a>An example of the grs-sources component:
+```json
     "grs-sources": {
         "source": [
            {
