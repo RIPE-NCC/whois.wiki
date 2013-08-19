@@ -91,6 +91,8 @@ Attribute: can be divided by mandatory:
 * link (see Link), referenced-type: used to describe pointer to resource where _referenced-type_ is the RIPE object type.
 * comment<br>
 
+Object: an array of RPSL objects. Contained within [Objects](#objects).
+
 Tags: set of _tag_<br>
 Tag: extra data about a particular object in the RIPE database. Consists of _id_ - the name of the tag, and _data_<br>
 
