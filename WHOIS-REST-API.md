@@ -1,4 +1,4 @@
-# Introduction
+### Introduction
 
 Welcome to the RIPE Database REST API documentation.
 
@@ -6,7 +6,7 @@ For more information about the REST paradigm, see http://en.wikipedia.org/wiki/R
 
 All the services are also accessible via HTTPS. Where sensitive data (e.g. passwords) is involved, HTTPS is mandatory.
 
-## Query Services
+### Query Services
 
 The Query Services are REST interfaces that can be used to search for, or directly lookup, RIPE database objects.
 
@@ -17,8 +17,7 @@ The Query Services are REST interfaces that can be used to search for, or direct
 * [version](WHOIS-REST-API-version)
 * [geolocation](WHOIS-REST-API-geolocation)
 
-
-## Update Services
+### Update Services
 
 * [create](WHOIS-REST-API-create)
 * [modify](WHOIS-REST-API-modify)
@@ -29,7 +28,7 @@ The Update Services are REST interfaces that you can use to create, update and d
 
 Unlike the other update interfaces (Mail Update and Syncupdates), the Update Services accepts only a single object per request.
 
-## Content Negotiation
+### Content Negotiation
 
 All services support the standard HTTP/1.1 content negotiation method.
 
@@ -42,7 +41,7 @@ The possible values that you can specify for the Accept header are:
 
 Clients can also append an extension of `.xml` or `.json` to the request URL instead of setting an `Accept:` header. The server will return a response in the appropriate format for that given extension.
 
-# Status Codes
+### Status Codes
 
 Client applications should use the HTTP status code to detect the result of an operation. A plain-text error message may be returned on error, however, it is intended as a description only, and may change at any time.
 
@@ -55,3 +54,7 @@ Forbidden (403) | Query limit exceeded.
 Not Found (404) | No results were found on a search request, or an attempt was made to change a non-existant object.
 Conflict (409) | The request couldn't be accepted because some integrity constraint was violated.
 Internal Server Error (500) | The server encountered an unexpected condition which prevented it from fulfilling the request.
+
+### Data Model
+
+[Whois Resources](WHOIS-REST-API-WhoisResources)
