@@ -123,7 +123,7 @@ Components:
     "key": "ASXXX",
     "version": [
         {
-            "deleted": "2013-08-19 10:42"
+            "deleted": "2013-08-19 10:41"
         },
         {
             "deleted": null,
