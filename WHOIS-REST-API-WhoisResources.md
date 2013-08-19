@@ -13,8 +13,8 @@ When returning data, it is done in a uniform format to avoid needless repetition
         <!--...more "object" elements...-->
     </objects>
     <sources>
-        <source>...</source>
-        <source>...</source>
+        <source name="..." id="...">...</source>
+        <source name="..." id="...">...</source>
         <!--...more "source" elements...-->
     </sources>
     <grs-sources>
@@ -57,86 +57,31 @@ When returning data, it is done in a uniform format to avoid needless repetition
 }
 ```
 Components:
-* [objects](#objects)
+* [objects](#objects) 
 * [sources](#sources) 
 * [grs-sources](#grs-sources)
 * [geo-location](WHOIS-REST-API-Geolocation)
-* [versions](Whois-rest-api-versions)
 
-<a id="objects"></a>An example of the objects component:
-```json
-"objects": {                                                                                 
-    "object": {                                                                              
-        "type": "person",                                                                    
-        "link": {
-            "xlink:type": "locator",
-            "xlink:href": "http://rest-test.db.ripe.net/lookup/test/person/TP1-TEST"
-        },                                                                                   
-        "source": {
-            "id": "test"
-        },                                                                                   
-        "primary-key": {                                                                     
-            "attribute": [                                                                   
-                {
-                    "name": "nic-hdl",
-                    "value": "TP1-TEST"
-                }                                                                           
-            ]                                                                                
-        },                                                                                   
-        "attributes": {                                                                      
-            "attribute": [                                                                   
-                    {
-                        "name": "nic-hdl",
-                        "value": "TP1-TEST"
-                    },
-                    {
-                        "link": {
-                            "xlink:type": "locator",
-                            "xlink:href": "http://rest-test.db.ripe.net/lookup/test/mntner/OWNER-MNT"
-                        },
-                        "name": "mnt-by",
-                        "value": "OWNER-MNT",
-                        "referenced-type": "mntner"
-                    },
-                    {
-                        "name": "source",
-                        "value": "TEST",
-                        "comment": "Filtered"
-                    }                                                                                                                                    
-            ]                                                                                
-        },                                                                                   
-        "tags": {                                                                            
-            "tag": []                                                                        
-        }                                                                                    
-    }                                                                                        
-}                                                                                            
-```
+* [versions](#versions) enumeration of the changes of a particular object. Will only be in the [versions](Whois-Rest-api-versions) response payload.
+* [version](#version) a number indicating which version of a particular object is returned.
 
-<a id="sources"></a>An example of the sources component:
-```json
-    "sources": {
-        "source": [
-            {
-                "name": "RIPE",
-                "id": "ripe"
-            },
-            {
-               "name": "TEST",
-               "id": "test"
-            }
-        ]
-    }
-```
 
-<a id="sources"></a>An example of the grs-sources component:
-```json
-    "grs-sources": {
-        "source": [
-           {
-                "name": "TEST-GRS",
-                "id": "test-grs",
-                "grs-id": "test-grs"
-           }
-        ]
-    }
-```
+<a id="objects">Objects</a>: a set of (RPSL-)object representations. <br>
+Type: the RPSL object type<br>
+Link: pointer to the resource<br>
+Source: indication of which RIPE source object is registered in<br>
+Primary-key: searchable key in the RIPE database<br>
+Attributes: set of attribute describing the RPSL object
+Attribute: can be divided by mandatory:
+* name, value
+and non-mandatory:
+* link, referenced-type: used to describe pointer to resource where _referenced-type_ is the RIPE object type.
+* comment
+Tags: set of tag
+Tag: extra data about a particular object in the RIPE database. Consists of _id_ - the name of the tag, and _data_
+
+ 
+
+
+
+  
