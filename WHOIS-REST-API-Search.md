@@ -9,7 +9,7 @@ Query using multiple sources: It is possible to specify multiple sources for the
 * `http://rest-test.db.ripe.net/search`
 * `https://rest-test.db.ripe.net/search`
 
-### URI Format: /search
+### URI Format: /search?source={source}&query-string={query-string}...
 
 ### URI Parameters
 
