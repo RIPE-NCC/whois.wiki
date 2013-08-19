@@ -74,7 +74,7 @@ Flags: wraps a set of _flag_<br>
 Query-strings: wraps a set of _query-string_<br>
 Sources: wraps a set of _source_<br>
 
-<a id="objects">Objects</a>: a set of (RPSL-)object representations. <br>
+<a id="objects">Objects</a>: a set of (RPSL-) _object_ representations. <br>
 Type: the RPSL object type<br>
 Link: see above<br>
 Source: indication of which RIPE source object is registered in<br>
