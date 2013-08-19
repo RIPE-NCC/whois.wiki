@@ -63,6 +63,31 @@ Components:
 * [geo-location](WHOIS-REST-API-Geolocation)
 * [versions](#versions)
 
+<a id="objects"></a>An example of the objects component:
+```json
+"objects": {                                                                                 
+    "object": {                                                                              
+        "type": "person",                                                                    
+        "link": {},                                                                                   
+        "source": {},                                                                                   
+        "primary-key": {                                                                     
+            "attribute": [                                                                   
+                {}                                                                            
+            ]                                                                                
+        },                                                                                   
+        "attributes": {                                                                      
+            "attribute": [                                                                   
+                {},
+                <!-- attributes -->                                                                                                                                        
+            ]                                                                                
+        },                                                                                   
+        "tags": {                                                                            
+            "tag": []                                                                        
+        }                                                                                    
+    }                                                                                        
+}                                                                                            
+```
+
 <a id="sources"></a>An example of the sources component:
 ```json
     "sources": {
