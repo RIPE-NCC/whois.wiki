@@ -120,5 +120,70 @@ Example of a JSON request body:
 Example of a JSON success response:
 
 ```json
-
+{
+  "whois-resources": {
+    "objects": {
+      "object": {
+        "type": "person",
+        "link": {
+          "xlink:type": "locator",
+          "xlink:href": "http:\/\/rest.db.ripe.net\/lookup\/ripe\/person\/PP1-RIPE"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "nic-hdl",
+              "value": "PP1-RIPE"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "person",
+              "value": "Pauleth Palthen"
+            },
+            {
+              "name": "address",
+              "value": "Singel 258"
+            },
+            {
+              "name": "phone",
+              "value": "+31-0987654321"
+            },
+            {
+              "name": "e-mail",
+              "value": "ppalse@ripe.net"
+            },
+            {
+              "name": "nic-hdl",
+              "value": "PP1-RIPE"
+            },
+            {
+              "link": {
+                "xlink:type": "locator",
+                "xlink:href": "http:\/\/rest.db.ripe.net\/lookup\/ripe\/mntner\/OWNER-MNT"
+              },
+              "name": "mnt-by",
+              "value": "OWNER-MNT",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "changed",
+              "value": "ppalse@ripe.net 20101228"
+            },
+            {
+              "name": "source",
+              "value": "RIPE",
+              "comment": "Filtered"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
 ```
