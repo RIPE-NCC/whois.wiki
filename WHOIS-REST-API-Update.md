@@ -18,6 +18,7 @@ The update service replaces all of an objects attributes with a new set of attri
 ### Query Parameters
 
 |name|description|
+|----|-----------|
 |password|Password for maintainer authentication (one or more values).|
 
 ### Response Body
