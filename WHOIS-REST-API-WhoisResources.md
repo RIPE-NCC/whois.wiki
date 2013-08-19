@@ -60,7 +60,7 @@ Components:
 * [objects](#objects) 
 * [sources](#sources) 
 * [grs-sources](#grs-sources)
-* [geo-location](WHOIS-REST-API-Geolocation)
+* [geolocation-attributes](#geolocation)
 * [versions](#versions) 
 
 
@@ -73,11 +73,15 @@ Attributes: set of attribute describing the RPSL object<br>
 Attribute: can be divided by mandatory:
 * name, value
 <br>and non-mandatory:
-* link, referenced-type: used to describe pointer to resource where _referenced-type_ is the RIPE object type.
+* link (see Link), referenced-type: used to describe pointer to resource where _referenced-type_ is the RIPE object type.
 * comment<br>
 
 Tags: set of tag<br>
 Tag: extra data about a particular object in the RIPE database. Consists of _id_ - the name of the tag, and _data_<br>
+
+<a id="geolocation">Geolocation-attributes</a> extra information for inetnum / inet6num RPSL objects.<br>
+Location: a link (see Link) and a value<br>
+Language: a link (see Link) and a value<br>
 
 
 <a id="sources">Sources</a>: a set of available _source_ for the RIPE database<br>
