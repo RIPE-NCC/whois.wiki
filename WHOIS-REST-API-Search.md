@@ -2,6 +2,8 @@ The search interface resembles a standard Whois client query with the extra feat
 
 Query using multiple sources: It is possible to specify multiple sources for the same request. This will execute the request on all the specified sources. Queries are executed on the online Whois servers, not on mirrored data, so they return live objects directly from the trusted sources. In case of system exception on any of the sources the client will get an appropriate error code in response.
 
+Query flags: it is possible to include query flags as parameters. Further documentation on the standard Whois Database Query flags can be found on the [RIPE Whois Database Query Reference Manual](http://www.ripe.net/data-tools/support/documentation/ripe-database-query-reference-manual).
+
 ### Resources
 
 * `http://rest.db.ripe.net/search`
@@ -18,7 +20,7 @@ None.
 ### Query Parameters
 |name|description|
 |----|-----------|
-|source|Mandatory. It's possible to specify multiple sources.|
+|source|Mandatory. It's possible to specify multiple sources (one source per parameter).|
 |query-string|Mandatory.|
 |inverse-attribute|If specified the query is an inverse lookup on the given attribute, if not specified the query is a direct lookup search.|
 |include-tag|Only show RPSL objects with given tags. Can be multiple.|
@@ -62,8 +64,6 @@ http://rest.db.ripe.net/search?source=ripe&source=apnic&query-string=google&type
 ```
 http://rest.db.ripe.net/search?source=ripe&query-string=aardvark-mnt&flags=no-filtering&flags=brief&flags=no-referenced
 ```
-
-Further documentation on the standard Whois Database Query flags can be found on the [RIPE Whois Database Query Reference Manual](http://www.ripe.net/data-tools/support/documentation/ripe-database-query-reference-manual).
 
 Example XML response:
 ```xml
