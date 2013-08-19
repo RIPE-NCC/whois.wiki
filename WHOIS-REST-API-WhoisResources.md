@@ -77,8 +77,7 @@ Components:
         },                                                                                   
         "attributes": {                                                                      
             "attribute": [                                                                   
-                {},
-                <!--.. attributes ..-->                                                                                                                                        
+                {}                                                                                                                                     
             ]                                                                                
         },                                                                                   
         "tags": {                                                                            
@@ -115,4 +114,23 @@ Components:
            }
         ]
     }
+```
+
+<a id="versions"></a>An example of the versions component, it's only applicable for --list-versions:
+```json
+"versions": {
+    "type": "aut-num",
+    "key": "ASXXX",
+    "version": [
+        {
+            "deleted": "2013-08-19 10:42"
+        },
+        {
+            "deleted": null,
+            "revision": 1,
+            "date": "2013-08-19 10:42",
+            "operation": "ADD/UPD"
+        }
+    ]
+}
 ```
