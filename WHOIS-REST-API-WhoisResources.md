@@ -69,9 +69,13 @@ Components:
 
 <a id="parameters">Parameters</a>: part of a search response, indicating which query flags were used.<br>
 Inverse-lookup: wraps a set of _inverse-attribute_<br>
+Inverse-attribute: _value_ of an inverse query flag
 Type-filters: wraps a set of _type-filter_<br>
+Type-filter: _id_ = the RPSL object type to limit the search to<br>
 Flags: wraps a set of _flag_<br>
+Flag: the _value_ of a query flag<br>
 Query-strings: wraps a set of _query-string_<br>
+Query-string: the _value_ of the query string<br>
 Sources: wraps a set of _source_<br>
 
 <a id="objects">Objects</a>: a set of (RPSL-) _object_ representations. <br>
@@ -86,7 +90,7 @@ Attribute: can be divided by mandatory:
 * link (see Link), referenced-type: used to describe pointer to resource where _referenced-type_ is the RIPE object type.
 * comment<br>
 
-Tags: set of tag<br>
+Tags: set of _tag_<br>
 Tag: extra data about a particular object in the RIPE database. Consists of _id_ - the name of the tag, and _data_<br>
 
 <a id="geolocation">Geolocation-attributes</a> extra information for inetnum / inet6num RPSL objects.<br>
