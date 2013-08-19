@@ -78,7 +78,7 @@ Components:
         "attributes": {                                                                      
             "attribute": [                                                                   
                 {},
-                <!-- attributes -->                                                                                                                                        
+                <!--.. attributes ..-->                                                                                                                                        
             ]                                                                                
         },                                                                                   
         "tags": {                                                                            
