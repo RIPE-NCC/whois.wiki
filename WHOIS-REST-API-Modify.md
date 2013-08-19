@@ -122,7 +122,7 @@ Example JSON response:
         "service": "lookup",
         "link": {
             "xlink:type": "locator",
-            "xlink:href": "http://apps.db.ripe.net:64499/whois/modify/ripe/person/PP1-RIPE?password=test"
+            "xlink:href": "http://rest.db.ripe.net/modify/ripe/person/PP1-RIPE?password=test"
         },
         "objects": {
             "object": [
