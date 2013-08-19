@@ -2,7 +2,7 @@
 
 Welcome to the RIPE Database REST API documentation.
 
-For background reading on the REST paradigm, please refer to http://en.wikipedia.org/wiki/Representational_state_transfer.
+For more information about the REST paradigm, see http://en.wikipedia.org/wiki/Representational_state_transfer.
 
 All the services are also accessible via HTTPS. Where sensitive data (e.g. passwords) is involved, HTTPS is mandatory.
 
