@@ -1,6 +1,6 @@
 ## Description
 
-When returning data, it is done in a uniform format to avoid needless repetition.
+When returning data, it is done in a uniform format to avoid repetition.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -57,16 +57,26 @@ When returning data, it is done in a uniform format to avoid needless repetition
 }
 ```
 Components:
+* [link](#link)
+* [parameters](#parameters)
 * [objects](#objects) 
 * [sources](#sources) 
 * [grs-sources](#grs-sources)
 * [geolocation-attributes](#geolocation)
 * [versions](#versions) 
 
+<a id="link">Link</a>: pointer to the resource<br>
+
+<a id="parameters">Parameters</a>: part of a search response, indicating which query flags were used.<br>
+Inverse-lookup: wraps _inverse-attribute_<br>
+Type-filters: wraps _type-filter_<br>
+Flags: wraps _flag_<br>
+Query-strings: wraps _query-string_<br>
+Sources: wraps _source_<br>
 
 <a id="objects">Objects</a>: a set of (RPSL-)object representations. <br>
 Type: the RPSL object type<br>
-Link: pointer to the resource<br>
+Link: see above<br>
 Source: indication of which RIPE source object is registered in<br>
 Primary-key: searchable key in the RIPE database<br>
 Attributes: set of _attribute_ describing the RPSL object<br>
