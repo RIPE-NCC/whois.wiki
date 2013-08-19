@@ -42,7 +42,7 @@ The modify service supports adding, removing or replacing individual attributes 
 
 ### Examples
 
-## Add new attributes
+#### Add new attributes
 
 ```
 curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db.ripe.net/modify/person/PP1-RIPE?password=...
@@ -180,7 +180,7 @@ Example JSON response:
 }
 ```
 
-## Add new attributes starting at index N
+#### Add new attributes starting at index N
 
 Example XML request:
 ```xml
@@ -194,7 +194,7 @@ Example XML request:
 </whois-modify>
 ```
 
-## Replace all attributes of a certain type
+#### Replace all attributes of a certain type
 
 Example XML request:
 ```xml
@@ -211,7 +211,7 @@ Example XML request:
 </whois-modify>
 ```
 
-## Remove all attributes of a certain type
+#### Remove all attributes of a certain type
 
 Example XML request:
 ```xml
