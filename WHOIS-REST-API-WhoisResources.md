@@ -80,8 +80,8 @@ Tags: set of tag<br>
 Tag: extra data about a particular object in the RIPE database. Consists of _id_ - the name of the tag, and _data_<br>
 
 <a id="geolocation">Geolocation-attributes</a> extra information for inetnum / inet6num RPSL objects.<br>
-Location: a link (see Link) and a longitude latitude value<br>
-Language: a link (see Link) and an ISO 639-1 language code<br>
+Location: a link (see Link) to the inet(6)num and a longitude latitude value<br>
+Language: a link (see Link) to the inet(6)num and an ISO 639-1 language code<br>
 
 
 <a id="sources">Sources</a>: a set of available _source_ for the RIPE database<br>
