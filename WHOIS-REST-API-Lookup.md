@@ -12,7 +12,7 @@ The lookup service returns a single object specified by the source, object type 
 ### URI Parameters
 |name|description|
 |----|-----------|
-|source|Source name (RIPE or TEST).|
+|source|Source name (RIPE, TEST or GRS source name).|
 |objectType|Object type of given object.|	
 |key|Primary key of the given object.|	
 
