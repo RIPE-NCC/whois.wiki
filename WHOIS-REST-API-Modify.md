@@ -40,9 +40,9 @@ The modify service supports adding, removing or replacing individual attributes 
 |401|Incorrect password.|
 |404|Object not found.|
 
-## Examples
+### Examples
 
-* Add new attributes:
+## Add new attributes
 
 ```
 curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db.ripe.net/modify/person/PP1-RIPE?password=...
@@ -178,4 +178,48 @@ Example JSON response:
 }
 }
 }
+```
+
+## Add new attributes starting at index N
+
+Example XML request:
+```xml
+<whois-modify>
+<add index="6">
+<attributes>
+<attribute name="remarks" value="These remark lines will be added"/>
+<attribute name="remarks" value="starting from index 6 (line 7) !"/>
+</attributes>
+</add>
+</whois-modify>
+```
+
+## Replace all attributes of a certain type
+
+Example XML request:
+```xml
+<whois-modify>
+<replace attribute-type="address">
+<attributes>
+<attribute name="address" value="RIPE Network Coordination Centre (NCC)"/>
+<attribute name="address" value="P.O. Box 10096"/>
+<attribute name="address" value="1001 EB Amsterdam"/>
+<attribute name="address" value="The Netherlands"/>
+<attribute name="remarks" value="This is our new address!"/>
+</attributes>
+</replace>
+</whois-modify>
+```
+
+## Remove all attributes of a certain type
+
+Example XML request:
+```xml
+<whois-modify>
+<remove attribute-type="remarks"/>
+</whois-modify>
+Remove the Nth attribute:
+<whois-modify>
+<remove index="6"/>
+</whois-modify>
 ```
