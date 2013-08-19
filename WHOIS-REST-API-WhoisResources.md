@@ -61,9 +61,7 @@ Components:
 * [sources](#sources) 
 * [grs-sources](#grs-sources)
 * [geo-location](WHOIS-REST-API-Geolocation)
-
 * [versions](#versions) 
-* [version](#version) 
 
 
 <a id="objects">Objects</a>: a set of (RPSL-)object representations. <br>
@@ -86,9 +84,8 @@ Tag: extra data about a particular object in the RIPE database. Consists of _id_
 <a id="grs-sources">Grs-sources</a>: a set of available _grs-source_ for the RIPE database<br>
 Source: _name_, _id_ and when applicable, _grs-id_ <br>
 
-<a id="versions">Versions</a> enumeration of the changes of a particular object. Will only be in the [versions](Whois-Rest-api-versions) response payload.<br>
-
-<a id="version">Version</a> a number indicating which version of a particular object is returned.<br>
+<a id="versions">Versions</a> enumeration of the changes of a particular object. Will only be in the [versions](Whois-Rest-api-versions) response payload. Consists of _type_ (see Type), _key_ (see Primary key) and _version_<br>
+Version: information about a particular version of the object. It can either be _deleted_, in which case there's only a date, or _changed_.<br>
 
 
 
