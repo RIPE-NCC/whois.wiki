@@ -68,11 +68,11 @@ Components:
 <a id="link">Link</a>: pointer to the resource<br>
 
 <a id="parameters">Parameters</a>: part of a search response, indicating which query flags were used.<br>
-Inverse-lookup: wraps _inverse-attribute_<br>
-Type-filters: wraps _type-filter_<br>
-Flags: wraps _flag_<br>
-Query-strings: wraps _query-string_<br>
-Sources: wraps _source_<br>
+Inverse-lookup: wraps a set of _inverse-attribute_<br>
+Type-filters: wraps a set of _type-filter_<br>
+Flags: wraps a set of _flag_<br>
+Query-strings: wraps a set of _query-string_<br>
+Sources: wraps a set of _source_<br>
 
 <a id="objects">Objects</a>: a set of (RPSL-)object representations. <br>
 Type: the RPSL object type<br>
