@@ -69,7 +69,7 @@ Components:
 
 <a id="parameters">Parameters</a>: part of a search response, indicating which query flags were used.<br>
 Inverse-lookup: wraps a set of _inverse-attribute_<br>
-Inverse-attribute: _value_ of an inverse query flag
+Inverse-attribute: _value_ of an inverse query flag<br>
 Type-filters: wraps a set of _type-filter_<br>
 Type-filter: _id_ = the RPSL object type to limit the search to<br>
 Flags: wraps a set of _flag_<br>
