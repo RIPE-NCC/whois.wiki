@@ -116,7 +116,7 @@ Components:
     }
 ```
 
-<a id="versions"></a>An example of the versions component, it's only applicable for --list-versions:
+<a id="versions"></a>An example of the versions component, only applicable for a /versions/{key} request:
 ```json
 "versions": {
     "type": "aut-num",
