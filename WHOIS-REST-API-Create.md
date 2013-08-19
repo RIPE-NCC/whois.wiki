@@ -7,7 +7,7 @@ Create an object in the RIPE database.
 * `http://rest-test.db.ripe.net/create`
 * `https://rest-test.db.ripe.net/create`
 
-### URI Format: /create
+### URI Format: /create?password={password}...
 
 ### URI Parameters
 
@@ -41,16 +41,16 @@ Example XML request:
 <whois-resources>
     <objects>
         <object type="person">
-            <source id="test"/>
+            <source id="RIPE"/>
             <attributes>
                 <attribute name="person" value="Pauleth Palthen"/>
                 <attribute name="address" value="Singel 258"/>
                 <attribute name="phone" value="+31-1234567890"/>
                 <attribute name="e-mail" value="ppalse@ripe.net"/>
-                <attribute name="mnt-by" value="PP-MNT"/>
+                <attribute name="mnt-by" value="OWNER-MNT"/>
                 <attribute name="nic-hdl" value="AUTO-1"/>
                 <attribute name="changed" value="ppalse@ripe.net 20101228"/>
-                <attribute name="source" value="TEST"/>
+                <attribute name="source" value="RIPE"/>
             </attributes>
         </object>
     </objects>
