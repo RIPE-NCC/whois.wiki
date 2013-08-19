@@ -1,0 +1,106 @@
+Create an object in the RIPE database.
+
+### Resources
+
+* `http://rest.db.ripe.net/create`
+* `https://rest.db.ripe.net/create`
+* `http://rest-test.db.ripe.net/create`
+* `https://rest-test.db.ripe.net/create`
+
+### URI Format: /create
+
+### URI Parameters
+
+None.
+
+### Query Parameters
+|name|description|
+|----|-----------|
+|password|Password for maintainer authentication (one or more values).|
+	
+### Response Body
+
+The response body will be empty.
+
+### Status Codes
+|code|description|
+|----|-----------|
+|200|Success (object created).|
+|400|Bad request.|
+
+## Examples
+
+Example Request:
+```
+curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db.ripe.net/create?password=...
+```
+
+Example XML request:
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<whois-resources>
+    <objects>
+        <object type="person">
+            <source id="test"/>
+            <attributes>
+                <attribute name="person" value="Pauleth Palthen"/>
+                <attribute name="address" value="Singel 258"/>
+                <attribute name="phone" value="+31-1234567890"/>
+                <attribute name="e-mail" value="ppalse@ripe.net"/>
+                <attribute name="mnt-by" value="PP-MNT"/>
+                <attribute name="nic-hdl" value="AUTO-1"/>
+                <attribute name="changed" value="ppalse@ripe.net 20101228"/>
+                <attribute name="source" value="TEST"/>
+            </attributes>
+        </object>
+    </objects>
+</whois-resources>
+```
+
+Example JSON request:
+```json
+{
+  "whois-resources": {
+    "objects": {
+      "object": {
+        "type": "person"
+        "source": {
+          "id": "RIPE"
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "person",
+              "value": "Pauleth Palthen"
+            },
+            {
+              "name": "address",
+              "value": "Singel 258"
+            },
+            {
+              "name": "phone",
+              "value": "+31-1234567890"
+            },
+            {
+              "name": "mnt-by",
+              "value": "OWNER-MNT"
+            },
+            {
+              "name": "nic-hdl",
+              "value": "AUTO-1"
+            },
+            {
+              "name": "remarks",
+              "value": "remark"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
+```
