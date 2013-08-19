@@ -1,5 +1,8 @@
 Lookup geolocation and language attributes for a particular IPv4 or IPv6 address.
+
 Returns geolocation information for the specified address.
+
+For further background information on the Geolocation feature, refer to the RIPE Labs article here: https://labs.ripe.net/Members/denis/geolocation-prototype-for-ripe-database
 
 ### Resources
 
@@ -8,7 +11,13 @@ Returns geolocation information for the specified address.
 * `http://rest-test.db.ripe.net/geolocation`
 * `https://rest-test.db.ripe.net/geolocation`
 
-### Parameters
+### URI Format: /geolocation?ipkey={ipkey}
+
+### URI Parameters
+
+None.
+
+### Query Parameters
 |name|description|
 |----|-----------|
 |ipkey|IPv4 or IPv6 address|
@@ -28,7 +37,7 @@ Returns geolocation information for the specified address.
 ## Examples
 
 ```
-curl https://rest.db.ripe.net/geolocation?source=test&ipkey=10.0.0.0
+curl https://rest.db.ripe.net/geolocation?ipkey=10.0.0.0
 ```
 
 Example XML response:
@@ -81,5 +90,3 @@ Example JSON response:
     }
 }
 ```
-
-For further background information on the Geolocation feature, refer to the RIPE Labs article here: https://labs.ripe.net/Members/denis/geolocation-prototype-for-ripe-database
