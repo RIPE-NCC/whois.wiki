@@ -121,7 +121,7 @@ Example JSON response:
   "service": "lookup",
   "link": {
     "xlink:type": "locator",
-    "xlink:href": "http:\/\/rest.db.ripe.net\/modify\/ripe\/person\/PP1-RIPE?password=test"
+    "xlink:href": "http://rest.db.ripe.net/modify/ripe/person/PP1-RIPE?password=test"
   },
   "objects": {
     "object": [
@@ -129,7 +129,7 @@ Example JSON response:
         "type": "person",
         "link": {
           "xlink:type": "locator",
-          "xlink:href": "http:\/\/rest.db.ripe.net\/lookup\/ripe\/person\/PP1-RIPE"
+          "xlink:href": "http://rest.db.ripe.net/lookup/ripe/person/PP1-RIPE"
         },
         "source": {
           "id": "ripe"
@@ -179,7 +179,7 @@ Example JSON response:
             {
               "link": {
                 "xlink:type": "locator",
-                "xlink:href": "http:\/\/rest.db.ripe.net\/lookup\/ripe\/mntner\/OWNER-MNT"
+                "xlink:href": "http://rest.db.ripe.net/lookup/ripe/mntner/OWNER-MNT"
               },
               "name": "mnt-by",
               "value": "OWNER-MNT",
