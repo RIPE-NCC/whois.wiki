@@ -18,10 +18,20 @@ The new service is accessible at:
 * CRUD commands /(create|update|modify|delete) do not require a source parameter
 * CRUD services are only available with https:// - using http:// will result in 404
 * lookup commands /(lookup|search) still require a source parameter
-* lookup commands /(version|versions) do not require a source parameter
+* lookup commands /(version|versions) do not require a source parameter, for example:
+```
+curl http://rest.db.ripe.net/versions/aardvark-mnt
+curl http://rest.db.ripe.net/version/1/aardvark-mnt
+```
 * /grs-search and /grs-lookup have been dropped; use /search and /lookup instead
-* /search supports filtering by tags
-* long query option flags are supported in /search
+* /search supports filtering by tags, for example
+```
+curl "http://rest.db.ripe.net/search?source=ripe&query-string=193.0.0.0/21&include-tag=RIPE-USER-RESOURCE"
+```
+* long query option flags are supported in /search , for example:
+```
+curl "http://rest.db.ripe.net/search?source=ripe&query-string=aardvark-mnt&flags=no-filtering"
+```
 * any unknown URL will return a 404 error (previously, the response was a 301 redirect to www.ripe.net)
 * JSON is handled in both response and request
 * The "whois-resources" root element is no longer included in the JSON response. The new format is:
