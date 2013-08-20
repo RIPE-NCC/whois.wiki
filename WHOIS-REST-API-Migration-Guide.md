@@ -2,7 +2,9 @@
 
 This guide is intended to assist Application Developers to migrate from the old beta REST API.
 
-Generally, it is not good to change an API once it is fully in production. But the API was released as a beta service and this is the first full review since the original development. With experience and feedback from users, what we are now going to deploy will be a stable, full production service. As there are some changes, the new implementation will be deployed and running in parallel to the old one, to allow time to verify your software against the new release.
+Generally, it is not good to change an API once it is fully in production. But the API was released as a beta service and this is the first full review since the original development. With experience and feedback from users, what we are now going to deploy will be a stable, full production service. 
+
+As there are some changes, the new implementation will be deployed and running in parallel to the old one, to allow time to verify your software against the new release. *The old service is now deprecated and will be dropped in a future release*. 
 
 The old (beta) REST API service is available at: http://apps.db.ripe.net/whois/
 
