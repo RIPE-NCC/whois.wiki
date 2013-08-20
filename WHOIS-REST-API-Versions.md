@@ -67,9 +67,6 @@ Example JSON response:
       "key": "AS102",
       "version": [
         {
-          "deleted": "2013-06-27 14:02"
-        },
-        {
           "deleted": null,
           "revision": 1,
           "date": "2013-06-27 14:02",
