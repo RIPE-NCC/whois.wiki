@@ -13,7 +13,7 @@ The update service replaces all of an objects attributes with a new set of attri
 |name|description|
 |----|-----------|
 |objectType|The object type|
-|key|Requested RPSL Object primary key|
+|key|Requested object key|
 
 ### Query Parameters
 
@@ -32,7 +32,7 @@ Returns all updates for the given RPSL object.
 |code|description|
 |----|-----------|
 |200|Successful update|
-|400|Bad request - incorrect value for objectType or key|
+|400|Bad request - incorrect value for object type or key|
 |401|Incorrect password|
 |404|Object not found|
 
