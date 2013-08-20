@@ -59,7 +59,6 @@ Example XML response:
 Example JSON response:
 ```json
 {
-  "whois-resources": {
     "versions": {
       "source": {
         "id": "TEST"
@@ -83,7 +82,6 @@ Example JSON response:
           "operation": "ADD\/UPD"
         }
       ]
-    }
   }
 }
 ```
