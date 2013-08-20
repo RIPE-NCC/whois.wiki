@@ -24,6 +24,19 @@ The new service is accessible at:
 * long query option flags are supported in /search
 * any unknown URL will return a 404 error (previously, the response was a 301 redirect to www.ripe.net)
 * JSON is handled in both response and request
+* The "whois-resources" root element is no longer included in the JSON response. The new format is:
+```json
+{
+  "objects": {
+    "object": [
+      { ...
+      } ]
+  }
+}
+```
+
+
+
 
 ### Reference Documentation
 
