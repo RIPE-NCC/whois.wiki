@@ -80,95 +80,97 @@ Example JSON response:
 ```json
 {
   "objects": {
-    "object": {
-      "type": "mntner",
-      "link": {
-        "xlink:type": "locator",
-        "xlink:href": "http://rest.db.ripe.net/lookup/ripe/mntner/RIPE-DBM-MNT"
-      },
-      "source": {
-        "id": "ripe"
-      },
-      "primary-key": {
-        "attribute": [
-          {
-            "name": "mntner",
-            "value": "RIPE-DBM-MNT"
-          }
-        ]
-      },
-      "attributes": {
-        "attribute": [
-          {
-            "name": "mntner",
-            "value": "RIPE-DBM-MNT"
-          },
-          {
-            "name": "descr",
-            "value": "Mntner for RIPE DBM objects."
-          },
-          {
-            "link": {
-              "xlink:type": "locator",
-              "xlink:href": "http://rest.db.ripe.net/lookup/ripe/person-role/RD132-RIPE"
+    "object": [
+      {
+        "type": "mntner",
+        "link": {
+          "xlink:type": "locator",
+          "xlink:href": "http:\/\/rest.db.ripe.net\/lookup\/ripe\/mntner\/RIPE-DBM-MNT"
+        },
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "mntner",
+              "value": "RIPE-DBM-MNT"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "mntner",
+              "value": "RIPE-DBM-MNT"
             },
-            "name": "admin-c",
-            "value": "RD132-RIPE",
-            "referenced-type": "person-role"
-          },
-          {
-            "link": {
-              "xlink:type": "locator",
-              "xlink:href": "http://rest.db.ripe.net/lookup/ripe/person-role/RD132-RIPE"
+            {
+              "name": "descr",
+              "value": "Mntner for RIPE DBM objects."
             },
-            "name": "tech-c",
-            "value": "RD132-RIPE",
-            "referenced-type": "person-role"
-          },
-          {
-            "link": {
-              "xlink:type": "locator",
-              "xlink:href": "http://rest.db.ripe.net/lookup/ripe/organisation/ORG-NCC1-RIPE"
+            {
+              "link": {
+                "xlink:type": "locator",
+                "xlink:href": "http:\/\/rest.db.ripe.net\/lookup\/ripe\/person-role\/RD132-RIPE"
+              },
+              "name": "admin-c",
+              "value": "RD132-RIPE",
+              "referenced-type": "person-role"
             },
-            "name": "organisation",
-            "value": "ORG-NCC1-RIPE",
-            "referenced-type": "organisation"
-          },
-          {
-            "link": {
-              "xlink:type": "locator",
-              "xlink:href": "http://rest.db.ripe.net/lookup/ripe/key-cert/PGPKEY-1290F9D2"
+            {
+              "link": {
+                "xlink:type": "locator",
+                "xlink:href": "http:\/\/rest.db.ripe.net\/lookup\/ripe\/person-role\/RD132-RIPE"
+              },
+              "name": "tech-c",
+              "value": "RD132-RIPE",
+              "referenced-type": "person-role"
             },
-            "name": "auth",
-            "value": "PGPKEY-1290F9D2",
-            "referenced-type": "key-cert"
-          },
-          {
-            "name": "auth",
-            "value": "MD5-PW",
-            "comment": "Filtered"
-          },
-          {
-            "link": {
-              "xlink:type": "locator",
-              "xlink:href": "http://rest.db.ripe.net/lookup/ripe/mntner/OWNER-MNT"
+            {
+              "link": {
+                "xlink:type": "locator",
+                "xlink:href": "http:\/\/rest.db.ripe.net\/lookup\/ripe\/organisation\/ORG-NCC1-RIPE"
+              },
+              "name": "organisation",
+              "value": "ORG-NCC1-RIPE",
+              "referenced-type": "organisation"
             },
-            "name": "mnt-by",
-            "value": "RIPE-DBM-MNT",
-            "referenced-type": "mntner"
-          },
-          {
-            "name": "changed",
-            "value": "hostmaster@ripe.net 20050830"
-          },
-          {
-            "name": "source",
-            "value": "RIPE",
-            "comment": "Filtered"
-          }
-        ]
+            {
+              "link": {
+                "xlink:type": "locator",
+                "xlink:href": "http:\/\/rest.db.ripe.net\/lookup\/ripe\/key-cert\/PGPKEY-1290F9D2"
+              },
+              "name": "auth",
+              "value": "PGPKEY-1290F9D2",
+              "referenced-type": "key-cert"
+            },
+            {
+              "name": "auth",
+              "value": "MD5-PW",
+              "comment": "Filtered"
+            },
+            {
+              "link": {
+                "xlink:type": "locator",
+                "xlink:href": "http:\/\/rest.db.ripe.net\/lookup\/ripe\/mntner\/OWNER-MNT"
+              },
+              "name": "mnt-by",
+              "value": "RIPE-DBM-MNT",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "changed",
+              "value": "hostmaster@ripe.net 20050830"
+            },
+            {
+              "name": "source",
+              "value": "RIPE",
+              "comment": "Filtered"
+            }
+          ]
+        }
       }
-    }
+    ]
   }
 }
 ```
