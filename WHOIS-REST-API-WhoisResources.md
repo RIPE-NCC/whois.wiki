@@ -2,6 +2,7 @@
 
 When returning data, it is done in a uniform format to avoid repetition.
 
+#### XML Format Response
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <whois-resources service="...">
@@ -26,6 +27,8 @@ When returning data, it is done in a uniform format to avoid repetition.
     <versions>...</versions>
 </whois-resources>
 ```
+
+#### JSON Format Response
 ```json
 {
     "service": "...",
