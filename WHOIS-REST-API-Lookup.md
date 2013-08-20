@@ -85,7 +85,7 @@ Example JSON response:
         "type": "mntner",
         "link": {
           "xlink:type": "locator",
-          "xlink:href": "http:\/\/rest.db.ripe.net\/lookup\/ripe\/mntner\/RIPE-DBM-MNT"
+          "xlink:href": "http://rest.db.ripe.net/lookup/ripe/mntner/RIPE-DBM-MNT"
         },
         "source": {
           "id": "ripe"
@@ -111,7 +111,7 @@ Example JSON response:
             {
               "link": {
                 "xlink:type": "locator",
-                "xlink:href": "http:\/\/rest.db.ripe.net\/lookup\/ripe\/person-role\/RD132-RIPE"
+                "xlink:href": "http://rest.db.ripe.net/lookup/ripe/person-role/RD132-RIPE"
               },
               "name": "admin-c",
               "value": "RD132-RIPE",
@@ -120,7 +120,7 @@ Example JSON response:
             {
               "link": {
                 "xlink:type": "locator",
-                "xlink:href": "http:\/\/rest.db.ripe.net\/lookup\/ripe\/person-role\/RD132-RIPE"
+                "xlink:href": "http://rest.db.ripe.net/lookup/ripe/person-role/RD132-RIPE"
               },
               "name": "tech-c",
               "value": "RD132-RIPE",
@@ -129,7 +129,7 @@ Example JSON response:
             {
               "link": {
                 "xlink:type": "locator",
-                "xlink:href": "http:\/\/rest.db.ripe.net\/lookup\/ripe\/organisation\/ORG-NCC1-RIPE"
+                "xlink:href": "http://rest.db.ripe.net/lookup/ripe/organisation/ORG-NCC1-RIPE"
               },
               "name": "organisation",
               "value": "ORG-NCC1-RIPE",
@@ -138,7 +138,7 @@ Example JSON response:
             {
               "link": {
                 "xlink:type": "locator",
-                "xlink:href": "http:\/\/rest.db.ripe.net\/lookup\/ripe\/key-cert\/PGPKEY-1290F9D2"
+                "xlink:href": "http://rest.db.ripe.net/lookup/ripe/key-cert/PGPKEY-1290F9D2"
               },
               "name": "auth",
               "value": "PGPKEY-1290F9D2",
@@ -152,7 +152,7 @@ Example JSON response:
             {
               "link": {
                 "xlink:type": "locator",
-                "xlink:href": "http:\/\/rest.db.ripe.net\/lookup\/ripe\/mntner\/OWNER-MNT"
+                "xlink:href": "http://rest.db.ripe.net/lookup/ripe/mntner/OWNER-MNT"
               },
               "name": "mnt-by",
               "value": "RIPE-DBM-MNT",
