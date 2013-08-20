@@ -89,9 +89,11 @@ Components:
  * Source: indication of which RIPE source object is registered in
  * Primary-key: searchable key in the RIPE database
  * Attributes: set of _attribute_ describing the RPSL object
- * Attribute: can be divided by mandatory:
-  * name, value <br>and non-mandatory:
-  * link (see Link), referenced-type: used to describe pointer to resource where _referenced-type_ is the RIPE object type.
+ * Attribute: 
+  * can be divided by mandatory:
+   * name, value
+  * and non-mandatory:
+   * link (see Link), referenced-type: used to describe pointer to resource where _referenced-type_ is the RIPE object type.
   * comment
 * Object: an array of RPSL objects. Contained within [Objects](#objects).
 
