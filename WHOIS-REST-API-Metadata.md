@@ -156,125 +156,102 @@ Example XML response:
 Example JSON response:
 ```json
 {
-  "template-resources": {
-    "service": "getObjectTemplate",
-    "link": {
-      "xlink:type": "locator",
-      "xlink:href": "http://rest.db.ripe.net/metadata/templates/person"
-    },
-    "templates": {
-      "template": [
-        {
-          "type": "person",
-          "source": {
-            "id": "ripe"
-          },
-          "attributes": {
-            "attribute": [
-              {
-                "name": "person",
-                "requirement": "MANDATORY",
-                "cardinality": "SINGLE",
-                "keys": [
-                  "LOOKUP_KEY"
-                ]
-              },
-              {
-                "name": "address",
-                "requirement": "MANDATORY",
-                "cardinality": "MULTIPLE",
-                "keys": [
-                ]
-              },
-              {
-                "name": "phone",
-                "requirement": "MANDATORY",
-                "cardinality": "MULTIPLE",
-                "keys": [
-                ]
-              },
-              {
-                "name": "fax-no",
-                "requirement": "OPTIONAL",
-                "cardinality": "MULTIPLE",
-                "keys": [
-                ]
-              },
-              {
-                "name": "e-mail",
-                "requirement": "OPTIONAL",
-                "cardinality": "MULTIPLE",
-                "keys": [
-                  "LOOKUP_KEY"
-                ]
-              },
-              {
-                "name": "org",
-                "requirement": "OPTIONAL",
-                "cardinality": "MULTIPLE",
-                "keys": [
-                  "INVERSE_KEY"
-                ]
-              },
-              {
-                "name": "nic-hdl",
-                "requirement": "MANDATORY",
-                "cardinality": "SINGLE",
-                "keys": [
-                  "PRIMARY_KEY",
-                  "LOOKUP_KEY"
-                ]
-              },
-              {
-                "name": "remarks",
-                "requirement": "OPTIONAL",
-                "cardinality": "MULTIPLE",
-                "keys": [
-                ]
-              },
-              {
-                "name": "notify",
-                "requirement": "OPTIONAL",
-                "cardinality": "MULTIPLE",
-                "keys": [
-                  "INVERSE_KEY"
-                ]
-              },
-              {
-                "name": "abuse-mailbox",
-                "requirement": "OPTIONAL",
-                "cardinality": "MULTIPLE",
-                "keys": [
-                  "INVERSE_KEY"
-                ]
-              },
-              {
-                "name": "mnt-by",
-                "requirement": "MANDATORY",
-                "cardinality": "MULTIPLE",
-                "keys": [
-                  "INVERSE_KEY"
-                ]
-              },
-              {
-                "name": "changed",
-                "requirement": "MANDATORY",
-                "cardinality": "MULTIPLE",
-                "keys": [
-                ]
-              },
-              {
-                "name": "source",
-                "requirement": "MANDATORY",
-                "cardinality": "SINGLE",
-                "keys": [
-                ]
-              }
-            ]
-          }
+  "service": "getObjectTemplate",
+  "link": {
+    "xlink:type": "locator",
+    "xlink:href": "http://rest.db.ripe.net/metadata/templates/peering-set"
+  },
+  "templates": {
+    "template": [
+      {
+        "type": "peering-set",
+        "source": {
+          "id": "ripe"
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "peering-set",
+              "requirement": "MANDATORY",
+              "cardinality": "SINGLE",
+              "keys": ["PRIMARY_KEY","LOOKUP_KEY"]
+            },
+            {
+              "name": "descr",
+              "requirement": "MANDATORY",
+              "cardinality": "MULTIPLE",
+              "keys": []
+            },
+            {
+              "name": "peering",
+              "requirement": "OPTIONAL",
+              "cardinality": "MULTIPLE",
+              "keys": []
+            },
+            {
+              "name": "mp-peering",
+              "requirement": "OPTIONAL",
+              "cardinality": "MULTIPLE",
+              "keys": []
+            },
+            {
+              "name": "remarks",
+              "requirement": "OPTIONAL",
+              "cardinality": "MULTIPLE",
+              "keys": []
+            },
+            {
+              "name": "org",
+              "requirement": "OPTIONAL",
+              "cardinality": "MULTIPLE",
+              "keys": ["INVERSE_KEY"]
+            },
+            {
+              "name": "tech-c",
+              "requirement": "MANDATORY",
+              "cardinality": "MULTIPLE",
+              "keys": ["INVERSE_KEY"]
+            },
+            {
+              "name": "admin-c",
+              "requirement": "MANDATORY",
+              "cardinality": "MULTIPLE",
+              "keys": ["INVERSE_KEY"]
+            },
+            {
+              "name": "notify",
+              "requirement": "OPTIONAL",
+              "cardinality": "MULTIPLE",
+              "keys": ["INVERSE_KEY"]
+            },
+            {
+              "name": "mnt-by",
+              "requirement": "MANDATORY",
+              "cardinality": "MULTIPLE",
+              "keys": ["INVERSE_KEY"]
+            },
+            {
+              "name": "mnt-lower",
+              "requirement": "OPTIONAL",
+              "cardinality": "MULTIPLE",
+              "keys": ["INVERSE_KEY"]
+            },
+            {
+              "name": "changed",
+              "requirement": "MANDATORY",
+              "cardinality": "MULTIPLE",
+              "keys": []
+            },
+            {
+              "name": "source",
+              "requirement": "MANDATORY",
+              "cardinality": "SINGLE",
+              "keys": []
+            }
+          ]
         }
-      ]
-    }
+      }
+    ]
   }
 }
 ```
