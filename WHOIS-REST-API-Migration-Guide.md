@@ -15,7 +15,13 @@ The new service is accessible at:
 
 ### Changes
 
-* CRUD commands /(create|update|modify|delete) do not require a source parameter
+* CRUD commands /(create|update|modify|delete) do not require a source parameter on the URI, for example:
+```
+https://rest.db.ripe.net/create?password=...
+https://rest.db.ripe.net/modify/mntner/OWNER-MNT
+https://rest.db.ripe.net/update/mntner/OWNER-MNT
+https://rest.db.ripe.net/delete/person/PP1-RIPE
+```
 * CRUD services are only available with https:// - using http:// will result in 404
 * The lookup service (/lookup) still requires a source URI parameter, for example:
 ```
