@@ -59,26 +59,26 @@ Example XML response:
 Example JSON response:
 ```json
 {
-    "versions": {
-      "source": {
-        "id": "TEST"
+  "versions": {
+    "source": {
+      "id": "TEST"
+    },
+    "type": "aut-num",
+    "key": "AS102",
+    "version": [
+      {
+        "deleted": null,
+        "revision": 1,
+        "date": "2013-06-27 13:22",
+        "operation": "ADD\/UPD"
       },
-      "type": "aut-num",
-      "key": "AS102",
-      "version": [
-        {
-          "deleted": null,
-          "revision": 1,
-          "date": "2013-06-27 14:02",
-          "operation": "ADD\/UPD"
-        },
-        {
-          "deleted": null,
-          "revision": 2,
-          "date": "2013-06-27 14:02",
-          "operation": "ADD\/UPD"
-        }
-      ]
+      {
+        "deleted": null,
+        "revision": 2,
+        "date": "2013-06-27 13:22",
+        "operation": "ADD\/UPD"
+      }
+    ]
   }
 }
 ```
