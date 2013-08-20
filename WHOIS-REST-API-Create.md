@@ -60,10 +60,9 @@ Example XML request:
 Example JSON request:
 ```json
 {
-  "whois-resources": {
-    "objects": {
-      "object": {
-        "type": "person"
+  "objects": {
+    "object": [
+      {
         "source": {
           "id": "RIPE"
         },
@@ -100,7 +99,7 @@ Example JSON request:
           ]
         }
       }
-    }
+    ]
   }
 }
 ```
