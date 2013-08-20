@@ -96,24 +96,51 @@ Example of a JSON request body:
 
 ```json
 {
-    "objects" : {
-        "object" : [ {
-            "source" : {
-                "id" : "ripe"
+  "objects": {
+    "object": [
+      {
+        "source": {
+          "id": "ripe"
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "person",
+              "value": "Pauleth Palthen"
             },
-            "attributes" : {
-                "attribute" : [
-                    {"name":"person", "value":"Pauleth Palthen"},
-                    {"name":"address", "value":"Singel 258"},
-                    {"name":"phone", "value":"+31-0987654321"},
-                    {"name":"e-mail", "value":"ppalse@ripe.net"},
-                    {"name":"nic-hdl", "value":"PP1-RIPE"},
-                    {"name":"mnt-by", "value":"OWNER-MNT"},
-                    {"name":"changed", "value":"ppalse@ripe.net 20101228"},
-                    {"name":"source", "value":"RIPE"}
-                ] }
-        }]
-    }
+            {
+              "name": "address",
+              "value": "Singel 258"
+            },
+            {
+              "name": "phone",
+              "value": "+31-0987654321"
+            },
+            {
+              "name": "e-mail",
+              "value": "ppalse@ripe.net"
+            },
+            {
+              "name": "nic-hdl",
+              "value": "PP1-RIPE"
+            },
+            {
+              "name": "mnt-by",
+              "value": "OWNER-MNT"
+            },
+            {
+              "name": "changed",
+              "value": "ppalse@ripe.net 20101228"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      }
+    ]
+  }
 }
 ```
 
@@ -121,9 +148,9 @@ Example of a JSON success response:
 
 ```json
 {
-  "whois-resources": {
-    "objects": {
-      "object": {
+  "objects": {
+    "object": [
+      {
         "type": "person",
         "link": {
           "xlink:type": "locator",
@@ -183,7 +210,7 @@ Example of a JSON success response:
           ]
         }
       }
-    }
+    ]
   }
 }
 ```
