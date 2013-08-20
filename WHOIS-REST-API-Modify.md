@@ -118,88 +118,86 @@ Example JSON request:
 Example JSON response:
 ```json
 {
-    "whois-resources": {
-        "service": "lookup",
+  "service": "lookup",
+  "link": {
+    "xlink:type": "locator",
+    "xlink:href": "http:\/\/rest.db.ripe.net\/modify\/ripe\/person\/PP1-RIPE?password=test"
+  },
+  "objects": {
+    "object": [
+      {
+        "type": "person",
         "link": {
-            "xlink:type": "locator",
-            "xlink:href": "http://rest.db.ripe.net/modify/ripe/person/PP1-RIPE?password=test"
+          "xlink:type": "locator",
+          "xlink:href": "http:\/\/rest.db.ripe.net\/lookup\/ripe\/person\/PP1-RIPE"
         },
-        "objects": {
-            "object": [
-                {
-                    "type": "person",
-                    "link": {
-                        "xlink:type": "locator",
-                        "xlink:href": "http://rest.db.ripe.net/lookup/ripe/person/PP1-RIPE"
-                    },
-                    "source": {
-                        "id": "ripe"
-                    },
-                    "primary-key": {
-                        "attribute": [
-                            {
-                                "name": "nic-hdl",
-                                "value": "PP1-RIPE"
-                            }
-                        ]
-                    },
-                    "attributes": {
-                        "attribute": [
-                            {
-                                "name": "person",
-                                "value": "Pauleth Palthen"
-                            },
-                            {
-                                "name": "address",
-                                "value": "Singel 258"
-                            },
-                            {
-                                "name": "phone",
-                                "value": "+31-1234567890"
-                            },
-                            {
-                                "name": "phone",
-                                "value": "+31 20 535 4444"
-                            },
-                            {
-                                "name": "fax-no",
-                                "value": "+31 20 535 4445"
-                            },
-                            {
-                                "name": "e-mail",
-                                "value": "noreply@ripe.net"
-                            },
-                            {
-                                "name": "nic-hdl",
-                                "value": "PP1-RIPE"
-                            },
-                            {
-                                "name": "remarks",
-                                "value": "remark"
-                            },
-                            {
-                                "link": {
-                                    "xlink:type": "locator",
-                                    "xlink:href": "http://rest.db.ripe.net/lookup/ripe/mntner/OWNER-MNT"
-                                },
-                                "name": "mnt-by",
-                                "value": "OWNER-MNT",
-                                "referenced-type": "mntner"
-                            },
-                            {
-                                "name": "changed",
-                                "value": "noreply@ripe.net 20120101"
-                            },
-                            {
-                                "name": "source",
-                                "value": "RIPE"
-                            }
-                        ]
-                    }
-                }
-            ]
+        "source": {
+          "id": "ripe"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "nic-hdl",
+              "value": "PP1-RIPE"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "person",
+              "value": "Pauleth Palthen"
+            },
+            {
+              "name": "address",
+              "value": "Singel 258"
+            },
+            {
+              "name": "phone",
+              "value": "+31-1234567890"
+            },
+            {
+              "name": "phone",
+              "value": "+31 20 535 4444"
+            },
+            {
+              "name": "fax-no",
+              "value": "+31 20 535 4445"
+            },
+            {
+              "name": "e-mail",
+              "value": "noreply@ripe.net"
+            },
+            {
+              "name": "nic-hdl",
+              "value": "PP1-RIPE"
+            },
+            {
+              "name": "remarks",
+              "value": "remark"
+            },
+            {
+              "link": {
+                "xlink:type": "locator",
+                "xlink:href": "http:\/\/rest.db.ripe.net\/lookup\/ripe\/mntner\/OWNER-MNT"
+              },
+              "name": "mnt-by",
+              "value": "OWNER-MNT",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "changed",
+              "value": "noreply@ripe.net 20120101"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
         }
-    }
+      }
+    ]
+  }
 }
 ```
 
