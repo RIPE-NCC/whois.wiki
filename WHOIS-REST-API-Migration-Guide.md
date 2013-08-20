@@ -1,2 +1,28 @@
-This guide is intended to assist Application Developers to migrate from the old beta REST API at http://apps.db.ripe.net/whois .
+### Introduction
 
+This guide is intended to assist Application Developers to migrate from the old beta REST API.
+
+Generally, it is not good to change an API once it is fully in production. But this was released as a beta service and this is the first full review since the original development. With experience and feedback from users, what we are now going to deploy will be a stable, full production service. As there are some changes, the new implementation will be deployed and running in parallel to the old one up until the next release. This allows time to verify your software against the new release.
+
+The current (beta) implementation of the REST API service is available at: http://apps.db.ripe.net/whois/
+
+The new service is accessible at:
+
+* http(s)://rest.db.ripe.net/ is the base URL for the live database for both queries and updates
+* http(s)://rest-test.db.ripe.net/ is the base URL for TEST DB for both queries and updates
+
+### Changes
+
+* CRUD commands /(create|update|modify|delete) do not require a source parameter
+* CRUD services are only available with https:// - using http:// will result in 404
+* lookup commands /(lookup|search) still require a source parameter
+* lookup commands /(version|versions) do not require a source parameter
+* /grs-search and /grs-lookup have been dropped; use /search and /lookup instead
+* /search supports filtering by tags
+* long query option flags are supported in /search
+* any unknown URL will return a 404 error (previously, the response was a 301 redirect to www.ripe.net)
+* JSON is handled in both response and request
+
+### Reference Documentation
+
+The new REST API is documented on the project wiki at: https://github.com/RIPE-NCC/whois/wiki/WHOIS-REST-API
