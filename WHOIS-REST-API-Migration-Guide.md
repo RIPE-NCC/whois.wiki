@@ -22,7 +22,11 @@ https://rest.db.ripe.net/modify/mntner/OWNER-MNT
 https://rest.db.ripe.net/update/mntner/OWNER-MNT
 https://rest.db.ripe.net/delete/person/PP1-RIPE
 ```
-* CRUD services are only available with https:// - using http:// will result in 404
+* CRUD services (create, modify, update, delete) are only available with https:// - using http:// will result in 404
+```
+https://rest.db.ripe.net/
+https://rest-test.db.ripe.net/
+```
 * The lookup service (/lookup) still requires a source URI parameter, for example:
 ```
 curl http://rest.db.ripe.net/lookup/ripe/aardvark-mnt
