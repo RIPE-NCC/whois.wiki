@@ -67,62 +67,75 @@ Example XML response:
 Example JSON response:
 ```json
 {
-    "whois-resources" : {
-        "objects" : {
-            "object" : [ {
-                "type" : "aut-num",
-                "link" : {
-                    "xlink:type" : "locator",
-                    "xlink:href" : "http://rest.db.ripe.net/lookup/test/aut-num/AS102"
-                },
-                version" : 1,
-                "source" : {
-                    "id" : "test"
-                },
-                "primary-key" : {
-                    "attribute" : [ {
-                        "name" : "aut-num",
-                        "value" : "AS102"
-                    } ]
-                },
-                "attributes" : {
-                    "attribute" : [ {
-                        "name" : "aut-num",
-                        "value" : "AS102"
-                    }, {
-                        "name" : "as-name",
-                        "value" : "End-User-2"
-                    }, {
-                        "name" : "descr",
-                        "value" : "description"
-                    }, {
-                        "link" : {
-                            "xlink:type" : "locator", "xlink:href" : "http://rest.db.ripe.net/lookup/test/person-role/TP1-TEST"
-                        },
-                        "name" : "admin-c",
-                        "value" : "TP1-TEST",
-                        "referenced-type" : "person-role"
-                    }, {
-                        "link" : {
-                            "xlink:type" : "locator", "xlink:href" : "http://rest.db.ripe.net/lookup/test/person-role/TP1-TEST"
-                        } ,
-                        "name" : "tech-c",
-                        "value" : "TP1-TEST",
-                        "referenced-type" : "person-role"
-                    } , {
-                        "link" : {
-                            "xlink:type" : "locator", "xlink:href" : "http://rest.db.ripe.net/lookup/test/mntner/OWNER-MNT"
-                        },
-                        "name" : "mnt-by",
-                        "value" : "OWNER-MNT",
-                        "referenced-type" : "mntner"
-                    }, {
-                        "name" : "source",
-                        "value" : "TEST"
-                    } ]
-                }
-            } ]
+  "objects": {
+    "object": [
+      {
+        "type": "aut-num",
+        "link": {
+          "xlink:type": "locator",
+          "xlink:href": "http://rest.db.ripe.net/lookup/test/aut-num/AS102"
+        },
+        "version": 1,
+        "source": {
+          "id": "test"
+        },
+        "primary-key": {
+          "attribute": [
+            {
+              "name": "aut-num",
+              "value": "AS102"
+            }
+          ]
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "aut-num",
+              "value": "AS102"
+            },
+            {
+              "name": "as-name",
+              "value": "End-User-2"
+            },
+            {
+              "name": "descr",
+              "value": "description"
+            },
+            {
+              "link": {
+                "xlink:type": "locator",
+                "xlink:href": "http://rest.db.ripe.net/lookup/test/person-role/TP1-TEST"
+              },
+              "name": "admin-c",
+              "value": "TP1-TEST",
+              "referenced-type": "person-role"
+            },
+            {
+              "link": {
+                "xlink:type": "locator",
+                "xlink:href": "http://rest.db.ripe.net/lookup/test/person-role/TP1-TEST"
+              },
+              "name": "tech-c",
+              "value": "TP1-TEST",
+              "referenced-type": "person-role"
+            },
+            {
+              "link": {
+                "xlink:type": "locator",
+                "xlink:href": "http://rest.db.ripe.net/lookup/test/mntner/OWNER-MNT"
+              },
+              "name": "mnt-by",
+              "value": "OWNER-MNT",
+              "referenced-type": "mntner"
+            },
+            {
+              "name": "source",
+              "value": "TEST"
+            }
+          ]
         }
-    }
+      }
+    ]
+  }
 }
 ```
