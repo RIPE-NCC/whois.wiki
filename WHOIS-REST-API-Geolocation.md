@@ -61,32 +61,30 @@ Example XML response:
 Example JSON response:
 ```json
 {
-    "whois-resources": {
-        "service": "geolocation-finder",
+  "service": "geolocation-finder",
+  "link": {
+    "xlink:type": "locator",
+    "xlink:href": "https://rest.db.ripe.net/geolocation?source=test&ipkey=10.0.0.0"
+  },
+  "geolocation-attributes": {
+    "location": [
+      {
+        "value": "52.375599 4.899902",
         "link": {
-            "xlink:type": "locator",
-            "xlink:href": "https://rest.db.ripe.net/geolocation?source=test&ipkey=10.0.0.0"
-        },
-        "geolocation-attributes": {
-            "location": [
-                {
-                    "value": "52.375599 4.899902",
-                    "link": {
-                        "xlink:type": "locator",
-                        "xlink:href": "https://rest.db.ripe.net/lookup/test/inetnum/10.0.0.0 - 10.255.255.255"
-                    }
-                }
-            ],
-            "language": [
-                {
-                    "value": "EN",
-                    "link": {
-                        "xlink:type": "locator",
-                        "xlink:href": "https://rest.db.ripe.net/lookup/test/inetnum/10.0.0.0 - 10.255.255.255"
-                    }
-                }
-            ]
+          "xlink:type": "locator",
+          "xlink:href": "https://rest.db.ripe.net/lookup/test/inetnum/10.0.0.0 - 10.255.255.255"
         }
-    }
+      }
+    ],
+    "language": [
+      {
+        "value": "EN",
+        "link": {
+          "xlink:type": "locator",
+          "xlink:href": "https://rest.db.ripe.net/lookup/test/inetnum/10.0.0.0 - 10.255.255.255"
+        }
+      }
+    ]
+  }
 }
 ```
