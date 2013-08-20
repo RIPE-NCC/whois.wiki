@@ -68,7 +68,7 @@ Components:
 * [geolocation-attributes](#geolocation)
 * [versions](#versions) 
 
-* <a id="link">Link</a>: pointer to the resource<br>
+* <a id="link">Link</a>: pointer to the resource<br>. The XLink format is used for the links (ref: http://en.wikipedia.org/wiki/XLink).
 
 * <a id="parameters">Parameters</a>: part of a search response, indicating which query flags were used.
  * Inverse-lookup: wraps a set of _inverse-attribute_
