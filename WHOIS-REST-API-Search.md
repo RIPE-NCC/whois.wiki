@@ -112,163 +112,99 @@ Example XML response:
 
 Example JSON response:
 ```json
-{"whois-resources": {
-    "parameters": {
-        "inverse-lookup": {
-            "inverse-attribute": []
-        },
-        "type-filters": {
-            "type-filter": []
-        },
-        "flags": {
-            "flag": [
-                {
-                    "value": "B"
-                }
-            ]
-        },
-        "query-strings": {
-            "query-string": [
-                {
-                    "value": "AS102"
-                }
-            ]
-        },
-        "sources": {
-            "source": [
-                {
-                    "id": "TEST"
-                }
-            ]
-        }
+{
+  "parameters": {
+    "inverse-lookup": {
+      "inverse-attribute": [
+      ]
     },
-    "objects": {
-        "object": {
-            "type": "aut-num",
-            "link": {
-                "xlink:type": "locator",
-                "xlink:href": "http://rest.db.ripe.net/lookup/test/aut-num/AS102"
-            },
-            "source": {
-                "id": "test"
-            },
-            "primary-key": {
-                "attribute": [
-                    {
-                        "name": "aut-num",
-                        "value": "AS102"
-                    }
-                ]
-            },
-            "attributes": {
-                "attribute": [
-                    {
-                        "name": "aut-num",
-                        "value": "AS102"
-                    },
-                    {
-                        "name": "as-name",
-                        "value": "End-User-2"
-                    },
-                    {
-                        "name": "descr",
-                        "value": "description"
-                    },
-                    {
-                        "link": {
-                            "xlink:type": "locator",
-                            "xlink:href": "http://rest.db.ripe.net/lookup/test/person-role/TP1-TEST"
-                        },
-                        "name": "admin-c",
-                        "value": "TP1-TEST",
-                        "referenced-type": "person-role"
-                    },
-                    {
-                        "link": {
-                            "xlink:type": "locator",
-                            "xlink:href": "http://rest.db.ripe.net/lookup/test/person-role/TP1-TEST"
-                        },
-                        "name": "tech-c",
-                        "value": "TP1-TEST",
-                        "referenced-type": "person-role"
-                    },
-                    {
-                        "link": {
-                            "xlink:type": "locator",
-                            "xlink:href": "http://rest.db.ripe.net/lookup/test/mntner/OWNER-MNT"
-                        },
-                        "name": "mnt-by",
-                        "value": "OWNER-MNT",
-                        "referenced-type": "mntner"
-                    },
-                    {
-                        "name": "source",
-                        "value": "TEST"
-                    }
-                ]
-            },
-            "tags": {
-                "tag": []
-            }
-        },
-        "object": {
-            "type": "person",
-            "link": {
-                "xlink:type": "locator",
-                "xlink:href": "http://rest.db.ripe.net/lookup/test/person/TP1-TEST"
-            },
-            "source": {
-                "id": "test"
-            },
-            "primary-key": {
-                "attribute": [
-                    {
-                        "name": "nic-hdl",
-                        "value": "TP1-TEST"
-                    }
-                ]
-            },
-            "attributes": {
-                "attribute": [
-                    {
-                        "name": "person",
-                        "value": "Test Person"
-                    },
-                    {
-                        "name": "address",
-                        "value": "Singel 258"
-                    },
-                    {
-                        "name": "phone",
-                        "value": "+31 6 12345678"
-                    },
-                    {
-                        "name": "nic-hdl",
-                        "value": "TP1-TEST"
-                    },
-                    {
-                        "link": {
-                            "xlink:type": "locator",
-                            "xlink:href": "http://rest.db.ripe.net/lookup/test/mntner/OWNER-MNT"
-                        },
-                        "name": "mnt-by",
-                        "value": "OWNER-MNT",
-                        "referenced-type": "mntner"
-                    },
-                    {
-                        "name": "changed",
-                        "value": "dbtest@ripe.net 20120101"
-                    },
-                    {
-                        "name": "source",
-                        "value": "TEST"
-                    }
-                ]
-            },
-            "tags": {
-                "tag": []
-            }
+    "type-filters": {
+      "type-filter": [
+      ]
+    },
+    "flags": {
+      "flag": [
+        {
+          "value": "B"
         }
+      ]
+    },
+    "query-strings": {
+      "query-string": [
+        {
+          "value": "AS102"
+        }
+      ]
+    },
+    "sources": {
+      "source": [
+        {
+          "id": "TEST"
+        }
+      ]
     }
-}}
+  },
+  "objects": {
+    "object": {
+      "type": "person",
+      "link": {
+        "xlink:type": "locator",
+        "xlink:href": "http://rest.db.ripe.net/lookup/test/person/TP1-TEST"
+      },
+      "source": {
+        "id": "test"
+      },
+      "primary-key": {
+        "attribute": [
+          {
+            "name": "nic-hdl",
+            "value": "TP1-TEST"
+          }
+        ]
+      },
+      "attributes": {
+        "attribute": [
+          {
+            "name": "person",
+            "value": "Test Person"
+          },
+          {
+            "name": "address",
+            "value": "Singel 258"
+          },
+          {
+            "name": "phone",
+            "value": "+31 6 12345678"
+          },
+          {
+            "name": "nic-hdl",
+            "value": "TP1-TEST"
+          },
+          {
+            "link": {
+              "xlink:type": "locator",
+              "xlink:href": "http://rest.db.ripe.net/lookup/test/mntner/OWNER-MNT"
+            },
+            "name": "mnt-by",
+            "value": "OWNER-MNT",
+            "referenced-type": "mntner"
+          },
+          {
+            "name": "changed",
+            "value": "dbtest@ripe.net 20120101"
+          },
+          {
+            "name": "source",
+            "value": "TEST",
+            "comment": "Filtered"
+          }
+        ]
+      },
+      "tags": {
+        "tag": [
+        ]
+      }
+    }
+  }
+}
 ```
