@@ -17,7 +17,14 @@ The new service is accessible at:
 
 * CRUD commands /(create|update|modify|delete) do not require a source parameter
 * CRUD services are only available with https:// - using http:// will result in 404
-* lookup commands /(lookup|search) still require a source parameter
+* The lookup service (/lookup) still requires a source URI parameter, for example:
+```
+curl http://rest.db.ripe.net/lookup/ripe/aardvark-mnt
+```
+* The search service (/search) still requires a source query parameter, for example:
+```
+curl "http://rest.db.ripe.net/whois/search?source=ripe&query-string=aardvark-mnt"
+```
 * lookup commands /(version|versions) do not require a source parameter, for example:
 ```
 curl http://rest.db.ripe.net/versions/aardvark-mnt
