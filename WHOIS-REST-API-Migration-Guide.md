@@ -33,14 +33,18 @@ curl http://rest.db.ripe.net/lookup/ripe/aardvark-mnt
 ```
 * The search service (/search) still requires a source query parameter, for example:
 ```
-curl "http://rest.db.ripe.net/whois/search?source=ripe&query-string=aardvark-mnt"
+curl "http://rest.db.ripe.net/search?source=ripe&query-string=aardvark-mnt"
 ```
 * lookup commands /(version|versions) do not require a source parameter, for example:
 ```
 curl http://rest.db.ripe.net/versions/aardvark-mnt
 curl http://rest.db.ripe.net/version/1/aardvark-mnt
 ```
-* /grs-search and /grs-lookup have been dropped; use /search and /lookup instead
+* /grs-search and /grs-lookup have been dropped; use /search and /lookup instead, for example:
+```
+http://rest.db.ripe.net/lookup/ripe-grs/aardvark-mnt
+http://rest.db.ripe.net/search?source=RIPE-GRS&query-string=aardvark-mnt
+```
 * /search supports filtering by tags, for example
 ```
 curl "http://rest.db.ripe.net/search?source=ripe&query-string=193.0.0.0/21&include-tag=RIPE-USER-RESOURCE"
