@@ -55,33 +55,31 @@ Example XML response:
 Example JSON response:
 ```json
 {
-  "whois-resources": {
-    "service": "getSupportedDataSources",
-    "link": {
-      "xlink:type": "locator",
-      "xlink:href": "http://rest.db.ripe.net/metadata/sources"
-    },
-    "sources": {
-      "source": [
-        {
-          "name": "RIPE",
-          "id": "ripe"
-        },
-        {
-          "name": "TEST",
-          "id": "test"
-        }
-      ]
-    },
-    "grs-sources": {
-      "source": [
-        {
-          "name": "TEST-GRS",
-          "id": "test-grs",
-          "grs-id": "test-grs"
-        }
-      ]
-    }
+  "service": "getSupportedDataSources",
+  "link": {
+    "xlink:type": "locator",
+    "xlink:href": "http://rest.db.ripe.net/metadata/sources"
+  },
+  "sources": {
+    "source": [
+      {
+        "name": "RIPE",
+        "id": "ripe"
+      },
+      {
+        "name": "TEST",
+        "id": "test"
+      }
+    ]
+  },
+  "grs-sources": {
+    "source": [
+      {
+        "name": "TEST-GRS",
+        "id": "test-grs",
+        "grs-id": "test-grs"
+      }
+    ]
   }
 }
 ```
