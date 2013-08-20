@@ -54,8 +54,12 @@ http://rest.db.ripe.net/search?source=ripe&query-string=193.0.0.0/21&exclude-tag
 ```
 curl "http://rest.db.ripe.net/search?source=ripe&query-string=aardvark-mnt&flags=no-filtering"
 ```
-* any unknown URL will return a 404 error (previously, the response was a 301 redirect to www.ripe.net)
+* any unknown URL will return a 404 error (previously, the response was a 301 redirect to www.ripe.net), for example:
+```
+http://rest.db.ripe.net/unknown
+```
 * JSON is handled in both response and request
+    * A JSON response from a lookup can then be modified and used in an update or modify operation.
 * The "whois-resources" root element is no longer included in the JSON response. The new format is:
 ```json
 {
