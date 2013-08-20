@@ -59,7 +59,7 @@ Example JSON response:
     "service": "getSupportedDataSources",
     "link": {
       "xlink:type": "locator",
-      "xlink:href": "http:\/\/rest.db.ripe.net\/metadata\/sources"
+      "xlink:href": "http://rest.db.ripe.net/metadata/sources"
     },
     "sources": {
       "source": [
@@ -162,7 +162,7 @@ Example JSON response:
     "service": "getObjectTemplate",
     "link": {
       "xlink:type": "locator",
-      "xlink:href": "http:\/\/rest.db.ripe.net\/metadata\/templates\/person"
+      "xlink:href": "http://rest.db.ripe.net/metadata/templates/person"
     },
     "templates": {
       "template": [
