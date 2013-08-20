@@ -47,7 +47,8 @@ http://rest.db.ripe.net/search?source=RIPE-GRS&query-string=aardvark-mnt
 ```
 * /search supports filtering by tags, for example
 ```
-curl "http://rest.db.ripe.net/search?source=ripe&query-string=193.0.0.0/21&include-tag=RIPE-USER-RESOURCE"
+http://rest.db.ripe.net/search?source=ripe&query-string=193.0.0.0/21&include-tag=RIPE-USER-RESOURCE
+http://rest.db.ripe.net/search?source=ripe&query-string=193.0.0.0/21&exclude-tag=RIPE-TEST
 ```
 * long query option flags are supported in /search , for example:
 ```
