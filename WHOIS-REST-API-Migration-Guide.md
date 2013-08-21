@@ -145,6 +145,7 @@ Use the following examples for testing your client implementation. (These tests 
     * Delete your object using URL https://rest-test.db.ripe.net/delete/test/person/NIC-HDL?password=emptypassword, where NIC-HDL is substituted by the generated one
     * DELETE HTTP method
     * Expect a 204 response status code
+    * More information [here](WHOIS-REST-API-Delete)
 
 
 
