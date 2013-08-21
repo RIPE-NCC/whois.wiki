@@ -1,34 +1,36 @@
 Lists all versions of an RPSL object (including the date and operation for each version).
 
-### Resources
+#### Resources
 
 * `http://rest.db.ripe.net/versions`
 * `https://rest.db.ripe.net/versions`
 * `http://rest-test.db.ripe.net/versions`
 * `https://rest-test.db.ripe.net/versions`
 
-### URI Format: /versions/{key}
+#### Method: GET
 
-### URI Parameters
+#### URI Format: /versions/{key}
+
+#### URI Parameters
 |name|description|
 |----|-----------|
 |key|Requested RPSL Object primary key|
 	
-### Response Body
+#### Response Body
 
 * element: `whois-resources`
 * media types: `application/xml`, `text/json`, `text/xml`, `application/json`
 
 Returns all updates for the given RPSL object.
 
-### Status Codes
+#### Status Codes
 |code|description|
 |----|-----------|
 |200|Success (object found)|
 |400|Illegal input - incorrect key syntax|
 |404|Object not found|
 
-## Examples
+### Examples
 
 Example Request:
 ```
