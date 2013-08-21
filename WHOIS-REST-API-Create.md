@@ -30,12 +30,12 @@ The response body will be empty.
 
 ## Examples
 
-Example Request:
+Example XML Request:
 ```
 curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db.ripe.net/create?password=...
 ```
 
-Example XML request:
+Example XML request body:
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <whois-resources>
@@ -57,7 +57,12 @@ Example XML request:
 </whois-resources>
 ```
 
-Example JSON request:
+Example XML Request:
+```
+curl -X POST -H "Content-Type: application/json" --data @form.txt https://rest.db.ripe.net/create?password=...
+```
+
+Example JSON request body:
 ```json
 {
   "objects": {
