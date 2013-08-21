@@ -7,6 +7,8 @@ Show a specific version of an RPSL object.
 * `http://rest-test.db.ripe.net/version`
 * `https://rest-test.db.ripe.net/version`
 
+#### Method: GET
+
 #### URI Format: /version/{version}/{key}
 
 #### URI Parameters
