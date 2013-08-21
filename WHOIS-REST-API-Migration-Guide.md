@@ -109,7 +109,7 @@ Use the following examples for testing your client implementation. (These tests 
 ### Update
 
 * Update an existing object (XML)
-    * Edit the existing object : remove the _remarks_ attributes, or add some if there aren't any. See the [documentation](WHOIS-REST-API-Update#examples) for reference.
+    * Edit the existing object : remove the _remarks_ attributes, or add some if there aren't any. See the [documentation](WHOIS-REST-API-Update#examples) for more information.
     * PUT HTTP method
     * Request URL: https://rest-test.db.ripe.net/update/person/NIC-HDL?password=emptypassword, where NIC-HDL is substituted by the generated one. 
     * Request header: "Content-Type: application/xml"
@@ -142,15 +142,10 @@ Use the following examples for testing your client implementation. (These tests 
 
 #### Delete
 * Delete an object (XML, JSON)
-    * Delete your object using URL https://rest-test.db.ripe.net/delete/test/person/NIC-HDL?password=emptypassword
+    * Delete your object using URL https://rest-test.db.ripe.net/delete/test/person/NIC-HDL?password=emptypassword, where NIC-HDL is substituted by the generated one
     * DELETE HTTP method
     * Expect a 204 response status code
 
-
-
-
-    
-  
 
 
 ### Reference Documentation
