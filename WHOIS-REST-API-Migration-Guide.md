@@ -123,11 +123,11 @@ Use the following examples for testing your client implementation. (These tests 
 
 * Search for an object
     * Request URL https://rest-test.db.ripe.net/search?query-string=NIC-HDL&source=test
-    * Examples of more elaborate searches [here](WHOIS-REST-API-Search#examples)
     * GET HTTP method
     * Request header: "Content-Type: application/xml" for an XML response
     * Request header: "Content-Type: application/json" for a JSON response
-    * Expect a 200 response status code and the full object as payload.
+    * Expect a 200 response status code and the full object as payload
+    * More example searches [here](WHOIS-REST-API-Search#examples)
 
 #### Versions
 * See when an object was created/updated
