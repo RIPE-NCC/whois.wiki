@@ -1,15 +1,17 @@
 The delete service deletes a single object from the database.
 
-### Resources
+#### Resources
 
 * `http://rest.db.ripe.net/delete`
 * `https://rest.db.ripe.net/delete`
 * `http://rest-test.db.ripe.net/delete`
 * `https://rest-test.db.ripe.net/delete`
 
-### URI Format: /delete/{objectType}/{key}?password={password}...&reason={reason}
+#### Method: POST
 
-### URI Parameters
+#### URI Format: /delete/{objectType}/{key}?password={password}...&reason={reason}
+
+#### URI Parameters
 |name|description|
 |----|-----------|
 |objectType|object type.|
@@ -21,15 +23,15 @@ The delete service deletes a single object from the database.
 |password|Password for maintainer authentication (one or more values). Mandatory.|
 |reason|Reason for deleting given object. Optional.|
 
-### Request Body
+#### Request Body
 
 The HTTP request body must be empty.
 
-### Response Body
+#### Response Body
 
 Response body is empty.
 
-### Status Codes
+#### Status Codes
 |code|description|
 |----|-----------|
 |204|Successful delete.|
@@ -37,7 +39,7 @@ Response body is empty.
 |401|Incorrect password.|
 |404|Object not found.|
 
-## Examples
+### Examples
 
 Example Request:
 ```
