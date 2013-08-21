@@ -102,12 +102,13 @@ Use the following examples for testing your client implementation. (These tests 
 #### Update
 
 * Update an existing object
-    * Remove the _remarks_ attributes, or add some if there aren't any. See the [documentation](WHOIS-REST-API-Update#examples) for more information.
+    * Remove the _remarks_ attributes from your object, or add some if there aren't any
     * PUT HTTP method
     * Request URL: https://rest-test.db.ripe.net/update/person/NIC-HDL?password=emptypassword
     * Request header: "Content-Type: application/xml" for an XML response
     * Request header: "Content-Type: application/json" for a JSON response
     * Expect a 200 response status code.
+    * More information [here](WHOIS-REST-API-Update#examples)
 
 #### Lookup
 
