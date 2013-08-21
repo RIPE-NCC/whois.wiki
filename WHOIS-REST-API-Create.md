@@ -37,7 +37,7 @@ The response body will contain the newly created object.
 curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db.ripe.net/create?password=...
 ```
 
-* Example XML request body:
+    * Example XML request body:
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <whois-resources>
@@ -59,17 +59,34 @@ curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db
 </whois-resources>
 ```
 
-* XML response body:
+    * XML response body:
 ```xml
-xxx
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<whois-resources>
+    <objects>
+        <object type="person">
+            <source id="RIPE"/>
+            <attributes>
+                <attribute name="person" value="Pauleth Palthen"/>
+                <attribute name="address" value="Singel 258"/>
+                <attribute name="phone" value="+31-1234567890"/>
+                <attribute name="e-mail" value="ppalse@ripe.net"/>
+                <attribute name="mnt-by" value="OWNER-MNT"/>
+                <attribute name="nic-hdl" value="PP1-RIPE"/>
+                <attribute name="changed" value="ppalse@ripe.net 20101228"/>
+                <attribute name="source" value="RIPE"/>
+            </attributes>
+        </object>
+    </objects>
+</whois-resources>
 ```
 
 * Example JSON Request:
 ```
-curl -X POST -H "Content-Type: application/json" --data @form.txt https://rest.db.ripe.net/create?password=...
+curl -X POST -H "Content-Type: application/json" -H "Accept: application/json" --data @form.txt https://rest.db.ripe.net/create?password=...
 ```
 
-* JSON request body:
+    * JSON request body:
 ```json
 {
   "objects": {
@@ -116,6 +133,49 @@ curl -X POST -H "Content-Type: application/json" --data @form.txt https://rest.d
 }
 ```
 
-* JSON Response Body:
+    * JSON Response Body:
 ```json
+{
+  "objects": {
+    "object": [
+      {
+        "source": {
+          "id": "RIPE"
+        },
+        "attributes": {
+          "attribute": [
+            {
+              "name": "person",
+              "value": "Pauleth Palthen"
+            },
+            {
+              "name": "address",
+              "value": "Singel 258"
+            },
+            {
+              "name": "phone",
+              "value": "+31-1234567890"
+            },
+            {
+              "name": "mnt-by",
+              "value": "OWNER-MNT"
+            },
+            {
+              "name": "nic-hdl",
+              "value": "PP1-RIPE"
+            },
+            {
+              "name": "remarks",
+              "value": "remark"
+            },
+            {
+              "name": "source",
+              "value": "RIPE"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
 ```
