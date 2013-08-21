@@ -25,13 +25,13 @@ The lookup service returns a single object specified by the source, object type 
 
 Returns the lookup result.
 
-### Status Codes
+#### Status Codes
 |code|description|
 |----|-----------|
 |200|Object found for the specified key|
 |404|The query didn't return any valid object|
 
-### Examples
+#### Examples
 
 Example request:
 ```
