@@ -13,6 +13,8 @@ The modify service supports adding, removing or replacing individual attributes 
 * `http://rest-test.db.ripe.net/modify`
 * `https://rest-test.db.ripe.net/modify`
 
+#### Method: PUT
+
 #### URI Format: /modify/{objectType}/{key}?password={password}...
 
 #### URI Parameters
