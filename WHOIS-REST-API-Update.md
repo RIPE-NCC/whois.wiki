@@ -1,34 +1,36 @@
 The update service replaces all of an objects attributes with a new set of attributes.
 
-### Resources
+#### Resources
 
 * `http://rest.db.ripe.net/update`
 * `https://rest.db.ripe.net/update`
 * `http://rest-test.db.ripe.net/update`
 * `https://rest-test.db.ripe.net/update`
 
-### URI Format: /update/{objectType}/{key}
+#### Method: PUT
 
-### URI Parameters
+#### URI Format: /update/{objectType}/{key}
+
+#### URI Parameters
 |name|description|
 |----|-----------|
 |objectType|The object type|
 |key|Requested object key|
 
-### Query Parameters
+#### Query Parameters
 
 |name|description|
 |----|-----------|
 |password|Password for maintainer authentication (one or more values).|
 
-### Response Body
+#### Response Body
 
 * element: `whois-resources`
 * media types: `application/xml`, `text/json`, `text/xml`, `application/json`
 
 Returns all updates for the given RPSL object.
 
-### Status Codes
+#### Status Codes
 |code|description|
 |----|-----------|
 |200|Successful update|
@@ -36,7 +38,7 @@ Returns all updates for the given RPSL object.
 |401|Incorrect password|
 |404|Object not found|
 
-## Examples
+### Examples
 
 Example Request:
 ```
