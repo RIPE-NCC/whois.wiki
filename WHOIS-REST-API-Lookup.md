@@ -1,22 +1,24 @@
 The lookup service returns a single object specified by the source, object type and primary-key arguments.
 
-### Resources
+#### Resources
 
 * `http://rest.db.ripe.net/lookup`
 * `https://rest.db.ripe.net/lookup`
 * `http://rest-test.db.ripe.net/lookup`
 * `https://rest-test.db.ripe.net/lookup`
 
-### URI Format: /lookup/{source}/{objectType}/{key}
+#### Method: GET
 
-### URI Parameters
+#### URI Format: /lookup/{source}/{objectType}/{key}
+
+#### URI Parameters
 |name|description|
 |----|-----------|
 |source|Source name (RIPE, TEST or GRS source name).|
 |objectType|Type of given object.|	
 |key|Primary key of the given object.|	
 
-### Response Body
+#### Response Body
 
 * element: `whois-resources`
 * media types: `application/xml`, `text/json`, `text/xml`, `application/json`
@@ -29,7 +31,7 @@ Returns the lookup result.
 |200|Object found for the specified key|
 |404|The query didn't return any valid object|
 
-## Examples
+### Examples
 
 Example request:
 ```
