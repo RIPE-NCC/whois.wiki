@@ -7,7 +7,7 @@ The delete service deletes a single object from the database.
 * `http://rest-test.db.ripe.net/delete`
 * `https://rest-test.db.ripe.net/delete`
 
-#### Method: POST
+#### Method: DELETE
 
 #### URI Format: /delete/{objectType}/{key}?password={password}...&reason={reason}
 
