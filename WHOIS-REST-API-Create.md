@@ -1,28 +1,30 @@
 Create an object in the RIPE database.
 
-### Resources
+#### Resources
 
 * `http://rest.db.ripe.net/create`
 * `https://rest.db.ripe.net/create`
 * `http://rest-test.db.ripe.net/create`
 * `https://rest-test.db.ripe.net/create`
 
-### URI Format: /create?password={password}...
+#### Method: POST
 
-### URI Parameters
+#### URI Format: /create?password={password}...
+
+#### URI Parameters
 
 None.
 
-### Query Parameters
+#### Query Parameters
 |name|description|
 |----|-----------|
 |password|Password for maintainer authentication (one or more values).|
 	
-### Response Body
+#### Response Body
 
 The response body will be empty.
 
-### Status Codes
+#### Status Codes
 |code|description|
 |----|-----------|
 |200|Success (object created).|
