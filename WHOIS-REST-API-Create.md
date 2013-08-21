@@ -22,7 +22,7 @@ None.
 	
 #### Response Body
 
-The response body will be empty.
+The response body will contain the newly created object.
 
 #### Status Codes
 |code|description|
@@ -32,12 +32,12 @@ The response body will be empty.
 
 ## Examples
 
-Example XML Request:
+* Example XML Request:
 ```
 curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db.ripe.net/create?password=...
 ```
 
-Example XML request body:
+* Example XML request body:
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <whois-resources>
@@ -59,12 +59,17 @@ Example XML request body:
 </whois-resources>
 ```
 
-Example XML Request:
+* XML response body:
+```xml
+xxx
+```
+
+* Example JSON Request:
 ```
 curl -X POST -H "Content-Type: application/json" --data @form.txt https://rest.db.ripe.net/create?password=...
 ```
 
-Example JSON request body:
+* JSON request body:
 ```json
 {
   "objects": {
@@ -109,4 +114,8 @@ Example JSON request body:
     ]
   }
 }
+```
+
+* JSON Response Body:
+```json
 ```
