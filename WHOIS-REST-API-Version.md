@@ -1,33 +1,33 @@
 Show a specific version of an RPSL object.
 
-### Resources
+#### Resources
 
 * `http://rest.db.ripe.net/version`
 * `https://rest.db.ripe.net/version`
 * `http://rest-test.db.ripe.net/version`
 * `https://rest-test.db.ripe.net/version`
 
-### URI Format: /version/{version}/{key}
+#### URI Format: /version/{version}/{key}
 
-### URI Parameters
+#### URI Parameters
 |name|description|
 |----|-----------|
 |version|Object version|
 |key|RPSL object key|
 	
-### Response Body
+#### Response Body
 
 * element: `whois-resources`
 * media types: `application/xml`, `text/json`, `text/xml`, `application/json`
 
-### Status Codes
+#### Status Codes
 |code|description|
 |----|-----------|
 |200|Version was found|
 |400|Bad request - invalid key or version|
 |404|Requested object version not found|
 
-## Examples
+#### Examples
 
 ```
 curl https://rest.db.ripe.net/version/TEST/2/AS102
