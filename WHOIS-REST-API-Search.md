@@ -4,20 +4,22 @@ Query using multiple sources: It is possible to specify multiple sources for the
 
 Query flags: it is possible to include query flags as parameters. Further documentation on the standard Whois Database Query flags can be found on the [RIPE Whois Database Query Reference Manual](http://www.ripe.net/data-tools/support/documentation/ripe-database-query-reference-manual).
 
-### Resources
+#### Resources
 
 * `http://rest.db.ripe.net/search`
 * `https://rest.db.ripe.net/search`
 * `http://rest-test.db.ripe.net/search`
 * `https://rest-test.db.ripe.net/search`
 
-### URI Format: /search?source={source}&query-string={query-string}...
+#### Method: GET
 
-### URI Parameters
+#### URI Format: /search?source={source}&query-string={query-string}...
+
+#### URI Parameters
 
 None.
 
-### Query Parameters
+#### Query Parameters
 |name|description|
 |----|-----------|
 |source|Mandatory. RIPE, TEST or GRS source name. It's possible to specify multiple sources (one source per parameter). |
@@ -28,21 +30,21 @@ None.
 |type-filter|If specified the results will be filtered by object-type, multiple type-filters can be specified.|
 |flags|Optional query-flags. Use separate flags parameters for each option (see examples)|
 
-### Response Body
+#### Response Body
 
 * element: `whois-resources`
 * media types: `application/xml`, `text/json`, `text/xml`, `application/json`
 
 Returns the query result.
 
-### Status Codes
+#### Status Codes
 |code|description|
 |----|-----------|
 |200|Search successful|
 |400|Illegal input - incorrect value in one or more of the parameters|
 |404|No object(s) found|
 
-## Examples
+### Examples
 
 * Valid inverse lookup query on an org value, filtering by inetnum:
 ```
