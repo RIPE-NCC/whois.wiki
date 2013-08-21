@@ -75,7 +75,7 @@ http://rest.db.ripe.net/unknown
 
 Please use http://rest-test.db.ripe.net/ for testing. This server uses the TEST database, and is functionally identical to production.
 
-Use the following examples for testing your client implementation.
+Use the following examples for testing your client implementation. (These tests are intended to be run sequentially.)
 
 #### Create
 
@@ -83,7 +83,7 @@ Use the following examples for testing your client implementation.
     * Use the xml example request on [WHOIS-REST-API-create](WHOIS-REST-API-create#examples) 
     * Change the _source_ attribute to TEST
     * Change the _mntner_ attribute to TEST-DBM-MNT
-    * POST method
+    * POST HTTP method
     * Request URL: https://rest-test.db.ripe.net/create?password=emptypassword
     * Request header: "Content-Type: application/xml"
     * Expect a 200 response status code.
@@ -96,8 +96,8 @@ Use the following examples for testing your client implementation.
 
 * Modify an existing object (XML)
     * Create an object following instructions above. Take not of the generated NIC-HDL attribute in the response.
-    * Then, add _remarks_ attributes as described [here](WHOIS-REST-API-Modify#add-new-attributes)
-    * PUT method
+    * Then, for example, add _remarks_ attributes to your object as described [here](WHOIS-REST-API-Modify#add-new-attributes)
+    * PUT HTTP method
     * Request URL: https://rest-test.db.ripe.net/modify/person/NIC-HDL?password=emptypassword, where NIC-HDL is substituted by the generated one.
     * Request header: "Content-Type: application/xml"
     * Expect a 204 response status code.
@@ -105,10 +105,52 @@ Use the following examples for testing your client implementation.
 * Modify an existing object (JSON)
     * Same as for XML, just use request header: "Content-Type: application/json" instead.
 
+
 ### Update
 
 * Update an existing object (XML)
-    * View the modified object at https://rest-test.db.ripe.net/lookup//person/NIC-HDL 
+    * Edit the existing object : remove the _remarks_ attributes, or add some if there aren't any. See the [documentation](WHOIS-REST-API-Update#examples) for reference.
+    * PUT HTTP method
+    * Request URL: https://rest-test.db.ripe.net/update/person/NIC-HDL?password=emptypassword, where NIC-HDL is substituted by the generated one. 
+    * Request header: "Content-Type: application/xml"
+    * Expect a 200 response status code.
+
+* Update an existing object (JSON)
+    * Same as for XML, just use request header: "Content-Type: application/json" instead.
+
+### Lookup
+* View an existing object (XML)
+    * Use URL https://rest-test.db.ripe.net/lookup/test/person/NIC-HDL for looking up your object, where NIC-HDL is substituted by the generated one. See [documentation](WHOIS-REST-API-Lookup) for more information.
+    * GET HTTP method
+    * Request header: "Content-Type: application/xml"
+    * Expect a 200 response status code and the full object in XML as payload.
+
+* View an existing object (JSON)
+    * Again, same as for XML, just use the request header: "Content-Type: application/json" instead.
+
+#### Search
+* Search for an object (XML)
+    * Use URL https://rest-test.db.ripe.net/search?query-string=NIC-HDL&source=test for doing a simple search for your object, where NIC-HDL is substituted by the generated one.
+    * Examples of more elaborate searches [here](WHOIS-REST-API-Search#examples).
+    * GET HTTP method
+    * Request header: "Content-Type: application/xml"
+    * Expect a 200 response status code and the full object in XML as payload.
+
+* Search for an object (JSON)
+    * Same as for XML, just use request header: "Content-Type: application/json" instead
+
+
+#### Delete
+* Delete an object (XML, JSON)
+    * Delete your object using URL https://rest-test.db.ripe.net/delete/test/person/NIC-HDL?password=emptypassword
+    * DELETE HTTP method
+    * Expect a 204 response status code
+
+
+
+
+    
+  
 
 
 ### Reference Documentation
