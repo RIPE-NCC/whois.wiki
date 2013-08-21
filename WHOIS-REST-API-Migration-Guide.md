@@ -79,60 +79,37 @@ Use the following examples for testing your client implementation.
 
 #### Create
 
-* Create a new object (XML)
+* Create a new object (XML) 
+    * Use the xml example request on [WHOIS-REST-API-create](WHOIS-REST-API-create#examples) 
+    * Change the _source_ attribute to TEST
+    * Change the _mntner_ attribute to TEST-DBM-MNT
     * POST method
-    * request URL: https://rest-test.db.ripe.net/create?password=emptypassword
-    * request header: "Content-Type: application/xml"
-    * request body:
-```xml
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<whois-resources>
-    <objects>
-        <object type="person">
-            <source id="TEST"/>
-            <attributes>
-                <attribute name="person" value="Pauleth Palthen"/>
-                <attribute name="address" value="Singel 258"/>
-                <attribute name="phone" value="+31-1234567890"/>
-                <attribute name="e-mail" value="noreply@ripe.net"/>
-                <attribute name="mnt-by" value="TEST-DBM-MNT"/>
-                <attribute name="nic-hdl" value="AUTO-1"/>
-                <attribute name="changed" value="test@ripe.net 20101228"/>
-                <attribute name="source" value="TEST"/>
-            </attributes>
-        </object>
-    </objects>
-</whois-resources>
-```
-Expect a 200 response status code.
+    * Request URL: https://rest-test.db.ripe.net/create?password=emptypassword
+    * Request header: "Content-Type: application/xml"
+    * Expect a 200 response status code.
 
 * Create a new object (JSON)
-    * POST method
-    * request URL: https://rest-test.db.ripe.net/create?password=emptypassword
-    * request header: "Content-Type: application/json"
-    * request body:
-```json
-{
-"objects" : {
-    "object" : [ {
-      "source" : {
-        "id" : "test"
-      },
-      "attributes" : {
-        "attribute" : [
-          {"name":"person", "value":"Pauleth Palthen"},
-          {"name":"address", "value":"Singel 258"},
-          {"name":"phone", "value":"+31-1234567890"},
-          {"name":"e-mail", "value":"noreply@ripe.net"},
-          {"name":"mnt-by", "value":"TEST-DBM-MNT"},
-          {"name":"nic-hdl", "value":"AUTO-1"},
-          {"name":"changed", "value":"test@ripe.net 20120101"},
-          {"name":"source", "value":"TEST"}
-      ] }
-   }]
- }
-}
-```
+    * Same as for XML, just use request header: "Content-Type: application/json" instead.
+
+
+#### Modify
+
+* Modify an existing object (XML)
+    * Create an object following instructions above. Take not of the generated NIC-HDL attribute in the response.
+    * Then, add _remarks_ attributes as described [here](WHOIS-REST-API-Modify#add-new-attributes)
+    * PUT method
+    * Request URL: https://rest-test.db.ripe.net/modify/person/NIC-HDL?password=emptypassword, where NIC-HDL is substituted by the generated one.
+    * Request header: "Content-Type: application/xml"
+    * Expect a 204 response status code.
+
+* Modify an existing object (JSON)
+    * Same as for XML, just use request header: "Content-Type: application/json" instead.
+
+### Update
+
+* Update an existing object (XML)
+    * View the modified object at https://rest-test.db.ripe.net/lookup//person/NIC-HDL 
+
 
 ### Reference Documentation
 
