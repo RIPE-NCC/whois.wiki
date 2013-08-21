@@ -6,33 +6,33 @@ The modify service supports adding, removing or replacing individual attributes 
 * remove all attributes of a certain type
 * remove the Nth attribute
 
-### Resources
+#### Resources
 
 * `http://rest.db.ripe.net/modify`
 * `https://rest.db.ripe.net/modify`
 * `http://rest-test.db.ripe.net/modify`
 * `https://rest-test.db.ripe.net/modify`
 
-### URI Format: /modify/{objectType}/{key}?password={password}...
+#### URI Format: /modify/{objectType}/{key}?password={password}...
 
-### URI Parameters
+#### URI Parameters
 
 |name|description|
 |----|-----------|
 |objectType|Object type of given object.|
 |key|Primary key of given object.|
 
-### Query Parameters
+#### Query Parameters
 |name|description|
 |----|-----------|
 |password|Password for maintainer authentication (one or more values).|
 
-### Response Body
+#### Response Body
 
 * element: `whois-resources`
 * media types: `application/xml`, `text/json`, `text/xml`, `application/json`
 
-### Status Codes
+#### Status Codes
 |code|description|
 |----|-----------|
 |204|Successful modification.|
@@ -40,7 +40,7 @@ The modify service supports adding, removing or replacing individual attributes 
 |401|Incorrect password.|
 |404|Object not found.|
 
-### Examples
+#### Examples
 
 #### Add new attributes
 
