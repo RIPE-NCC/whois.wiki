@@ -10,7 +10,7 @@ All the services are also accessible via HTTPS. Where sensitive data (e.g. passw
 
 The Query Services are REST interfaces that can be used to search for, or directly lookup, RIPE database objects.
 
-
+* [lookup](WHOIS-REST-API-lookup)
 * [search](WHOIS-REST-API-search)
 * [metadata](WHOIS-REST-API-metadata)
 * [versions](WHOIS-REST-API-versions)
