@@ -12,12 +12,14 @@ The delete service deletes a single object from the database.
 #### URI Format: /delete/{objectType}/{key}?password={password}...&reason={reason}
 
 #### URI Parameters
+
 |name|description|
 |----|-----------|
 |objectType|object type.|
 |key|Requested RPSL Object primary key.|
 
 ### Query Parameters
+
 |name|description|
 |----|-----------|
 |password|Password for maintainer authentication (one or more values). Mandatory.|
