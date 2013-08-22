@@ -2,14 +2,15 @@ The update service replaces all of an objects attributes with a new set of attri
 
 #### Resources
 
-* `http://rest.db.ripe.net/update`
-* `https://rest.db.ripe.net/update`
-* `http://rest-test.db.ripe.net/update`
-* `https://rest-test.db.ripe.net/update`
+* `http://rest.db.ripe.net`
+* `https://rest.db.ripe.net`
+* `http://rest-test.db.ripe.net`
+* `https://rest-test.db.ripe.net`
 
 #### Method: PUT
 
-#### URI Format: /update/{objectType}/{key}
+#### URI Format: /{source}/{objectType}/{key}
+
 
 #### URI Parameters
 |name|description|
@@ -42,7 +43,7 @@ Returns all updates for the given RPSL object.
 
 Example Request:
 ```
-curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db.ripe.net/update/person/PP1-RIPE?password=...
+curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db.ripe.net/TEST/person/PP1-RIPE?password=...
 ```
 
 Example XML request:
@@ -70,10 +71,10 @@ Example XML request:
 Example XML response:
 ```xml
 <whois-resources service="lookup" xmlns:xlink="http://www.w3.org/1999/xlink">
-    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/ripe/person/PP1-RIPE"/>
+    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/person/PP1-RIPE"/>
     <objects>
         <object type="person">
-            <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/ripe/person/PP1-RIPE"/>
+            <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/person/PP1-RIPE"/>
             <source id="ripe"/>
             <primary-key>
                 <attribute name="nic-hdl" value="PP1-RIPE"/>
@@ -85,7 +86,7 @@ Example XML response:
                 <attribute name="e-mail" value="ppalse@ripe.net"/>
                 <attribute name="changed" value="ppalse@ripe.net 20101228"/>
                 <attribute name="mnt-by" value="OWNER-MNT" referenced-type="mntner">
-                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/ripe/mntner/OWNER-MNT"/>
+                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/mntner/OWNER-MNT"/>
                 </attribute>
                 <attribute name="nic-hdl" value="PP1-RIPE"/>
                 <attribute name="source" value="RIPE"/>
@@ -156,7 +157,7 @@ Example of a JSON success response:
         "type": "person",
         "link": {
           "xlink:type": "locator",
-          "xlink:href": "http://rest.db.ripe.net/lookup/ripe/person/PP1-RIPE"
+          "xlink:href": "http://rest.db.ripe.net/ripe/person/PP1-RIPE"
         },
         "source": {
           "id": "ripe"
@@ -194,7 +195,7 @@ Example of a JSON success response:
             {
               "link": {
                 "xlink:type": "locator",
-                "xlink:href": "http://rest.db.ripe.net/lookup/ripe/mntner/OWNER-MNT"
+                "xlink:href": "http://rest.db.ripe.net/ripe/mntner/OWNER-MNT"
               },
               "name": "mnt-by",
               "value": "OWNER-MNT",
