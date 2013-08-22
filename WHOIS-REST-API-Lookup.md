@@ -54,11 +54,11 @@ Example XML response:
             <attributes>
                 <attribute name="mntner" value="RIPE-DBM-MNT"/>
                 <attribute name="descr" value="Mntner for RIPE DBM objects."/>
-                <attribute name="admin-c" value="RD132-RIPE" referenced-type="person-role">
-                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/ripe/person-role/RD132-RIPE"/>
+                <attribute name="admin-c" value="RD132-RIPE" referenced-type="role">
+                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/ripe/role/RD132-RIPE"/>
                 </attribute>
-                <attribute name="tech-c" value="RD132-RIPE" referenced-type="person-role">
-                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/ripe/person-role/RD132-RIPE"/>
+                <attribute name="tech-c" value="RD132-RIPE" referenced-type="role">
+                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/ripe/role/RD132-RIPE"/>
                 </attribute>
                 <attribute name="org" value="ORG-NCC1-RIPE" referenced-type="organisation">
                     <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/ripe/organisation/ORG-NCC1-RIPE"/>
@@ -113,20 +113,20 @@ Example JSON response:
             {
               "link": {
                 "xlink:type": "locator",
-                "xlink:href": "http://rest.db.ripe.net/lookup/ripe/person-role/RD132-RIPE"
+                "xlink:href": "http://rest.db.ripe.net/lookup/ripe/role/RD132-RIPE"
               },
               "name": "admin-c",
               "value": "RD132-RIPE",
-              "referenced-type": "person-role"
+              "referenced-type": "role"
             },
             {
               "link": {
                 "xlink:type": "locator",
-                "xlink:href": "http://rest.db.ripe.net/lookup/ripe/person-role/RD132-RIPE"
+                "xlink:href": "http://rest.db.ripe.net/lookup/ripe/role/RD132-RIPE"
               },
               "name": "tech-c",
               "value": "RD132-RIPE",
-              "referenced-type": "person-role"
+              "referenced-type": "role"
             },
             {
               "link": {
