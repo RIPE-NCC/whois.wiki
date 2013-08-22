@@ -43,7 +43,7 @@ Returns all updates for the given RPSL object.
 
 Example Request:
 ```
-curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db.ripe.net/TEST/person/PP1-RIPE?password=...
+curl -X PUT -H "Content-Type: application/xml" --data @form.txt https://rest.db.ripe.net/TEST/person/PP1-RIPE?password=...
 ```
 
 Example XML request:
