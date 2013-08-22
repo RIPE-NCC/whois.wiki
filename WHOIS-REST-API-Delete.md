@@ -2,19 +2,20 @@ The delete service deletes a single object from the database.
 
 #### Resources
 
-* `http://rest.db.ripe.net/delete`
-* `https://rest.db.ripe.net/delete`
-* `http://rest-test.db.ripe.net/delete`
-* `https://rest-test.db.ripe.net/delete`
+* `http://rest.db.ripe.net`
+* `https://rest.db.ripe.net`
+* `http://rest-test.db.ripe.net`
+* `https://rest-test.db.ripe.net`
 
 #### Method: DELETE
 
-#### URI Format: /delete/{objectType}/{key}?password={password}...&reason={reason}
+#### URI Format: /{source}/{objectType}/{key}?password={password}...&reason={reason}
 
 #### URI Parameters
 
 |name|description|
 |----|-----------|
+|source|RIPE or TEST.|
 |objectType|object type.|
 |key|Requested RPSL Object primary key.|
 
@@ -45,5 +46,5 @@ Response body is empty.
 
 Example Request:
 ```
-curl -X DELETE https://rest.db.ripe.net/delete/ripe/person/pp1-ripe?password=123
+curl -X DELETE https://rest.db.ripe.net/ripe/person/pp1-ripe?password=123
 ```
