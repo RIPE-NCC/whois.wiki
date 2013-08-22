@@ -51,13 +51,13 @@ Example XML response:
                 <attribute name="as-name" value="End-User-2"/>
                 <attribute name="descr" value="description"/>
                 <attribute name="admin-c" value="TP1-TEST" referenced-type="person">
-                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/test/person/TP1-TEST"/>
+                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/test/person/TP1-TEST"/>
                 </attribute>
                 <attribute name="tech-c" value="TP1-TEST" referenced-type="person">
-                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/test/person/TP1-TEST"/>
+                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/test/person/TP1-TEST"/>
                 </attribute>
                 <attribute name="mnt-by" value="OWNER-MNT" referenced-type="mntner">
-                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/test/mntner/OWNER-MNT"/>
+                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/test/mntner/OWNER-MNT"/>
                 </attribute>
                 <attribute name="source" value="TEST"/>
             </attributes>
@@ -75,7 +75,7 @@ Example JSON response:
         "type": "aut-num",
         "link": {
           "xlink:type": "locator",
-          "xlink:href": "http://rest.db.ripe.net/lookup/test/aut-num/AS102"
+          "xlink:href": "http://rest.db.ripe.net/test/aut-num/AS102"
         },
         "version": 1,
         "source": {
@@ -106,7 +106,7 @@ Example JSON response:
             {
               "link": {
                 "xlink:type": "locator",
-                "xlink:href": "http://rest.db.ripe.net/lookup/test/person/TP1-TEST"
+                "xlink:href": "http://rest.db.ripe.net/test/person/TP1-TEST"
               },
               "name": "admin-c",
               "value": "TP1-TEST",
@@ -115,7 +115,7 @@ Example JSON response:
             {
               "link": {
                 "xlink:type": "locator",
-                "xlink:href": "http://rest.db.ripe.net/lookup/test/person/TP1-TEST"
+                "xlink:href": "http://rest.db.ripe.net/test/person/TP1-TEST"
               },
               "name": "tech-c",
               "value": "TP1-TEST",
@@ -124,7 +124,7 @@ Example JSON response:
             {
               "link": {
                 "xlink:type": "locator",
-                "xlink:href": "http://rest.db.ripe.net/lookup/test/mntner/OWNER-MNT"
+                "xlink:href": "http://rest.db.ripe.net/test/mntner/OWNER-MNT"
               },
               "name": "mnt-by",
               "value": "OWNER-MNT",
