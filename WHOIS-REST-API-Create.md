@@ -9,9 +9,7 @@ Create an object in the RIPE database.
 
 #### Method: POST
 
-#### URI Format
-
-`/create?password={password}...`
+#### URI Format: /create?password={password}...
 
 #### URI Parameters
 
