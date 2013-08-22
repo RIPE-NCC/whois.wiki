@@ -123,7 +123,7 @@ curl -X POST -H "Content-Type: application/json" -H "Accept: application/json" -
             },
             {
               "name": "changed",
-              "value": "20130101"
+              "value": "noreply@test.net 20130101"
             },
             {
               "name": "source",
@@ -174,7 +174,7 @@ curl -X POST -H "Content-Type: application/json" -H "Accept: application/json" -
             },
             {
               "name": "changed",
-              "value": "20130101"
+              "value": "noreply@test.net 20130101"
             },
             {
               "name": "source",
