@@ -15,26 +15,19 @@ The new service is accessible at:
 
 ### Changes
 
-* CRUD commands `/create`, `/update`, `/modify` and `/delete` always operate on the `RIPE` or `TEST` source, so they do not require a source parameter on the URI. For example:
+* Apart from `create` the CRUD commands `read`, `update`, and `delete` always operate on the `RIPE` or `TEST` source, so they require a source parameter on the URI. For example:
 
 ```
 https://rest.db.ripe.net/create?password=...
-https://rest.db.ripe.net/modify/mntner/OWNER-MNT
-https://rest.db.ripe.net/update/mntner/OWNER-MNT
-https://rest.db.ripe.net/delete/person/PP1-RIPE
+https://rest.db.ripe.net/TEST/mntner/OWNER-MNT
+https://rest.db.ripe.net/RIPE/person/PP1-RIPE
 ```
 
-* CRUD services (create, modify, update, delete) are only available with https:// - using http:// will result in a 404 error code
+* CRUD services (create, update, delete) are only available with https:// - using http:// will result in a 404 error code
 
 ```
 https://rest.db.ripe.net/
 https://rest-test.db.ripe.net/
-```
-
-* The lookup service `/lookup` still requires a source URI parameter, for example:
-
-```
-http://rest.db.ripe.net/lookup/ripe/mntner/aardvark-mnt
 ```
 
 * The search service `/search` defaults to `RIPE` or `TEST` source. For example:
@@ -43,17 +36,10 @@ http://rest.db.ripe.net/lookup/ripe/mntner/aardvark-mnt
 http://rest.db.ripe.net/search?query-string=aardvark-mnt
 ```
 
-* lookup commands `/version` and `/versions` do not require a source parameter, for example:
+* `/grs-search` and `/grs-lookup` have been dropped; use `/search` and GET `/` instead, for example:
 
 ```
-http://rest.db.ripe.net/versions/aardvark-mnt
-http://rest.db.ripe.net/version/1/aardvark-mnt
-```
-
-* `/grs-search` and `/grs-lookup` have been dropped; use `/search` and `/lookup` instead, for example:
-
-```
-http://rest.db.ripe.net/lookup/arin-grs/aardvark-mnt
+http://rest.db.ripe.net/arin-grs/aardvark-mnt
 http://rest.db.ripe.net/search?source=APNIC-GRS&query-string=aardvark-mnt
 ```
 
@@ -111,31 +97,21 @@ Use the following examples for testing your client implementation. (These tests 
     * Request header: "Content-Type: application/json" for a JSON response
     * Expect a 200 response status code and the full object as payload.
 
-#### Modify
-
-* Modify an existing object
-    * Create an object following instructions above. Take note of the generated NIC-HDL attribute in the response.
-    * Then, for example, add _remarks_ attributes to your object as described [here](WHOIS-REST-API-Modify#add-new-attributes)
-    * PUT HTTP method
-    * Request URL: https://rest-test.db.ripe.net/modify/person/NIC-HDL?password=emptypassword, substitute 'NIC-HDL' for the generated one
-    * Request header: "Content-Type: application/xml"
-    * Expect a 204 response status code.
-
 #### Update
 
 * Update an existing object
     * Remove the _remarks_ attributes from your object, or add some if there aren't any
     * PUT HTTP method
-    * Request URL: https://rest-test.db.ripe.net/update/person/NIC-HDL?password=emptypassword
+    * Request URL: https://rest-test.db.ripe.net/TEST/person/NIC-HDL?password=emptypassword
     * Request header: "Content-Type: application/xml" for an XML response
     * Request header: "Content-Type: application/json" for a JSON response
     * Expect a 200 response status code.
     * More information [here](WHOIS-REST-API-Update#examples)
 
-#### Lookup
+#### READ
 
 * View an existing object
-    * Request URL https://rest-test.db.ripe.net/lookup/test/person/NIC-HDL. See [documentation](WHOIS-REST-API-Lookup) for more information.
+    * Request URL https://rest-test.db.ripe.net/TEST/person/NIC-HDL. See [documentation](WHOIS-REST-API-Lookup) for more information.
     * GET HTTP method
     * Request header: "Content-Type: application/xml" for an XML response
     * Request header: "Content-Type: application/json" for a JSON response
@@ -171,11 +147,10 @@ Use the following examples for testing your client implementation. (These tests 
 #### Delete
 
 * Delete an object
-    * Request URL https://rest-test.db.ripe.net/delete/test/person/NIC-HDL?password=emptypassword
+    * Request URL https://rest-test.db.ripe.net/TEST/person/NIC-HDL?password=emptypassword
     * DELETE HTTP method
     * Expect a 204 response status code
     * More information [here](WHOIS-REST-API-Delete)
-
 
 
 ### Reference Documentation
