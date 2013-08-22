@@ -15,6 +15,7 @@ The update service replaces all of an objects attributes with a new set of attri
 #### URI Parameters
 |name|description|
 |----|-----------|
+|source|RIPE or TEST|
 |objectType|The object type|
 |key|Requested object key|
 
