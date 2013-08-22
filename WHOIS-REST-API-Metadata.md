@@ -1,9 +1,8 @@
 * [Metadata (list sources)](#listsources)
 * [Metadata (object template)](#objecttemplate)
 
-***
-### <a id="listsources">Metadata (list sources)</a>
-***
+<a id="listsources"/>
+### Metadata (list sources)
 
 List available sources.
 
