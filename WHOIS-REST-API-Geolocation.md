@@ -11,7 +11,9 @@ For further background information on the Geolocation feature, refer to the RIPE
 * `http://rest-test.db.ripe.net/geolocation`
 * `https://rest-test.db.ripe.net/geolocation`
 
-### URI Format: /geolocation?ipkey={ipkey}
+### URI Format
+
+`/geolocation?ipkey={ipkey}`
 
 ### URI Parameters
 
