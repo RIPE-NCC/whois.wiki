@@ -131,7 +131,7 @@ Use the following examples for testing your client implementation. (These tests 
 
 #### Versions
 * See when an object was created/updated
-    * Use URL https://rest-test.db.ripe.net/versions/test/NIC-HDL
+    * Use URL https://rest-test.db.ripe.net/TEST/person/NIC-HDL/versions
     * GET HTTP method
     * Request header: "Content-Type: application/xml" for an XML response
     * Request header: "Content-Type: application/json" for a JSON response
@@ -139,7 +139,7 @@ Use the following examples for testing your client implementation. (These tests 
 
 #### Version 
 * View a particular version of an object
-    * Request URL https://rest-test.db.ripe.net/version/TEST/1/NIC-HDL
+    * Request URL https://rest-test.db.ripe.net/TEST/person/NIC-HDL/versions/1
     * GET HTTP method
     * Request header: "Content-Type: application/xml" for an XML response
     * Request header: "Content-Type: application/json" for a JSON response
