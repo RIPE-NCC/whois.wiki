@@ -15,7 +15,7 @@ The delete service deletes a single object from the database.
 
 |name|description|
 |----|-----------|
-|source|RIPE, TEST or GRS source name|
+|source|RIPE or TEST|
 |objectType|object type.|
 |key|Requested RPSL Object primary key.|
 
