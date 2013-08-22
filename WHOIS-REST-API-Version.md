@@ -14,6 +14,8 @@ Show a specific version of an RPSL object.
 #### URI Parameters
 |name|description|
 |----|-----------|
+|source|RIPE or TEST|
+|objecttype|Object type|
 |version|Object version|
 |key|RPSL object key|
 	
