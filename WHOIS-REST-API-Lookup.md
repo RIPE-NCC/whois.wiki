@@ -2,14 +2,14 @@ The lookup service returns a single object specified by the source, object type 
 
 #### Resources
 
-* `http://rest.db.ripe.net/lookup`
-* `https://rest.db.ripe.net/lookup`
-* `http://rest-test.db.ripe.net/lookup`
-* `https://rest-test.db.ripe.net/lookup`
+* `http://rest.db.ripe.net`
+* `https://rest.db.ripe.net`
+* `http://rest-test.db.ripe.net`
+* `https://rest-test.db.ripe.net`
 
 #### Method: GET
 
-#### URI Format: /lookup/{source}/{objectType}/{key}
+#### URI Format: /{source}/{objectType}/{key}
 
 #### URI Parameters
 |name|description|
@@ -35,7 +35,7 @@ Returns the lookup result.
 
 Example request:
 ```
-http://rest.db.ripe.net/lookup/ripe/mntner/RIPE-DBM-MNT
+http://rest.db.ripe.net/ripe/mntner/RIPE-DBM-MNT
 ```
 
 Example XML response:
@@ -43,10 +43,10 @@ Example XML response:
 <?xml version="1.0" encoding="UTF-8" standalone="no" ?>
 <whois-resources service="lookup" xsi:noNamespaceSchemaLocation="http://rest.db.ripe.net/api-doc/whois-resources.xsd"
                  xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/ripe/mntner/RIPE-DBM-MNT"/>
+    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/mntner/RIPE-DBM-MNT"/>
     <objects>
         <object type="mntner">
-            <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/ripe/mntner/RIPE-DBM-MNT"/>
+            <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/mntner/RIPE-DBM-MNT"/>
             <source id="ripe"/>
             <primary-key>
                 <attribute name="mntner" value="RIPE-DBM-MNT"/>
@@ -55,20 +55,20 @@ Example XML response:
                 <attribute name="mntner" value="RIPE-DBM-MNT"/>
                 <attribute name="descr" value="Mntner for RIPE DBM objects."/>
                 <attribute name="admin-c" value="RD132-RIPE" referenced-type="role">
-                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/ripe/role/RD132-RIPE"/>
+                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/role/RD132-RIPE"/>
                 </attribute>
                 <attribute name="tech-c" value="RD132-RIPE" referenced-type="role">
-                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/ripe/role/RD132-RIPE"/>
+                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/role/RD132-RIPE"/>
                 </attribute>
                 <attribute name="org" value="ORG-NCC1-RIPE" referenced-type="organisation">
                     <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/ripe/organisation/ORG-NCC1-RIPE"/>
                 </attribute>
                 <attribute name="auth" value="PGPKEY-1290F9D2" referenced-type="key-cert">
-                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/ripe/key-cert/PGPKEY-1290F9D2"/>
+                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/key-cert/PGPKEY-1290F9D2"/>
                 </attribute>
                 <attribute name="auth" value="MD5-PW" comment="Filtered"/>
                 <attribute name="mnt-by" value="RIPE-DBM-MNT" referenced-type="mntner">
-                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/ripe/mntner/RIPE-DBM-MNT"/>
+                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/mntner/RIPE-DBM-MNT"/>
                 </attribute>
                 <attribute name="changed" value="hostmaster@ripe.net 20050830"/>
                 <attribute name="source" value="RIPE" comment="Filtered"/>
@@ -87,7 +87,7 @@ Example JSON response:
         "type": "mntner",
         "link": {
           "xlink:type": "locator",
-          "xlink:href": "http://rest.db.ripe.net/lookup/ripe/mntner/RIPE-DBM-MNT"
+          "xlink:href": "http://rest.db.ripe.net/ripe/mntner/RIPE-DBM-MNT"
         },
         "source": {
           "id": "ripe"
@@ -113,7 +113,7 @@ Example JSON response:
             {
               "link": {
                 "xlink:type": "locator",
-                "xlink:href": "http://rest.db.ripe.net/lookup/ripe/role/RD132-RIPE"
+                "xlink:href": "http://rest.db.ripe.net/ripe/role/RD132-RIPE"
               },
               "name": "admin-c",
               "value": "RD132-RIPE",
@@ -122,7 +122,7 @@ Example JSON response:
             {
               "link": {
                 "xlink:type": "locator",
-                "xlink:href": "http://rest.db.ripe.net/lookup/ripe/role/RD132-RIPE"
+                "xlink:href": "http://rest.db.ripe.net/ripe/role/RD132-RIPE"
               },
               "name": "tech-c",
               "value": "RD132-RIPE",
@@ -131,7 +131,7 @@ Example JSON response:
             {
               "link": {
                 "xlink:type": "locator",
-                "xlink:href": "http://rest.db.ripe.net/lookup/ripe/organisation/ORG-NCC1-RIPE"
+                "xlink:href": "http://rest.db.ripe.net/ripe/organisation/ORG-NCC1-RIPE"
               },
               "name": "organisation",
               "value": "ORG-NCC1-RIPE",
@@ -140,7 +140,7 @@ Example JSON response:
             {
               "link": {
                 "xlink:type": "locator",
-                "xlink:href": "http://rest.db.ripe.net/lookup/ripe/key-cert/PGPKEY-1290F9D2"
+                "xlink:href": "http://rest.db.ripe.net/ripe/key-cert/PGPKEY-1290F9D2"
               },
               "name": "auth",
               "value": "PGPKEY-1290F9D2",
@@ -154,7 +154,7 @@ Example JSON response:
             {
               "link": {
                 "xlink:type": "locator",
-                "xlink:href": "http://rest.db.ripe.net/lookup/ripe/mntner/OWNER-MNT"
+                "xlink:href": "http://rest.db.ripe.net/ripe/mntner/OWNER-MNT"
               },
               "name": "mnt-by",
               "value": "RIPE-DBM-MNT",
