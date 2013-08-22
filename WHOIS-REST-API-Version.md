@@ -50,11 +50,11 @@ Example XML response:
                 <attribute name="aut-num" value="AS102"/>
                 <attribute name="as-name" value="End-User-2"/>
                 <attribute name="descr" value="description"/>
-                <attribute name="admin-c" value="TP1-TEST" referenced-type="person-role">
-                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/test/person-role/TP1-TEST"/>
+                <attribute name="admin-c" value="TP1-TEST" referenced-type="person">
+                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/test/person/TP1-TEST"/>
                 </attribute>
-                <attribute name="tech-c" value="TP1-TEST" referenced-type="person-role">
-                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/test/person-role/TP1-TEST"/>
+                <attribute name="tech-c" value="TP1-TEST" referenced-type="person">
+                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/test/person/TP1-TEST"/>
                 </attribute>
                 <attribute name="mnt-by" value="OWNER-MNT" referenced-type="mntner">
                     <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/test/mntner/OWNER-MNT"/>
@@ -106,20 +106,20 @@ Example JSON response:
             {
               "link": {
                 "xlink:type": "locator",
-                "xlink:href": "http://rest.db.ripe.net/lookup/test/person-role/TP1-TEST"
+                "xlink:href": "http://rest.db.ripe.net/lookup/test/person/TP1-TEST"
               },
               "name": "admin-c",
               "value": "TP1-TEST",
-              "referenced-type": "person-role"
+              "referenced-type": "person"
             },
             {
               "link": {
                 "xlink:type": "locator",
-                "xlink:href": "http://rest.db.ripe.net/lookup/test/person-role/TP1-TEST"
+                "xlink:href": "http://rest.db.ripe.net/lookup/test/person/TP1-TEST"
               },
               "name": "tech-c",
               "value": "TP1-TEST",
-              "referenced-type": "person-role"
+              "referenced-type": "person"
             },
             {
               "link": {
