@@ -20,6 +20,10 @@ None.
 |----|-----------|
 |password|Password for maintainer authentication (one or more values).|
 	
+#### Request Body
+
+
+
 #### Response Body
 
 The response body will contain the newly created object.
@@ -33,11 +37,13 @@ The response body will contain the newly created object.
 ## Examples
 
 * Example XML Request:
+
 ```
 curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db.ripe.net/create?password=...
 ```
 
-    * Example XML request body:
+* Example XML request body:
+
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <whois-resources>
@@ -59,7 +65,8 @@ curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db
 </whois-resources>
 ```
 
-    * XML response body:
+* XML response body:
+
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <whois-resources>
@@ -82,11 +89,13 @@ curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db
 ```
 
 * Example JSON Request:
+
 ```
 curl -X POST -H "Content-Type: application/json" -H "Accept: application/json" --data @form.txt https://rest.db.ripe.net/create?password=...
 ```
 
-    * JSON request body:
+* JSON request body:
+
 ```json
 {
   "objects": {
@@ -137,7 +146,8 @@ curl -X POST -H "Content-Type: application/json" -H "Accept: application/json" -
 }
 ```
 
-    * JSON Response Body:
+* JSON Response Body:
+
 ```json
 {
   "objects": {
