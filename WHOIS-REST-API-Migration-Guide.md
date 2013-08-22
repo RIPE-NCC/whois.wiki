@@ -73,7 +73,7 @@ http://rest.db.ripe.net/unknown
 
 ### Testing
 
-Please use http://rest-test.db.ripe.net/ for testing. This server uses the TEST database, and is functionally identical to production.
+Please use http://rest-test.db.ripe.net/ for testing. This server uses the TEST database, and is functionally identical to production. The TEST database is reset nightly.
 
 Use the following examples for testing your client implementation. (These tests are intended to be run sequentially.)
 
