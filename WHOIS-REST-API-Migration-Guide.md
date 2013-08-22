@@ -34,7 +34,7 @@ https://rest-test.db.ripe.net/
 * The lookup service `/lookup` still requires a source URI parameter, for example:
 
 ```
-curl http://rest.db.ripe.net/lookup/ripe/mntner/aardvark-mnt
+http://rest.db.ripe.net/lookup/ripe/mntner/aardvark-mnt
 ```
 
 * The search service `/search` defaults to `RIPE` or `TEST` source. For example:
@@ -67,7 +67,7 @@ http://rest.db.ripe.net/search?source=ripe&query-string=193.0.0.0/21&exclude-tag
 * long query option flags are supported in `/search`, for example:
 
 ```
-curl "http://rest.db.ripe.net/search?source=ripe&query-string=aardvark-mnt&flags=no-filtering"
+http://rest.db.ripe.net/search?source=ripe&query-string=aardvark-mnt&flags=no-filtering
 ```
 
 * any unknown URL will return a `404` error code (previously, the response was a `301` redirect to `www.ripe.net`), for example:
