@@ -30,7 +30,7 @@ https://rest.db.ripe.net/
 https://rest-test.db.ripe.net/
 ```
 
-* `Modify` has been dropped, use `update` only
+* `/modify` has been dropped, use `update` only
 
 * The search service `/search` defaults to `RIPE` or `TEST` source. For example:
 
