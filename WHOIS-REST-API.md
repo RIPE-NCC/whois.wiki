@@ -20,7 +20,6 @@ The Query Services are REST interfaces that can be used to search for, or direct
 ### Update Services
 
 * [create](WHOIS-REST-API-create)
-* [read](WHOIS-REST-API-lookup)
 * [update](WHOIS-REST-API-update)
 * [delete](WHOIS-REST-API-delete)
 
