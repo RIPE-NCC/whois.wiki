@@ -2,14 +2,14 @@ Lists all versions of an RPSL object (including the date and operation for each 
 
 #### Resources
 
-* `http://rest.db.ripe.net/versions`
-* `https://rest.db.ripe.net/versions`
-* `http://rest-test.db.ripe.net/versions`
-* `https://rest-test.db.ripe.net/versions`
+* `http://rest.db.ripe.net`
+* `https://rest.db.ripe.net`
+* `http://rest-test.db.ripe.net`
+* `https://rest-test.db.ripe.net`
 
 #### Method: GET
 
-#### URI Format: /versions/{key}
+#### URI Format: /{source}/{objecttype}/{key}/versions
 
 #### URI Parameters
 |name|description|
@@ -34,7 +34,7 @@ Returns all updates for the given RPSL object.
 
 Example Request:
 ```
-curl http://rest.db.ripe.net/versions/TEST/AS102
+curl http://rest.db.ripe.net/TEST/aut-num/AS102/versions
 ```
 
 Example XML response:
