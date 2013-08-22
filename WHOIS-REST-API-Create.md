@@ -171,6 +171,10 @@ curl -X POST -H "Content-Type: application/json" -H "Accept: application/json" -
               "value": "remark"
             },
             {
+              "name": "changed",
+              "value": "20130101"
+            },
+            {
               "name": "source",
               "value": "RIPE"
             }
