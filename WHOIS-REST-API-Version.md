@@ -2,14 +2,14 @@ Show a specific version of an RPSL object.
 
 #### Resources
 
-* `http://rest.db.ripe.net/version`
-* `https://rest.db.ripe.net/version`
-* `http://rest-test.db.ripe.net/version`
-* `https://rest-test.db.ripe.net/version`
+* `http://rest.db.ripe.net`
+* `https://rest.db.ripe.net`
+* `http://rest-test.db.ripe.net`
+* `https://rest-test.db.ripe.net`
 
 #### Method: GET
 
-#### URI Format: /version/{version}/{key}
+#### URI Format: /{source}/{objecttype}/{key}/version/{versionnumber}
 
 #### URI Parameters
 |name|description|
@@ -32,7 +32,7 @@ Show a specific version of an RPSL object.
 #### Examples
 
 ```
-curl https://rest.db.ripe.net/version/TEST/2/AS102
+curl https://rest.db.ripe.net/TEST/aut-num/AS102/versions/2
 ```
 
 Example XML response:
