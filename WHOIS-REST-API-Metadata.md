@@ -13,7 +13,9 @@ List available sources.
 * `http://rest-test.db.ripe.net/metadata/sources`
 * `https://rest-test.db.ripe.net/metadata/sources`
 
-### URI Format: /metadata/sources
+### URI Format
+
+`/metadata/sources`
 
 ### URI Parameters
 
@@ -83,10 +85,9 @@ Example JSON response:
 }
 ```
 
+<a id="objecttemplate">
+### Metadata (Object Template)
 
-***
-### <a id="objecttemplate">Metadata (Object Template)</a>
-***
 Returns the RPSL template for given object type.
 
 ### Resources
@@ -96,7 +97,9 @@ Returns the RPSL template for given object type.
 * `http://rest-test.db.ripe.net/metadata/template`
 * `https://rest-test.db.ripe.net/metadata/template`
 
-### URI Format: /metadata/templates/{objectType}
+### URI Format
+
+`/metadata/templates/{objectType}`
 
 ### URI Parameters
 
