@@ -149,46 +149,62 @@ curl -X POST -H "Content-Type: application/json" -H "Accept: application/json" -
 
 ```json
 {
-  "objects": {
-    "object": [
-      {
-        "source": {
-          "id": "RIPE"
-        },
-        "attributes": {
-          "attribute": [
-            {
-              "name": "person",
-              "value": "Pauleth Palthen"
-            },
-            {
-              "name": "address",
-              "value": "Singel 258"
-            },
-            {
-              "name": "phone",
-              "value": "+31-1234567890"
-            },
-            {
-              "name": "mnt-by",
-              "value": "OWNER-MNT"
-            },
-            {
-              "name": "nic-hdl",
-              "value": "PP1-RIPE"
-            },
-            {
-              "name": "remarks",
-              "value": "remark"
-            },
-            {
-              "name": "source",
-              "value": "RIPE"
-            }
-          ]
-        }
+  "link" : {
+    "xlink:type" : "locator",
+    "xlink:href" : "http://rest.db.ripe.net/whois/create?password=test"
+  },
+  "objects" : {
+    "object" : [ {
+      "type" : "person",
+      "link" : {
+        "xlink:type" : "locator",
+        "xlink:href" : "http://rest.db.ripe.net/test/person/PP1-TEST"
+      },
+      "source" : {
+        "id" : "RIPE"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "nic-hdl",
+          "value" : "PP1-TEST"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "person",
+          "value" : "Pauleth Palthen"
+        }, {
+          "name" : "address",
+          "value" : "Singel 258"
+        }, {
+          "name" : "phone",
+          "value" : "+31-1234567890"
+        }, {
+          "name" : "e-mail",
+          "value" : "noreply@ripe.net"
+        }, {
+          "link" : {
+            "xlink:type" : "locator",
+            "xlink:href" : "http://rest.db.ripe.net/test/mntner/OWNER-MNT"
+          },
+          "name" : "mnt-by",
+          "value" : "OWNER-MNT",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "nic-hdl",
+          "value" : "PP1-TEST"
+        }, {
+          "name" : "changed",
+          "value" : "noreply@test.net 20130101"
+        }, {
+          "name" : "remarks",
+          "value" : "remark"
+        }, {
+          "name" : "source",
+          "value" : "RIPE"
+        } ]
       }
-    ]
+    } ]
   }
 }
 ```
