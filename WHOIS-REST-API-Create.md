@@ -69,7 +69,8 @@ curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<whois-resources>
+<whois-resources xmlns:xlink="http://www.w3.org/1999/xlink">
+    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/whois/create?password=test"/>
     <objects>
         <object type="person">
             <source id="RIPE"/>
@@ -78,7 +79,9 @@ curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db
                 <attribute name="address" value="Singel 258"/>
                 <attribute name="phone" value="+31-1234567890"/>
                 <attribute name="e-mail" value="ppalse@ripe.net"/>
-                <attribute name="mnt-by" value="OWNER-MNT"/>
+                <attribute name="mnt-by" value="OWNER-MNT" referenced-type="mntner">
+                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/test/mntner/OWNER-MNT"/>
+                </attribute>
                 <attribute name="nic-hdl" value="PP1-RIPE"/>
                 <attribute name="source" value="RIPE"/>
             </attributes>
