@@ -10,6 +10,7 @@ All the services are also accessible via HTTPS. Where sensitive data (e.g. passw
 
 The following implemented REST operations operate on this format `http://rest.db.ripe.net/{source}/{objecttype}/{key}` :
 * [GET](WHOIS-REST-API-Lookup)
+* [CREATE](WHOIS-REST-API-Create)
 * [PUT](WHOIS-REST-API-Update)
 * [DELETE](WHOIS-REST-API-Delete)
 
@@ -17,16 +18,11 @@ Additionally, version information can be retrieved at
 * [Versions](WHOIS-REST-API-Versions) - `http://rest.db.ripe.net/{source}/{objecttype}/{key}/versions`
 * [Version](WHOIS-REST-API-Version) - `http://rest.db.ripe.net/{source}/{objecttype}/{key}/version/{versionnumber}`
 
-### Services
+### Other REST-like Services
 
 * [search](WHOIS-REST-API-search)
 * [metadata](WHOIS-REST-API-metadata)
 * [geolocation](WHOIS-REST-API-geolocation)
-* [create](WHOIS-REST-API-create)
-
-The Update Services are REST-like interfaces that you can use to create, update and delete RIPE database objects.
-
-Unlike the other update interfaces (Mail Update and Syncupdates), the Update Services accepts only a single object per request.
 
 ### Content Negotiation
 
