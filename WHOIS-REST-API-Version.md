@@ -40,7 +40,7 @@ curl https://rest.db.ripe.net/TEST/aut-num/AS102/versions/2
 Example XML response:
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<whois-resources xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xsi:noNamespaceSchemaLocation="http://rest.db.ripe.net/api-doc/whois-resources.xsd">
+<whois-resources xmlns:xlink="http://www.w3.org/1999/xlink">
     <objects>
         <object type="aut-num" version="1">
             <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/test/aut-num/AS102"/>
