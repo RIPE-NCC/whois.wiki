@@ -80,7 +80,6 @@ curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db
                 <attribute name="e-mail" value="ppalse@ripe.net"/>
                 <attribute name="mnt-by" value="OWNER-MNT"/>
                 <attribute name="nic-hdl" value="PP1-RIPE"/>
-                <attribute name="changed" value="ppalse@ripe.net 20101228"/>
                 <attribute name="source" value="RIPE"/>
             </attributes>
         </object>
