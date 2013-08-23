@@ -6,22 +6,18 @@ For more information about the REST paradigm, see http://en.wikipedia.org/wiki/R
 
 All the services are also accessible via HTTPS. Where sensitive data (e.g. passwords) is involved, HTTPS is mandatory.
 
-### Query Services
+### RESTful URI format
 
-The Query Services are REST interfaces that can be used to search for, or directly lookup, RIPE database objects.
+`http://rest.db.ripe.net/ripe/mntner/ninja-mnt`
+... TODO
 
-* [lookup](WHOIS-REST-API-lookup)
+
+### Services
+
 * [search](WHOIS-REST-API-search)
 * [metadata](WHOIS-REST-API-metadata)
-* [versions](WHOIS-REST-API-versions)
-* [version](WHOIS-REST-API-version)
 * [geolocation](WHOIS-REST-API-geolocation)
-
-### Update Services
-
 * [create](WHOIS-REST-API-create)
-* [update](WHOIS-REST-API-update)
-* [delete](WHOIS-REST-API-delete)
 
 The Update Services are REST interfaces that you can use to create, update and delete RIPE database objects.
 
