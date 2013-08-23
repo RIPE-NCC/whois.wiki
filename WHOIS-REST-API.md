@@ -12,9 +12,13 @@ All the services are also accessible via HTTPS. Where sensitive data (e.g. passw
 
 every resource has a locator uri, see xlink: namespace
 
-multiple operations
+multiple operations:
+* GET
+   * /versions/...
+* PUT
+* DELETE
 
-/versions/...
+
 
 
 
