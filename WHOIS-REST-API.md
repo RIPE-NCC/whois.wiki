@@ -9,7 +9,14 @@ All the services are also accessible via HTTPS. Where sensitive data (e.g. passw
 ### RESTful URI format
 
 `http://rest.db.ripe.net/ripe/mntner/ninja-mnt`
-... TODO
+
+every resource has a locator uri, see xlink: namespace
+
+multiple operations
+
+/versions/...
+
+
 
 
 ### Services
