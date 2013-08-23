@@ -9,11 +9,14 @@ Create an object in the RIPE database.
 
 #### Method: POST
 
-#### URI Format: /create?password={password}...
+#### URI Format: /{source}/{objecttype}?password={password}...
 
 #### URI Parameters
+|name|description|
+|----|-----------|
+|source|RIPE or TEST|
+|objecttype|RPSL object type|
 
-None.
 
 #### Query Parameters
 |name|description|
@@ -21,7 +24,7 @@ None.
 |password|Password for maintainer authentication (one or more values).|
 	
 #### Request Body
-
+See below examples
 
 
 #### Response Body
