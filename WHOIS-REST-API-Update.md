@@ -71,7 +71,7 @@ Example XML request:
 
 Example XML response:
 ```xml
-<whois-resources service="lookup" xmlns:xlink="http://www.w3.org/1999/xlink">
+<whois-resources xmlns:xlink="http://www.w3.org/1999/xlink">
     <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/person/PP1-RIPE"/>
     <objects>
         <object type="person">
