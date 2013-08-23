@@ -24,7 +24,7 @@ Additionally, version information can be retrieved at
 * [geolocation](WHOIS-REST-API-geolocation)
 * [create](WHOIS-REST-API-create)
 
-The Update Services are REST interfaces that you can use to create, update and delete RIPE database objects.
+The Update Services are REST-like interfaces that you can use to create, update and delete RIPE database objects.
 
 Unlike the other update interfaces (Mail Update and Syncupdates), the Update Services accepts only a single object per request.
 
