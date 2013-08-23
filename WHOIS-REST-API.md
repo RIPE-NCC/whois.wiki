@@ -4,17 +4,18 @@ Welcome to the RIPE Database REST API documentation.
 
 For more information about the REST paradigm, see http://en.wikipedia.org/wiki/Representational_state_transfer.
 
-All the services are also accessible via HTTPS. Where sensitive data (e.g. passwords) is involved, HTTPS is mandatory.
+All the services are also accessible via HTTPS. Where sensitive data (e.g. passwords) is involved, HTTPS is recommended but not mandatory.
 
 ### RESTful URI format
-`http://rest.db.ripe.net/ripe/mntner/ninja-mnt`
 
-every resource has a locator uri, see xlink: namespace
-
-multiple operations:
+The following implemented operations operate on this format `http://rest.db.ripe.net/{source}/{objecttype}/{key}` :
 * [GET](WHOIS-REST-API-Lookup)
 * [PUT](WHOIS-REST-API-Update)
 * [DELETE](WHOIS-REST-API-Delete)
+
+Additionally, version information can be retrieved at 
+* [Versions](WHOIS-REST-API-Versions)
+* [Version](WHOIS-REST-API-Version)
 
 ### Services
 
