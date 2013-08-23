@@ -72,13 +72,13 @@ Example JSON response:
         "deleted": null,
         "revision": 1,
         "date": "2013-06-27 13:22",
-        "operation": "ADD\/UPD"
+        "operation": "ADD/UPD"
       },
       {
         "deleted": null,
         "revision": 2,
         "date": "2013-06-27 13:22",
-        "operation": "ADD\/UPD"
+        "operation": "ADD/UPD"
       }
     ]
   }
