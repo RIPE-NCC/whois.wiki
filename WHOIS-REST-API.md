@@ -7,21 +7,14 @@ For more information about the REST paradigm, see http://en.wikipedia.org/wiki/R
 All the services are also accessible via HTTPS. Where sensitive data (e.g. passwords) is involved, HTTPS is mandatory.
 
 ### RESTful URI format
-
 `http://rest.db.ripe.net/ripe/mntner/ninja-mnt`
 
 every resource has a locator uri, see xlink: namespace
 
 multiple operations:
-* GET
-   * /versions/...
-* PUT
-* DELETE
-
-
-
-
-
+* [GET](WHOIS-REST-API-Lookup)
+* [PUT](WHOIS-REST-API-Update)
+* [DELETE](WHOIS-REST-API-Delete)
 
 ### Services
 
