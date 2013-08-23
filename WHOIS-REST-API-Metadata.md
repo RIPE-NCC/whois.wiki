@@ -41,7 +41,7 @@ http://rest.db.ripe.net/metadata/sources.json
 Example XML response:
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<whois-resources xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" service="getSupportedDataSources" xsi:noNamespaceSchemaLocation="http://rest.db.ripe.net/api-doc/whois-resources.xsd">
+<whois-resources xmlns:xlink="http://www.w3.org/1999/xlink" service="getSupportedDataSources" >
 <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/metadata/sources"/>
 <sources>
     <source name="RIPE" id="ripe"/>
