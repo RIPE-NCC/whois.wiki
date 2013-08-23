@@ -40,7 +40,7 @@ curl http://rest.db.ripe.net/TEST/aut-num/AS102/versions
 Example XML response:
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<whois-resources xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://rest.db.ripe.net/api-doc/whois-resources.xsd">
+<whois-resources>
 <versions type="aut-num" key="AS102">
     <source id="TEST"/>
     <version deleted="2013-06-27 13:22"/>
