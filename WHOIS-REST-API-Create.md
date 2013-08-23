@@ -83,6 +83,7 @@ curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db
                     <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/test/mntner/OWNER-MNT"/>
                 </attribute>
                 <attribute name="nic-hdl" value="PP1-RIPE"/>
+                <attribute name="changed" value="ppalse@ripe.net 20101228"/>
                 <attribute name="source" value="RIPE"/>
             </attributes>
         </object>
