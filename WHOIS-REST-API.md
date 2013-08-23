@@ -8,7 +8,7 @@ All the services are also accessible via HTTPS. Where sensitive data (e.g. passw
 
 ### RESTful URI format
 
-The following implemented operations operate on this format `http://rest.db.ripe.net/{source}/{objecttype}/{key}` :
+The following implemented REST operations operate on this format `http://rest.db.ripe.net/{source}/{objecttype}/{key}` :
 * [GET](WHOIS-REST-API-Lookup)
 * [PUT](WHOIS-REST-API-Update)
 * [DELETE](WHOIS-REST-API-Delete)
