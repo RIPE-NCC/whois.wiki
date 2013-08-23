@@ -41,8 +41,8 @@ http://rest.db.ripe.net/ripe/mntner/RIPE-DBM-MNT
 Example XML response:
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="no" ?>
-<whois-resources service="lookup" xsi:noNamespaceSchemaLocation="http://rest.db.ripe.net/api-doc/whois-resources.xsd"
-                 xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<whois-resources service="lookup" 
+                 xmlns:xlink="http://www.w3.org/1999/xlink">
     <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/mntner/RIPE-DBM-MNT"/>
     <objects>
         <object type="mntner">
