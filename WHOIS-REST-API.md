@@ -14,8 +14,8 @@ The following implemented operations operate on this format `http://rest.db.ripe
 * [DELETE](WHOIS-REST-API-Delete)
 
 Additionally, version information can be retrieved at 
-* [Versions](WHOIS-REST-API-Versions)
-* [Version](WHOIS-REST-API-Version)
+* [Versions](WHOIS-REST-API-Versions) - `http://rest.db.ripe.net/{source}/{objecttype}/{key}/versions`
+* [Version](WHOIS-REST-API-Version) - `http://rest.db.ripe.net/{source}/{objecttype}/{key}/version/{versionnumber}`
 
 ### Services
 
