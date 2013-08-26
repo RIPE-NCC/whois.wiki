@@ -2,10 +2,10 @@ The lookup service returns a single object specified by the source, object type 
 
 #### Resources
 
-* `http://rest.db.ripe.net`
-* `https://rest.db.ripe.net`
-* `http://rest-test.db.ripe.net`
-* `https://rest-test.db.ripe.net`
+* `http://rest.db.ripe.net/`
+* `https://rest.db.ripe.net/`
+* `http://rest-test.db.ripe.net/`
+* `https://rest-test.db.ripe.net/`
 
 #### Method: GET
 
@@ -14,16 +14,14 @@ The lookup service returns a single object specified by the source, object type 
 #### URI Parameters
 |name|description|
 |----|-----------|
-|source|Source name (RIPE, TEST or GRS source name).|
+|source|Source name (RIPE, TEST or a GRS source name).|
 |objectType|Type of given object.|	
 |key|Primary key of the given object.|	
 
 #### Response Body
 
-* element: `whois-resources`
-* media types: `application/xml`, `text/json`, `text/xml`, `application/json`
+A [WhoisResource](WHOIS REST API WhoisResources) containing the object.
 
-Returns the lookup result.
 
 #### Status Codes
 |code|description|
