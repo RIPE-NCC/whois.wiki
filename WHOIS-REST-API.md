@@ -14,10 +14,10 @@ Each object in the RIPE Database has a unique locator URI, in the following form
 
 The following operations are implemented:
 
-* [POST: create](WHOIS-REST-API-Create)
-* [GET: lookup](WHOIS-REST-API-Lookup)
-* [PUT: update](WHOIS-REST-API-Update)
-* [DELETE: delete](WHOIS-REST-API-Delete)
+* [POST](WHOIS-REST-API-Create): create
+* [GET](WHOIS-REST-API-Lookup): lookup
+* [PUT](WHOIS-REST-API-Update): update
+* [DELETE](WHOIS-REST-API-Delete): delete
 
 ### RESTful URI services
 
