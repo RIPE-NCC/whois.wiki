@@ -15,21 +15,24 @@ Create an object in the RIPE database.
 |name|description|
 |----|-----------|
 |source|RIPE or TEST|
-|objecttype|RPSL object type|
 
 
 #### Query Parameters
 |name|description|
 |----|-----------|
 |password|Password for maintainer authentication (one or more values).|
-	
+
+
 #### Request Body
-See below examples
+A [WhoisResource](WHOIS REST API WhoisResources) containing the object.
+
+(See below examples)
 
 
 #### Response Body
 
-The response body will contain the newly created object.
+The response body will contain the newly created, unfiltered object.
+
 
 #### Status Codes
 |code|description|
@@ -143,7 +146,7 @@ curl -X POST -H "Content-Type: application/json" -H "Accept: application/json" -
             },
             {
               "name": "changed",
-              "value": "noreply@test.net 20120101"
+              "value": "noreply@ripe.net 20120101"
             },
             {
               "name": "source",
@@ -180,7 +183,7 @@ curl -X POST -H "Content-Type: application/json" -H "Accept: application/json" -
                     "attribute": [
                         {
                             "name": "nic-hdl",
-                            "value": "PP1-TEST"
+                            "value": "PP1-RIPE"
                         }
                     ]
                 },
