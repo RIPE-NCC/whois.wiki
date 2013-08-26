@@ -1,3 +1,8 @@
+# Documentation
+
+* [RIPE Whois REST API](wiki/WHOIS-REST-API)
+* [Migration guide for old API users](WHOIS REST API Migration Guide) 
+
 # Development
 
 * [Getting started with OSX](wiki/Getting-Started-on-OSX)
