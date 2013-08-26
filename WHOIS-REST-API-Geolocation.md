@@ -26,8 +26,8 @@ None.
 	
 #### Response Body
 
-* element: `whois-resources`
-* media types: `application/xml`, `application/json`
+A [WhoisResource](WHOIS REST API WhoisResources) containing locator URIs to matching objects.
+
 
 #### Status Codes
 |code|description|
