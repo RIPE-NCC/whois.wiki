@@ -17,11 +17,12 @@ The new service is accessible at:
 
 * Apart from `create` the CRUD commands `read`, `update`, and `delete` always operate on the `RIPE` or `TEST` source, so they require a source parameter on the URI. For example:
 
-```
-https://rest.db.ripe.net/create?password=...
-https://rest.db.ripe.net/TEST/mntner/OWNER-MNT
-https://rest.db.ripe.net/RIPE/person/PP1-RIPE
-```
+| Operation | HTTP Method | URL                                                            |
+|-----------|-------------|----------------------------------------------------------------|
+| Create    | POST        | https://rest.db.ripe.net/ripe?password=...                     |
+| Lookup    | GET         | http://rest.db.ripe.net/ripe/mntner/RIPE-DBM-MNT               |
+| Update    | PUT         | https://rest.db.ripe.net/ripe/mntner/RIPE-DBM-MNT?password=... |  
+| Delete    | PUT         | https://rest.db.ripe.net/ripe/person/PP1-RIPE?password=...     |
 
 * CRUD services (create, update, delete) are only available with https:// - using http:// will result in a 404 error code
 
