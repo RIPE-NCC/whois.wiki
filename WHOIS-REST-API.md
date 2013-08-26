@@ -4,6 +4,8 @@ Welcome to the RIPE Database REST API documentation.
 
 For more information about the REST paradigm, see http://en.wikipedia.org/wiki/Representational_state_transfer.
 
+If you are a user of the old API, consider reading [Migration guide for old API users](wiki/WHOIS REST API Migration Guide).
+
 All the services are accessible via HTTPS. Where no sensitive data is involved (e.g. passwords), HTTPS is recommended but not mandatory.
 
 ### RESTful URI format
