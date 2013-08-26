@@ -1,4 +1,4 @@
-Returns an object from the Database.
+Returns an object from the RIPE Database.
 
 #### Resources
 
