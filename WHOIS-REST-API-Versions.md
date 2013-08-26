@@ -19,7 +19,7 @@ Lists all versions of an RPSL object (including the date and operation for each 
 #### Response Body
 
 * element: `whois-resources`
-* media types: `application/xml`, `text/json`, `text/xml`, `application/json`
+* media types: `application/xml`, `application/json`
 
 Returns all updates for the given RPSL object.
 
