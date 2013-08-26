@@ -1,6 +1,6 @@
 ## Description
 
-When returning data, it is done in a uniform format to avoid repetition.
+The RIPE Database REST API uses a uniform format for passing object in and out.
 
 #### XML Format Response
 ```xml
