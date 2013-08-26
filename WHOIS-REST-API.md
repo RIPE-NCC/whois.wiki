@@ -4,21 +4,31 @@ Welcome to the RIPE Database REST API documentation.
 
 For more information about the REST paradigm, see http://en.wikipedia.org/wiki/Representational_state_transfer.
 
-All the services are also accessible via HTTPS. Where sensitive data (e.g. passwords) is involved, HTTPS is recommended but not mandatory.
+All the services are accessible via HTTPS. Where no sensitive data is involved (e.g. passwords), HTTPS is recommended but not mandatory.
 
 ### RESTful URI format
 
-The following implemented REST operations operate on this format `http://rest.db.ripe.net/{source}/{objecttype}/{key}` :
-* [GET](WHOIS-REST-API-Lookup)
-* [POST](WHOIS-REST-API-Create)
-* [PUT](WHOIS-REST-API-Update)
-* [DELETE](WHOIS-REST-API-Delete)
+Each object in the RIPE Database has a unique locator URI, in the following format:
 
-Additionally, version information can be retrieved at 
-* [Versions](WHOIS-REST-API-Versions) - `http://rest.db.ripe.net/{source}/{objecttype}/{key}/versions`
-* [Version](WHOIS-REST-API-Version) - `http://rest.db.ripe.net/{source}/{objecttype}/{key}/version/{versionnumber}`
+`http://rest.db.ripe.net/{source}/{objecttype}/{key}`
 
-### Other REST-like Services
+The following operations are implemented:
+
+* [POST: create](WHOIS-REST-API-Create)
+* [GET: lookup](WHOIS-REST-API-Lookup)
+* [PUT: update](WHOIS-REST-API-Update)
+* [DELETE: delete](WHOIS-REST-API-Delete)
+
+### RESTful URI services
+
+#### Versions
+
+Version information can be retrieved at
+
+* [versions](WHOIS-REST-API-Versions) - `http://rest.db.ripe.net/{source}/{objecttype}/{key}/versions`
+* [version](WHOIS-REST-API-Version) - `http://rest.db.ripe.net/{source}/{objecttype}/{key}/version/{versionnumber}`
+
+### Additional services
 
 * [search](WHOIS-REST-API-search)
 * [metadata](WHOIS-REST-API-metadata)
