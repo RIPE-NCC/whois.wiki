@@ -59,10 +59,10 @@ HTTP Status Code | Cause
 --- | ---
 Bad Request (400) | The service is unable to understand and process the query.
 Forbidden (403) | Query limit exceeded.
-Not Found (404) | No results were found on a search request, or an attempt was made to change a non-existant object.
+Not Found (404) | No results were found on a search request, or an attempt was made to change a non-existent object.
 Conflict (409) | The request couldn't be accepted because some integrity constraint was violated.
 Internal Server Error (500) | The server encountered an unexpected condition which prevented it from fulfilling the request.
 
 ### Data Model
 
-[Whois Resources](WHOIS-REST-API-WhoisResources)
+See [Whois Resources](WHOIS-REST-API-WhoisResources).
