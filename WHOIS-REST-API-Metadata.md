@@ -23,10 +23,8 @@ None.
 
 ### Response Body
 
-* element: `(custom)`
-* media types: `application/xml`, `application/json`
+A [WhoisResource](WHOIS REST API WhoisResources) containing all available sources.
 
-Returns all available sources.
 
 ### Status Codes
 |code|description|
@@ -109,10 +107,8 @@ Returns the RPSL template for given object type.
 
 ### Response Body
 
-* element: `(custom)`
-* media types: `application/xml`, `application/json`
+A [WhoisResource](WHOIS REST API WhoisResources) containing the template of the specified type.
 
-Returns the object template for requested type
 
 ### Status Codes
 |code|description|
