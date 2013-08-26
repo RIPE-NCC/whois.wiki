@@ -57,10 +57,10 @@ curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db
                 <attribute name="person" value="Pauleth Palthen"/>
                 <attribute name="address" value="Singel 258"/>
                 <attribute name="phone" value="+31-1234567890"/>
-                <attribute name="e-mail" value="ppalse@ripe.net"/>
+                <attribute name="e-mail" value="noreply@ripe.net"/>
                 <attribute name="mnt-by" value="OWNER-MNT"/>
                 <attribute name="nic-hdl" value="AUTO-1"/>
-                <attribute name="changed" value="ppalse@ripe.net 20101228"/>
+                <attribute name="changed" value="noreply@ripe.net 20120101"/>
                 <attribute name="source" value="RIPE"/>
             </attributes>
         </object>
@@ -92,7 +92,7 @@ curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db
                 <attribute name="nic-hdl" value="PP1-TEST"/>
                 <attribute name="changed" value="noreply@ripe.net 20120101"/>
                 <attribute name="remarks" value="remark"/>
-                <attribute name="source" value="TEST"/>
+                <attribute name="source" value="RIPE"/>
             </attributes>
         </object>
     </objects>
@@ -143,7 +143,7 @@ curl -X POST -H "Content-Type: application/json" -H "Accept: application/json" -
             },
             {
               "name": "changed",
-              "value": "noreply@test.net 20130101"
+              "value": "noreply@test.net 20120101"
             },
             {
               "name": "source",
@@ -213,7 +213,7 @@ curl -X POST -H "Content-Type: application/json" -H "Accept: application/json" -
                         },
                         {
                             "name": "nic-hdl",
-                            "value": "PP1-TEST"
+                            "value": "PP1-RIPE"
                         },
                         {
                             "name": "changed",
@@ -225,7 +225,7 @@ curl -X POST -H "Content-Type: application/json" -H "Accept: application/json" -
                         },
                         {
                             "name": "source",
-                            "value": "TEST"
+                            "value": "RIPE"
                         }
                     ]
                 }
