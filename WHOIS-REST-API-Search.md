@@ -1,8 +1,6 @@
-The search interface resembles a standard Whois client query with the extra features of multi-registry client, multiple response styles that can be selected via content negotiation and with an extensible URL parameters schema.
+Offers the well-known whois search via a rest-like interface.
 
-Query using multiple sources: It is possible to specify multiple sources for the same request. This will execute the request on all the specified sources. Queries are executed on the online Whois servers, not on mirrored data, so they return live objects directly from the trusted sources. In case of system exception on any of the sources the client will get an appropriate error code in response.
-
-Query flags: it is possible to include query flags as parameters. Further documentation on the standard Whois Database Query flags can be found on the [RIPE Whois Database Query Reference Manual](http://www.ripe.net/data-tools/support/documentation/ripe-database-query-reference-manual).
+[Documentation on the standard RIPE Database query flags](http://www.ripe.net/data-tools/support/documentation/ripe-database-query-reference-manual).
 
 #### Resources
 
@@ -22,20 +20,18 @@ None.
 #### Query Parameters
 |name|description|
 |----|-----------|
-|source|Mandatory. RIPE, TEST or GRS source name. It's possible to specify multiple sources (one source per parameter). |
+|source|Optional, default is RIPE for `http://rest.db.ripe.net` and TEST for `http://rest-test.db.ripe.net`. Can be subset of RIPE, TEST or GRS source names. It's possible to specify multiple sources (one source per parameter). |
 |query-string|Mandatory.|
-|inverse-attribute|If specified the query is an inverse lookup on the given attribute, if not specified the query is a direct lookup search.|
-|include-tag|Only show RPSL objects with given tags. Can be multiple.|
-|exclude-tag|Only show RPSL objects that do not have given tags. Can be multiple.|
-|type-filter|If specified the results will be filtered by object-type, multiple type-filters can be specified.|
+|inverse-attribute|Optional. If specified the query is an inverse lookup on the given attribute, if not specified the query is a direct lookup search.|
+|include-tag|Optional. Only show RPSL objects with given tags. Can be multiple.|
+|exclude-tag|Optional. Only show RPSL objects that do not have given tags. Can be multiple.|
+|type-filter|Optional. If specified the results will be filtered by object-type, multiple type-filters can be specified.|
 |flags|Optional query-flags. Use separate flags parameters for each option (see examples)|
 
 #### Response Body
 
-* element: `whois-resources`
-* media types: `application/xml`, `application/json`
+A [WhoisResource](WHOIS REST API WhoisResources) containing the query result.
 
-Returns the query result.
 
 #### Status Codes
 |code|description|
@@ -70,13 +66,11 @@ http://rest.db.ripe.net/search?source=ripe&query-string=aardvark-mnt&flags=no-fi
 Example XML response:
 ```xml
 <?xml version='1.0' encoding='UTF-8'?>
-<whois-resources>
-    <parameters xmlns:xlink="http://www.w3.org/1999/xlink">
+<whois-resources xmlns:xlink="http://www.w3.org/1999/xlink">
+    <parameters>
         <inverse-lookup/>
         <type-filters/>
-        <flags>
-            <flag value="B"/>
-        </flags>
+        <flags/>
         <query-strings>
             <query-string value="AS102"/>
         </query-strings>
@@ -85,8 +79,8 @@ Example XML response:
         </sources>
     </parameters>
     <objects>
-        <object xmlns:xlink="http://www.w3.org/1999/xlink" type="aut-num">
-            <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/test/aut-num/AS102"/>
+        <object type="aut-num">
+            <link xlink:type="locator" xlink:href="http://rest-test.db.ripe.net/test/aut-num/AS102"/>
             <source id="test"/>
             <primary-key>
                 <attribute name="aut-num" value="AS102"/>
@@ -96,15 +90,33 @@ Example XML response:
                 <attribute name="as-name" value="End-User-2"/>
                 <attribute name="descr" value="description"/>
                 <attribute name="admin-c" value="TP1-TEST" referenced-type="person">
-                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/test/person/TP1-TEST"/>
+                    <link xlink:type="locator" xlink:href="http://rest-test.db.ripe.net/test/person/TP1-TEST"/>
                 </attribute>
                 <attribute name="tech-c" value="TP1-TEST" referenced-type="person">
-                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/test/person/TP1-TEST"/>
+                    <link xlink:type="locator" xlink:href="http://rest-test.db.ripe.net/test/person/TP1-TEST"/>
                 </attribute>
                 <attribute name="mnt-by" value="OWNER-MNT" referenced-type="mntner">
-                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/test/mntner/OWNER-MNT"/>
+                    <link xlink:type="locator" xlink:href="http://rest-test.db.ripe.net/test/mntner/OWNER-MNT"/>
                 </attribute>
                 <attribute name="source" value="TEST"/>
+            </attributes>
+            <tags/>
+        </object>
+        <object type="person">
+            <link xlink:type="locator" xlink:href="http://rest-test.db.ripe.net/test/person/TP1-TEST"/>
+            <source id="test"/>
+            <primary-key>
+                <attribute name="nic-hdl" value="TP1-TEST"/>
+            </primary-key>
+            <attributes>
+                <attribute name="person" value="Test Person"/>
+                <attribute name="address" value="Singel 258"/>
+                <attribute name="phone" value="+31 6 12345678"/>
+                <attribute name="nic-hdl" value="TP1-TEST"/>
+                <attribute name="mnt-by" value="OWNER-MNT" referenced-type="mntner">
+                    <link xlink:type="locator" xlink:href="http://rest-test.db.ripe.net/test/mntner/OWNER-MNT"/>
+                </attribute>
+                <attribute name="source" value="TEST" comment="Filtered"/>
             </attributes>
             <tags/>
         </object>
@@ -114,99 +126,157 @@ Example XML response:
 
 Example JSON response:
 ```json
-{
-  "parameters": {
+{"parameters": {
     "inverse-lookup": {
-      "inverse-attribute": [
-      ]
+        "inverse-attribute": []
     },
     "type-filters": {
-      "type-filter": [
-      ]
+        "type-filter": []
     },
     "flags": {
-      "flag": [
-        {
-          "value": "B"
-        }
-      ]
+        "flag": []
     },
     "query-strings": {
-      "query-string": [
-        {
-          "value": "AS102"
-        }
-      ]
+        "query-string": [
+            {
+                "value": "AS102"
+            }
+        ]
     },
     "sources": {
-      "source": [
+        "source": [
+            {
+                "id": "TEST"
+            }
+        ]
+    }
+}, "objects": {
+    "object": [
         {
-          "id": "TEST"
-        }
-      ]
-    }
-  },
-  "objects": {
-    "object": {
-      "type": "person",
-      "link": {
-        "xlink:type": "locator",
-        "xlink:href": "http://rest.db.ripe.net/lookup/test/person/TP1-TEST"
-      },
-      "source": {
-        "id": "test"
-      },
-      "primary-key": {
-        "attribute": [
-          {
-            "name": "nic-hdl",
-            "value": "TP1-TEST"
-          }
-        ]
-      },
-      "attributes": {
-        "attribute": [
-          {
-            "name": "person",
-            "value": "Test Person"
-          },
-          {
-            "name": "address",
-            "value": "Singel 258"
-          },
-          {
-            "name": "phone",
-            "value": "+31 6 12345678"
-          },
-          {
-            "name": "nic-hdl",
-            "value": "TP1-TEST"
-          },
-          {
+            "type": "aut-num",
             "link": {
-              "xlink:type": "locator",
-              "xlink:href": "http://rest.db.ripe.net/lookup/test/mntner/OWNER-MNT"
+                "xlink:type": "locator",
+                "xlink:href": "http://rest-test.db.ripe.net/test/aut-num/AS102"
             },
-            "name": "mnt-by",
-            "value": "OWNER-MNT",
-            "referenced-type": "mntner"
-          },
-          {
-            "name": "changed",
-            "value": "dbtest@ripe.net 20120101"
-          },
-          {
-            "name": "source",
-            "value": "TEST",
-            "comment": "Filtered"
-          }
-        ]
-      },
-      "tags": {
-        "tag": [
-        ]
-      }
-    }
-  }
-}
+            "source": {
+                "id": "test"
+            },
+            "primary-key": {
+                "attribute": [
+                    {
+                        "name": "aut-num",
+                        "value": "AS102"
+                    }
+                ]
+            },
+            "attributes": {
+                "attribute": [
+                    {
+                        "name": "aut-num",
+                        "value": "AS102"
+                    },
+                    {
+                        "name": "as-name",
+                        "value": "End-User-2"
+                    },
+                    {
+                        "name": "descr",
+                        "value": "description"
+                    },
+                    {
+                        "link": {
+                            "xlink:type": "locator",
+                            "xlink:href": "http://rest-test.db.ripe.net/test/person/TP1-TEST"
+                        },
+                        "name": "admin-c",
+                        "value": "TP1-TEST",
+                        "referenced-type": "person"
+                    },
+                    {
+                        "link": {
+                            "xlink:type": "locator",
+                            "xlink:href": "http://rest-test.db.ripe.net/test/person/TP1-TEST"
+                        },
+                        "name": "tech-c",
+                        "value": "TP1-TEST",
+                        "referenced-type": "person"
+                    },
+                    {
+                        "link": {
+                            "xlink:type": "locator",
+                            "xlink:href": "http://rest-test.db.ripe.net/test/mntner/OWNER-MNT"
+                        },
+                        "name": "mnt-by",
+                        "value": "OWNER-MNT",
+                        "referenced-type": "mntner"
+                    },
+                    {
+                        "name": "source",
+                        "value": "TEST"
+                    }
+                ]
+            },
+            "tags": {
+                "tag": []
+            }
+        }
+    ],
+    "object": [
+        {
+            "type": "person",
+            "link": {
+                "xlink:type": "locator",
+                "xlink:href": "http://rest-test.db.ripe.net/test/person/TP1-TEST"
+            },
+            "source": {
+                "id": "test"
+            },
+            "primary-key": {
+                "attribute": [
+                    {
+                        "name": "nic-hdl",
+                        "value": "TP1-TEST"
+                    }
+                ]
+            },
+            "attributes": {
+                "attribute": [
+                    {
+                        "name": "person",
+                        "value": "Test Person"
+                    },
+                    {
+                        "name": "address",
+                        "value": "Singel 258"
+                    },
+                    {
+                        "name": "phone",
+                        "value": "+31 6 12345678"
+                    },
+                    {
+                        "name": "nic-hdl",
+                        "value": "TP1-TEST"
+                    },
+                    {
+                        "link": {
+                            "xlink:type": "locator",
+                            "xlink:href": "http://rest-test.db.ripe.net/test/mntner/OWNER-MNT"
+                        },
+                        "name": "mnt-by",
+                        "value": "OWNER-MNT",
+                        "referenced-type": "mntner"
+                    },
+                    {
+                        "name": "source",
+                        "value": "TEST",
+                        "comment": "Filtered"
+                    }
+                ]
+            },
+            "tags": {
+                "tag": []
+            }
+        }
+    ]
+}}
 ```
