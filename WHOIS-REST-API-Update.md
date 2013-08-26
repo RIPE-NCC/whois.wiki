@@ -1,4 +1,4 @@
-Updates an existing object in the Database.
+Updates an existing object in the RIPE Database.
 
 #### Resources
 
