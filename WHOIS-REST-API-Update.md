@@ -1,4 +1,4 @@
-Updates an existing object.
+Updates an existing object in the Database.
 
 #### Resources
 
