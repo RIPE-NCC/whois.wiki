@@ -24,9 +24,7 @@ Create an object in the RIPE database.
 
 
 #### Request Body
-A [WhoisResource](WHOIS REST API WhoisResources) containing the object.
-
-(See below examples)
+A [WhoisResource](WHOIS REST API WhoisResources) containing the object to be created.
 
 
 #### Response Body
