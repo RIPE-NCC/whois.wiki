@@ -19,8 +19,7 @@ The lookup service returns a single object specified by the source, object type 
 |key|Primary key of the given object.|	
 
 #### Response Body
-
-A [WhoisResource](WHOIS REST API WhoisResources) containing the object.
+A [WhoisResource](WHOIS REST API WhoisResources) containing the filtered object.
 
 
 #### Status Codes
