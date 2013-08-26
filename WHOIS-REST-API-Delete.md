@@ -1,4 +1,4 @@
-The delete service deletes a single object from the database.
+Deletes an object from the Database.
 
 #### Resources
 
@@ -28,7 +28,7 @@ The delete service deletes a single object from the database.
 
 #### Request Body
 
-The HTTP request body must be empty.
+Must be empty.
 
 #### Response Body
 
