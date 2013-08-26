@@ -33,7 +33,7 @@ None.
 #### Response Body
 
 * element: `whois-resources`
-* media types: `application/xml`, `text/json`, `text/xml`, `application/json`
+* media types: `application/xml`, `application/json`
 
 Returns the query result.
 
