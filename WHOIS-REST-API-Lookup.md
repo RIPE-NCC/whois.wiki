@@ -1,4 +1,4 @@
-The lookup service returns a single object specified by the source, object type and primary-key arguments.
+Returns an object from the Database.
 
 #### Resources
 
