@@ -22,7 +22,7 @@ Show a specific version of an RPSL object.
 #### Response Body
 
 * element: `whois-resources`
-* media types: `application/xml`, `text/json`, `text/xml`, `application/json`
+* media types: `application/xml`, `application/json`
 
 #### Status Codes
 |code|description|
