@@ -14,7 +14,7 @@ Each object in the RIPE Database has a unique locator URI, in the following form
 
 `http://rest.db.ripe.net/{source}/{objecttype}/{key}`
 
-The following operations are implemented:
+Supported methods:
 
 * [POST](WHOIS-REST-API-Create): create
 * [GET](WHOIS-REST-API-Lookup): lookup
