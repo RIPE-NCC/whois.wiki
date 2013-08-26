@@ -2,14 +2,14 @@ Create an object in the RIPE database.
 
 #### Resources
 
-* `http://rest.db.ripe.net/create`
-* `https://rest.db.ripe.net/create`
-* `http://rest-test.db.ripe.net/create`
-* `https://rest-test.db.ripe.net/create`
+* `POST http://rest.db.ripe.net/ripe`
+* `POST https://rest.db.ripe.net/ripe`
+* `POST http://rest-test.db.ripe.net/test`
+* `POST https://rest-test.db.ripe.net/test`
 
 #### Method: POST
 
-#### URI Format: /{source}/{objecttype}?password={password}...
+#### URI Format: /{source}?password={password}...
 
 #### URI Parameters
 |name|description|
@@ -42,7 +42,7 @@ The response body will contain the newly created object.
 * Example XML Request:
 
 ```
-curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db.ripe.net/create?password=...
+curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db.ripe.net/ripe?password=...
 ```
 
 * Example XML request body:
@@ -71,23 +71,28 @@ curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db
 * XML response body:
 
 ```xml
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <whois-resources xmlns:xlink="http://www.w3.org/1999/xlink">
-    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/whois/create?password=test"/>
+    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/whois/ripe?password=test"/>
     <objects>
         <object type="person">
-            <source id="RIPE"/>
+            <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/person/PP1-TEST"/>
+            <source id="test"/>
+            <primary-key>
+                <attribute name="nic-hdl" value="PP1-TEST"/>
+            </primary-key>
             <attributes>
                 <attribute name="person" value="Pauleth Palthen"/>
                 <attribute name="address" value="Singel 258"/>
                 <attribute name="phone" value="+31-1234567890"/>
-                <attribute name="e-mail" value="ppalse@ripe.net"/>
+                <attribute name="e-mail" value="noreply@ripe.net"/>
                 <attribute name="mnt-by" value="OWNER-MNT" referenced-type="mntner">
-                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/test/mntner/OWNER-MNT"/>
+                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/mntner/OWNER-MNT"/>
                 </attribute>
-                <attribute name="nic-hdl" value="PP1-RIPE"/>
-                <attribute name="changed" value="ppalse@ripe.net 20101228"/>
-                <attribute name="source" value="RIPE"/>
+                <attribute name="nic-hdl" value="PP1-TEST"/>
+                <attribute name="changed" value="noreply@ripe.net 20120101"/>
+                <attribute name="remarks" value="remark"/>
+                <attribute name="source" value="TEST"/>
             </attributes>
         </object>
     </objects>
@@ -156,62 +161,76 @@ curl -X POST -H "Content-Type: application/json" -H "Accept: application/json" -
 
 ```json
 {
-  "link" : {
-    "xlink:type" : "locator",
-    "xlink:href" : "http://rest.db.ripe.net/whois/create?password=test"
-  },
-  "objects" : {
-    "object" : [ {
-      "type" : "person",
-      "link" : {
-        "xlink:type" : "locator",
-        "xlink:href" : "http://rest.db.ripe.net/test/person/PP1-TEST"
-      },
-      "source" : {
-        "id" : "RIPE"
-      },
-      "primary-key" : {
-        "attribute" : [ {
-          "name" : "nic-hdl",
-          "value" : "PP1-TEST"
-        } ]
-      },
-      "attributes" : {
-        "attribute" : [ {
-          "name" : "person",
-          "value" : "Pauleth Palthen"
-        }, {
-          "name" : "address",
-          "value" : "Singel 258"
-        }, {
-          "name" : "phone",
-          "value" : "+31-1234567890"
-        }, {
-          "name" : "e-mail",
-          "value" : "noreply@ripe.net"
-        }, {
-          "link" : {
-            "xlink:type" : "locator",
-            "xlink:href" : "http://rest.db.ripe.net/test/mntner/OWNER-MNT"
-          },
-          "name" : "mnt-by",
-          "value" : "OWNER-MNT",
-          "referenced-type" : "mntner"
-        }, {
-          "name" : "nic-hdl",
-          "value" : "PP1-TEST"
-        }, {
-          "name" : "changed",
-          "value" : "noreply@test.net 20130101"
-        }, {
-          "name" : "remarks",
-          "value" : "remark"
-        }, {
-          "name" : "source",
-          "value" : "RIPE"
-        } ]
-      }
-    } ]
-  }
+    "link": {
+        "xlink:type": "locator",
+        "xlink:href": "http://rest.db.ripe.net/whois/ripe?password=test"
+    },
+    "objects": {
+        "object": [
+            {
+                "type": "person",
+                "link": {
+                    "xlink:type": "locator",
+                    "xlink:href": "http://rest.db.ripe.net/ripe/person/PP1-TEST"
+                },
+                "source": {
+                    "id": "test"
+                },
+                "primary-key": {
+                    "attribute": [
+                        {
+                            "name": "nic-hdl",
+                            "value": "PP1-TEST"
+                        }
+                    ]
+                },
+                "attributes": {
+                    "attribute": [
+                        {
+                            "name": "person",
+                            "value": "Pauleth Palthen"
+                        },
+                        {
+                            "name": "address",
+                            "value": "Singel 258"
+                        },
+                        {
+                            "name": "phone",
+                            "value": "+31-1234567890"
+                        },
+                        {
+                            "name": "e-mail",
+                            "value": "noreply@ripe.net"
+                        },
+                        {
+                            "link": {
+                                "xlink:type": "locator",
+                                "xlink:href": "http://rest.db.ripe.net/ripe/mntner/OWNER-MNT"
+                            },
+                            "name": "mnt-by",
+                            "value": "OWNER-MNT",
+                            "referenced-type": "mntner"
+                        },
+                        {
+                            "name": "nic-hdl",
+                            "value": "PP1-TEST"
+                        },
+                        {
+                            "name": "changed",
+                            "value": "noreply@ripe.net 20120101"
+                        },
+                        {
+                            "name": "remarks",
+                            "value": "remark"
+                        },
+                        {
+                            "name": "source",
+                            "value": "TEST"
+                        }
+                    ]
+                }
+            }
+        ]
+    }
 }
 ```
