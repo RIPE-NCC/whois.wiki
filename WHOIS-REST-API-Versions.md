@@ -1,4 +1,4 @@
-Lists all versions of an RPSL object (including the date and operation for each version).
+Lists all versions of an RPSL object, including the date and operation for each version.
 
 #### Resources
 
@@ -18,10 +18,8 @@ Lists all versions of an RPSL object (including the date and operation for each 
 	
 #### Response Body
 
-* element: `whois-resources`
-* media types: `application/xml`, `application/json`
+A [WhoisResource](WHOIS REST API WhoisResources) containing information about updates for the requested object.
 
-Returns all updates for the given RPSL object.
 
 #### Status Codes
 |code|description|
@@ -34,7 +32,7 @@ Returns all updates for the given RPSL object.
 
 Example Request:
 ```
-curl http://rest.db.ripe.net/TEST/aut-num/AS102/versions
+curl http://rest-test.db.ripe.net/TEST/aut-num/AS102/versions
 ```
 
 Example XML response:
