@@ -1,4 +1,4 @@
-The update service replaces all of an objects attributes with a new set of attributes.
+Updates an existing object.
 
 #### Resources
 
@@ -11,7 +11,6 @@ The update service replaces all of an objects attributes with a new set of attri
 
 #### URI Format: /{source}/{objectType}/{key}
 
-
 #### URI Parameters
 |name|description|
 |----|-----------|
@@ -20,17 +19,17 @@ The update service replaces all of an objects attributes with a new set of attri
 |key|Requested object key|
 
 #### Query Parameters
-
 |name|description|
 |----|-----------|
 |password|Password for maintainer authentication (one or more values).|
 
+#### Request Body
+A [WhoisResource](WHOIS REST API WhoisResources) containing the object to be created.
+
+
 #### Response Body
+A [WhoisResource](WHOIS REST API WhoisResources) containing the newly created, unfiltered object.
 
-* element: `whois-resources`
-* media types: `application/xml`, `text/json`, `text/xml`, `application/json`
-
-Returns all updates for the given RPSL object.
 
 #### Status Codes
 |code|description|
