@@ -1,4 +1,4 @@
-Show a specific version of an RPSL object.
+Show a specific version of a RIPE Database object.
 
 #### Resources
 
@@ -21,8 +21,8 @@ Show a specific version of an RPSL object.
 	
 #### Response Body
 
-* element: `whois-resources`
-* media types: `application/xml`, `application/json`
+A [WhoisResource](WHOIS REST API WhoisResources) containing the requested version of the object.
+
 
 #### Status Codes
 |code|description|
@@ -34,7 +34,7 @@ Show a specific version of an RPSL object.
 #### Examples
 
 ```
-curl https://rest.db.ripe.net/TEST/aut-num/AS102/versions/2
+curl https://rest-test.db.ripe.net/TEST/aut-num/AS102/versions/2
 ```
 
 Example XML response:
@@ -43,7 +43,7 @@ Example XML response:
 <whois-resources xmlns:xlink="http://www.w3.org/1999/xlink">
     <objects>
         <object type="aut-num" version="1">
-            <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/test/aut-num/AS102"/>
+            <link xlink:type="locator" xlink:href="http://rest-test.db.ripe.net/lookup/test/aut-num/AS102"/>
             <source id="test"/>
             <primary-key>
                 <attribute name="aut-num" value="AS102"/>
@@ -53,13 +53,13 @@ Example XML response:
                 <attribute name="as-name" value="End-User-2"/>
                 <attribute name="descr" value="description"/>
                 <attribute name="admin-c" value="TP1-TEST" referenced-type="person">
-                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/test/person/TP1-TEST"/>
+                    <link xlink:type="locator" xlink:href="http://rest-test.db.ripe.net/test/person/TP1-TEST"/>
                 </attribute>
                 <attribute name="tech-c" value="TP1-TEST" referenced-type="person">
-                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/test/person/TP1-TEST"/>
+                    <link xlink:type="locator" xlink:href="http://rest-test.db.ripe.net/test/person/TP1-TEST"/>
                 </attribute>
                 <attribute name="mnt-by" value="OWNER-MNT" referenced-type="mntner">
-                    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/test/mntner/OWNER-MNT"/>
+                    <link xlink:type="locator" xlink:href="http://rest-test.db.ripe.net/test/mntner/OWNER-MNT"/>
                 </attribute>
                 <attribute name="source" value="TEST"/>
             </attributes>
@@ -77,7 +77,7 @@ Example JSON response:
         "type": "aut-num",
         "link": {
           "xlink:type": "locator",
-          "xlink:href": "http://rest.db.ripe.net/test/aut-num/AS102"
+          "xlink:href": "http://rest-test.db.ripe.net/test/aut-num/AS102"
         },
         "version": 1,
         "source": {
@@ -108,7 +108,7 @@ Example JSON response:
             {
               "link": {
                 "xlink:type": "locator",
-                "xlink:href": "http://rest.db.ripe.net/test/person/TP1-TEST"
+                "xlink:href": "http://rest-test.db.ripe.net/test/person/TP1-TEST"
               },
               "name": "admin-c",
               "value": "TP1-TEST",
@@ -117,7 +117,7 @@ Example JSON response:
             {
               "link": {
                 "xlink:type": "locator",
-                "xlink:href": "http://rest.db.ripe.net/test/person/TP1-TEST"
+                "xlink:href": "http://rest-test.db.ripe.net/test/person/TP1-TEST"
               },
               "name": "tech-c",
               "value": "TP1-TEST",
@@ -126,7 +126,7 @@ Example JSON response:
             {
               "link": {
                 "xlink:type": "locator",
-                "xlink:href": "http://rest.db.ripe.net/test/mntner/OWNER-MNT"
+                "xlink:href": "http://rest-test.db.ripe.net/test/mntner/OWNER-MNT"
               },
               "name": "mnt-by",
               "value": "OWNER-MNT",
