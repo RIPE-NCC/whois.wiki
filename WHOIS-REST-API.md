@@ -42,8 +42,8 @@ The client should specify the desired response format using the `Accept:` header
 
 The possible values that you can specify for the Accept header are:
 
-* `application/xml` or `text/xml` for XML
-* `application/json` or `text/json` for JSON
+* `application/xml` for XML
+* `application/json` for JSON
 
 Clients can also append an extension of `.xml` or `.json` to the request URL instead of setting an `Accept:` header. The server will return a response in the appropriate format for that given extension.
 
