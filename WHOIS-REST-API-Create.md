@@ -28,8 +28,7 @@ A [WhoisResource](WHOIS REST API WhoisResources) containing the object to be cre
 
 
 #### Response Body
-
-The response body will contain the newly created, unfiltered object.
+A [WhoisResource](WHOIS REST API WhoisResources) containing the newly created, unfiltered object.
 
 
 #### Status Codes
