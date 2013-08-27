@@ -171,7 +171,7 @@ Components:
                 "xlink:href": "http://rest-test.db.ripe.net/test/person/LP1-TEST"
             },
      "source": {"id": "test"},
-     "primary-key": { "attribute": [ ... ] },
+     "primary-key": { "attribute": [{ "name": "nic-hdl", "value": "LP1-TEST" }] },
      "attributes": { "attribute": [ ... ] },
      "tags": { "tag": [] }
    }
