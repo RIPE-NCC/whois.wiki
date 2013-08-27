@@ -1,4 +1,4 @@
-There are two options available in the metadata service:
+There are two options available:
 
 * [Metadata (list sources)](#listsources)
 * [Metadata (object template)](#objecttemplate)
