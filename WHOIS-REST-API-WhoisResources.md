@@ -93,6 +93,22 @@ Components:
  * Query-string: the _value_ of the query string
  * Sources: wraps a set of _source_
  * Source: _id_ of RIPE database source
+```xml
+<parameters>
+    <inverse-lookup/>
+    <type-filters/>
+    <flags>
+        <flag value="r"/>
+        ...
+    </flags>
+    <query-strings>
+        <query-string value="LP1-TEST"/>
+    </query-strings>
+    <sources>
+        <source id="..."/>
+    </sources>
+</parameters>
+```
 
 * <a id="objects">Objects</a>: a set of (RPSL-) _object_ representations.
  * Type: the RPSL object type
