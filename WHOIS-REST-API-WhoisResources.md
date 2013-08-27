@@ -227,12 +227,13 @@ Components:
     "source" : [ {"name" : "RIPE", "id" : "ripe"}, {"name" : "TEST","id" : "test"} ]
 },
 "grs-sources" : {
-    "source" : [ {"name" : "TEST-GRS", "id" : "test-grs", "grs-id" : "test-grs"} ]
+    "source" : [ {"name" : "APNIC-GRS", "id" : "apnic-grs", "grs-id" : "apnic-grs"} ]
 }
 ```
 
 * <a id="versions">Versions</a> enumeration of the changes of a particular object. Will only be in the [versions](Whois-Rest-api-versions) response payload. Consists of _type_ (see Type), _key_ (see Primary key) and _version_.
  * Version: information about a particular version of the object. It can either be _deleted_, in which case there's only a date, or show information about the revision.
+
 ```xml
 <versions type="aut-num" key="...">
     <version>
