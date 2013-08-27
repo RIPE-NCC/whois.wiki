@@ -113,7 +113,7 @@ Use the following examples for testing your client implementation. (These tests 
     * Expect a 200 response status code.
     * More information [here](WHOIS-REST-API-Update#examples)
 
-#### READ
+#### Read
 
 * View an existing object
     * Request URL https://rest-test.db.ripe.net/TEST/person/NIC-HDL. See [documentation](WHOIS-REST-API-Lookup) for more information.
