@@ -179,6 +179,7 @@ Components:
 ```
 * Tags: set of _tag_
  * Tag: extra data about a particular object in the RIPE database. Consists of _id_ - the name of the tag, and _data_
+
 ```xml
 <tags>
     <tag id="..." data="..."/>
@@ -194,6 +195,19 @@ Components:
 * <a id="geolocation">Geolocation-attributes</a> extra information for inetnum / inet6num RPSL objects.
  * Location: a link (see Link) to the inet(6)num and a longitude latitude value
  * Language: a link (see Link) to the inet(6)num and an ISO 639-1 language code
+
+```xml
+<geolocation-attributes>
+    <location value="52.375599 4.899902">
+        <link xlink:type="locator" xlink:href="..."/>
+    </location>
+</geolocation-attributes>
+```
+```json
+"geolocation-attributes": {
+    "location": [{"value": "52.375599 4.899902", "link": {"xlink:type": "locator", "xlink:href": "..."}}]
+}
+```
 
 * <a id="sources">Sources</a>: a set of available _source_ for the RIPE database
  * <a id="grs-sources">Grs-sources</a>: a set of available _grs-source_ for the RIPE database
