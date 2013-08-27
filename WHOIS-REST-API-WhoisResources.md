@@ -213,6 +213,24 @@ Components:
  * <a id="grs-sources">Grs-sources</a>: a set of available _grs-source_ for the RIPE database
  * Source: _name_, _id_ and when applicable, _grs-id_
 
+```xml
+<sources>
+    <source name="RIPE" id="ripe"/>
+    <source name="TEST" id="test"/>
+</sources>
+<grs-sources>
+    <source name="APNIC-GRS" id="apnic-grs" grs-id="apnic-grs"/>
+</grs-sources>
+```
+```json
+"sources" : {
+    "source" : [ {"name" : "RIPE", "id" : "ripe"}, {"name" : "TEST","id" : "test"} ]
+},
+"grs-sources" : {
+    "source" : [ {"name" : "TEST-GRS", "id" : "test-grs", "grs-id" : "test-grs"} ]
+}
+```
+
 * <a id="versions">Versions</a> enumeration of the changes of a particular object. Will only be in the [versions](Whois-Rest-api-versions) response payload. Consists of _type_ (see Type), _key_ (see Primary key) and _version_.
  * Version: information about a particular version of the object. It can either be _deleted_, in which case there's only a date, or show information about the revision.
 ```xml
