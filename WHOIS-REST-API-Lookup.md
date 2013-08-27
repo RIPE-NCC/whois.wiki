@@ -32,7 +32,7 @@ A [WhoisResource](WHOIS REST API WhoisResources) containing the filtered object.
 
 Example request:
 ```
-http://rest.db.ripe.net/ripe/mntner/RIPE-DBM-MNT
+curl http://rest.db.ripe.net/ripe/mntner/RIPE-DBM-MNT
 ```
 
 Example XML response:
@@ -72,6 +72,11 @@ Example XML response:
         </object>
     </objects>
 </whois-resources>
+```
+
+Example JSON request:
+```
+curl -H "Accept: application/json" http://rest.db.ripe.net/ripe/mntner/RIPE-DBM-MNT
 ```
 
 Example JSON response:
