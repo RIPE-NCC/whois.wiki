@@ -109,6 +109,21 @@ Components:
     </sources>
 </parameters>
 ```
+```json
+{"parameters": {
+    "inverse-lookup": {"inverse-attribute": []},
+    "type-filters": {"type-filter": []},
+    "flags": {
+        "flag": [{"value": "r"}, ...]
+    },
+    "query-strings": {
+        "query-string": [{"value": "LP1-TEST"}]
+    },
+    "sources": {
+        "source": [{"id": "TEST"}]
+    }
+}
+```
 
 * <a id="objects">Objects</a>: a set of (RPSL-) _object_ representations.
  * Type: the RPSL object type
