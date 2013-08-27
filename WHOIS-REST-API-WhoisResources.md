@@ -72,6 +72,15 @@ Components:
 
 * <a id="link">Link</a>: pointer to the resource. 
  * The XLink format is used for the links (ref: http://en.wikipedia.org/wiki/XLink).
+```xml
+<link xlink:type="locator" xlink:href="http://rest-test.db.ripe.net/test/person/TP1-TEST"/>
+```
+```json
+"link": {
+    "xlink:type": "locator",
+    "xlink:href": "http://rest-test.db.ripe.net/test/person/TP1-TEST"
+}
+```
 
 * <a id="parameters">Parameters</a>: part of a search response, indicating which query flags were used.
  * Inverse-lookup: wraps a set of _inverse-attribute_
