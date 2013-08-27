@@ -97,7 +97,7 @@ Use the following examples for testing your client implementation. (These tests 
     * Change the _source_ attribute to TEST
     * Change the _mntner_ attribute to TEST-DBM-MNT
     * POST HTTP method
-    * Request URL: https://rest-test.db.ripe.net/create?password=emptypassword
+    * Request URL: https://rest-test.db.ripe.net/test?password=emptypassword
     * Request header: "Content-Type: application/xml" for an XML response
     * Request header: "Content-Type: application/json" for a JSON response
     * Expect a 200 response status code and the full object as payload.
