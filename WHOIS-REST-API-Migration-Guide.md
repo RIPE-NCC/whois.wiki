@@ -22,7 +22,7 @@ The new service is accessible at:
 | Create    | POST        | https://rest.db.ripe.net/ripe?password=...                     |
 | Lookup    | GET         | http://rest.db.ripe.net/ripe/mntner/RIPE-DBM-MNT               |
 | Update    | PUT         | https://rest.db.ripe.net/ripe/mntner/RIPE-DBM-MNT?password=... |  
-| Delete    | PUT         | https://rest.db.ripe.net/ripe/person/PP1-RIPE?password=...     |
+| Delete    | DELETE      | https://rest.db.ripe.net/ripe/person/PP1-RIPE?password=...     |
 
 * CRUD services (create, update, delete) are only available with https:// - using http:// will result in a 404 error code
 
