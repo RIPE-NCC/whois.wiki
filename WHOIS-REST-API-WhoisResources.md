@@ -5,7 +5,7 @@ The RIPE Database REST API uses a uniform format for passing object in and out.
 #### XML Format Response
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<whois-resources service="...">
+<whois-resources>
     <link xlink:type="..." xlink:href="..."/>
     <parameters>...</parameters>
     <objects>
@@ -31,7 +31,6 @@ The RIPE Database REST API uses a uniform format for passing object in and out.
 #### JSON Format Response
 ```json
 {
-    "service": "...",
     "link": {
         "type": "...",
         "href": "..."
