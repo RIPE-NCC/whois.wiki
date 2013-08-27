@@ -2,7 +2,7 @@
 
 The RIPE Database REST API uses a uniform format for transferring structured data.
 
-#### XML Format Response
+#### XML structure
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <whois-resources>
@@ -28,7 +28,7 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
 </whois-resources>
 ```
 
-#### JSON Format Response
+#### JSON structure
 ```json
 {
     "link": {
