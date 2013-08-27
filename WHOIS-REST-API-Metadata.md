@@ -85,6 +85,8 @@ Example JSON response:
 }
 ```
 
+***
+
 <a id="objecttemplate">
 ### Metadata (Object Template)
 
