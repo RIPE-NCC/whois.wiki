@@ -102,7 +102,7 @@ curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db
 * Example JSON Request:
 
 ```
-curl -X POST -H "Content-Type: application/json" -H "Accept: application/json" --data @form.txt https://rest.db.ripe.net/create?password=...
+curl -X POST -H "Content-Type: application/json" -H "Accept: application/json" --data @form.txt https://rest.db.ripe.net/ripe?password=...
 ```
 
 * JSON request body:
@@ -163,7 +163,7 @@ curl -X POST -H "Content-Type: application/json" -H "Accept: application/json" -
 {
     "link": {
         "xlink:type": "locator",
-        "xlink:href": "http://rest.db.ripe.net/whois/ripe?password=test"
+        "xlink:href": "http://rest.db.ripe.net/ripe?password=test"
     },
     "objects": {
         "object": [
