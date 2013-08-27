@@ -23,12 +23,8 @@ Supported methods:
 
 ### RESTful URI services
 
-#### Versions
-
-Version information can be retrieved at
-
-* [versions](WHOIS-REST-API-Versions): `http://rest.db.ripe.net/{source}/{objecttype}/{key}/versions`
-* [version](WHOIS-REST-API-Version): `http://rest.db.ripe.net/{source}/{objecttype}/{key}/version/{versionnumber}`
+* [Request a list of versions of an object](WHOIS-REST-API-Versions): `http://rest.db.ripe.net/{source}/{objecttype}/{key}/versions`
+* [Lookup a specific version of an object](WHOIS-REST-API-Version): `http://rest.db.ripe.net/{source}/{objecttype}/{key}/versions/{versionnumber}`
 
 ### Additional services
 
