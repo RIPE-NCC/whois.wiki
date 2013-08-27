@@ -236,6 +236,7 @@ Components:
     } ]
 }
 ```
+
 ## Data Types
 
 * Inverse Attribute
