@@ -105,7 +105,7 @@ Components:
         <query-string value="LP1-TEST"/>
     </query-strings>
     <sources>
-        <source id="..."/>
+        <source id="TEST"/>
     </sources>
 </parameters>
 ```
