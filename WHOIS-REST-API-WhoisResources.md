@@ -215,7 +215,27 @@ Components:
 
 * <a id="versions">Versions</a> enumeration of the changes of a particular object. Will only be in the [versions](Whois-Rest-api-versions) response payload. Consists of _type_ (see Type), _key_ (see Primary key) and _version_.
  * Version: information about a particular version of the object. It can either be _deleted_, in which case there's only a date, or show information about the revision.
-
+```xml
+<versions type="aut-num" key="...">
+    <version>
+        <revision>1</revision>
+        <date>2013-08-27 11:23</date>
+        <operation>ADD/UPD</operation>
+    </version>
+</versions>
+```
+```json
+"versions" : {
+    "type" : "aut-num",
+    "key" : "...",
+    "version" : [ {
+        "deleted" : null,
+        "revision" : 1,
+        "date" : "2013-08-27 11:26",
+        "operation" : "ADD/UPD"
+    } ]
+}
+```
 ## Data Types
 
 * Inverse Attribute
