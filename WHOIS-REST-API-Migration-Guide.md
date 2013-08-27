@@ -15,7 +15,7 @@ The new service is accessible at:
 
 ### Changes
 
-* Apart from `create` the CRUD commands `read`, `update`, and `delete` always operate on the `RIPE` or `TEST` source, so they require a source parameter on the URI. For example:
+* The CRUD commands `create`, `read`, `update`, and `delete` always operate on the `RIPE` or `TEST` source, so they require a source parameter on the URI. For example:
 
 | Operation | HTTP Method | Example URL                                                    |
 |-----------|-------------|:---------------------------------------------------------------|
