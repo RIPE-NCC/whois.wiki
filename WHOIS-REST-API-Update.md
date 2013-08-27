@@ -41,9 +41,9 @@ A [WhoisResource](WHOIS REST API WhoisResources) containing the newly created, u
 
 ### Examples
 
-Example Request:
+Example XML Request:
 ```
-curl -X PUT -H "Content-Type: application/xml" --data @form.txt https://rest.db.ripe.net/TEST/person/PP1-RIPE?password=...
+curl -X PUT -H "Content-Type: application/xml" --data @form.txt https://rest.db.ripe.net/ripe/person/PP1-RIPE?password=...
 ```
 
 Example XML request:
@@ -93,6 +93,11 @@ Example XML response:
             </attributes>
         </object>
     </objects>
+```
+
+Example JSON Request:
+```
+curl -X PUT -H "Content-Type: application/json" --data @form.txt https://rest.db.ripe.net/ripe/person/PP1-RIPE?password=...
 ```
 
 Example of a JSON request body:
