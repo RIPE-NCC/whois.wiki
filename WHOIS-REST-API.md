@@ -21,11 +21,6 @@ Supported methods:
 * [PUT](WHOIS-REST-API-Update): update
 * [DELETE](WHOIS-REST-API-Delete): delete
 
-### RESTful URI services
-
-* [Request a list of versions of an object](WHOIS-REST-API-Versions): `http://rest.db.ripe.net/{source}/{objecttype}/{key}/versions`
-* [Lookup a specific version of an object](WHOIS-REST-API-Version): `http://rest.db.ripe.net/{source}/{objecttype}/{key}/versions/{versionnumber}`
-
 ### Additional services
 
 * [search](WHOIS-REST-API-search)
