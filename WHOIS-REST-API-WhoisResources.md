@@ -1,6 +1,6 @@
 ## Description
 
-The RIPE Database REST API uses a uniform format for passing object in and out.
+The RIPE Database REST API uses a uniform format for transferring structured data.
 
 #### XML Format Response
 ```xml
