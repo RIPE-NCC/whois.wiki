@@ -1,5 +1,11 @@
 Returns an object from the RIPE Database.
 
+Additional resources:
+* [Version list](WHOIS REST API Versions)
+* [Version lookup](WHOIS REST API Version)
+
+***
+
 #### Resources
 
 * `http://rest.db.ripe.net`
