@@ -148,7 +148,7 @@ Components:
     "object": [ ... ]
 }
 ```
-* Object: an array of RPSL objects. Contained within [Objects](#objects).
+* Object: representation of a RPSL object. Contained within [Objects](#objects).
 ```xml
 <object type="person">
     <link xlink:type="locator" xlink:href="http://rest-test.db.ripe.net/test/person/LP1-TEST"/>
