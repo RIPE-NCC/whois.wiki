@@ -24,7 +24,7 @@ Updates an existing object in the RIPE Database.
 |password|Password for maintainer authentication (one or more values).|
 
 #### Request Body
-A [WhoisResource](WHOIS REST API WhoisResources) containing the object to be created.
+A [WhoisResource](WHOIS REST API WhoisResources) containing the new version of the specified objects.
 
 
 #### Response Body
