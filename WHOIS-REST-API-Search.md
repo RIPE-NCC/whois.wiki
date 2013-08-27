@@ -21,7 +21,7 @@ None.
 |name|description|
 |----|-----------|
 |source|Optional, default is RIPE for `http://rest.db.ripe.net` and TEST for `http://rest-test.db.ripe.net`. Can be subset of RIPE, TEST or GRS source names. It's possible to specify multiple sources (one source per parameter). |
-|query-string|Mandatory.|
+|query-string|The search term. Mandatory.|
 |inverse-attribute|Optional. If specified the query is an inverse lookup on the given attribute, if not specified the query is a direct lookup search.|
 |include-tag|Optional. Only show RPSL objects with given tags. Can be multiple.|
 |exclude-tag|Optional. Only show RPSL objects that do not have given tags. Can be multiple.|
