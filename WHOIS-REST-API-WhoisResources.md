@@ -110,7 +110,7 @@ Components:
 </parameters>
 ```
 ```json
-{"parameters": {
+"parameters": {
     "inverse-lookup": {"inverse-attribute": []},
     "type-filters": {"type-filter": []},
     "flags": {
@@ -137,8 +137,46 @@ Components:
       * and non-mandatory:
           * link (see Link), referenced-type: used to describe pointer to resource where _referenced-type_ is the RIPE object type.
   * comment
+```xml
+<objects>
+    <object>...</object>
+    ...
+</objects>
+```
+```json
+"objects": {
+    "object": [ ... ]
+}
+```
 * Object: an array of RPSL objects. Contained within [Objects](#objects).
-
+```xml
+<object type="person">
+    <link xlink:type="locator" xlink:href="http://rest-test.db.ripe.net/test/person/LP1-TEST"/>
+    <source id="test"/>
+    <primary-key>
+        <attribute name="nic-hdl" value="LP1-TEST"/>
+    </primary-key>
+    <attributes>
+        <attribute .../>
+        ...
+    </attributes>
+    <tags/>
+</object>
+```
+```json
+"object": [
+    {"type": "person",
+     "link": {
+                "xlink:type": "locator",
+                "xlink:href": "http://rest-test.db.ripe.net/test/person/LP1-TEST"
+            },
+     "source": {"id": "test"},
+     "primary-key": { "attribute": [ ... ] },
+     "attributes": { "attribute": [ ... ] },
+     "tags": { "tag": [] }
+   }
+]
+```
 * Tags: set of _tag_
  * Tag: extra data about a particular object in the RIPE database. Consists of _id_ - the name of the tag, and _data_
 
