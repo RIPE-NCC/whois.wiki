@@ -9,12 +9,13 @@ Create an object in the RIPE database.
 
 #### Method: POST
 
-#### URI Format: /{source}?password={password}...
+#### URI Format: /{source}/{objectType}?password={password}...
 
 #### URI Parameters
 |name|description|
 |----|-----------|
 |source|RIPE or TEST|
+|objectType|object type.|
 
 
 #### Query Parameters
