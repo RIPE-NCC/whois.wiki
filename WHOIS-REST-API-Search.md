@@ -32,7 +32,6 @@ None.
 
 A [WhoisResource](WHOIS REST API WhoisResources) containing the query result.
 
-
 #### Status Codes
 |code|description|
 |----|-----------|
@@ -40,7 +39,7 @@ A [WhoisResource](WHOIS REST API WhoisResources) containing the query result.
 |400|Illegal input - incorrect value in one or more of the parameters|
 |404|No object(s) found|
 
-### Examples
+#### Examples
 
 * Valid inverse lookup query on an org value, filtering by inetnum:
 ```
