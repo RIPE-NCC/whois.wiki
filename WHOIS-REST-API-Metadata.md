@@ -17,9 +17,9 @@ List available sources.
 * `http://rest-test.db.ripe.net/metadata/sources`
 * `https://rest-test.db.ripe.net/metadata/sources`
 
-### URI Format
+### Method: GET
 
-`/metadata/sources`
+### URI Format: /metadata/sources
 
 ### URI Parameters
 
@@ -29,13 +29,13 @@ None.
 
 A [WhoisResource](WHOIS REST API WhoisResources) containing all available sources.
 
-
 ### Status Codes
 |code|description|
 |----|-----------|
 |200|Request successful|
 
-Example:
+### Examples
+
 ```
 http://rest.db.ripe.net/metadata/sources.json
 ```
@@ -101,15 +101,15 @@ Returns the RPSL template for given object type.
 * `http://rest-test.db.ripe.net/metadata/template`
 * `https://rest-test.db.ripe.net/metadata/template`
 
-### URI Format
+### Method: GET
 
-`/metadata/templates/{objectType}`
+### URI Format: /metadata/templates/{objectType}
 
 ### URI Parameters
 
-|name|description|type|default|
-|----|-----------|----|-------|
-|objectType|The object type for which the template is requested|
+|name       |description                                         |type|default|
+|-----------|----------------------------------------------------|----|-------|
+|objectType |The object type for which the template is requested |
 
 ### Response Body
 
@@ -117,10 +117,10 @@ A [WhoisResource](WHOIS REST API WhoisResources) containing the template of the 
 
 
 ### Status Codes
-|code|description|
-|----|-----------|
-|200|Request successful|
-|400|Illegal input - incorrect objectType|
+|code |description                             |
+|-----|----------------------------------------|
+| 200 | Request successful|
+| 400 | Illegal input - incorrect objectType|
 
 ## Examples
 
