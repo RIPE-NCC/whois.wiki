@@ -6,35 +6,36 @@ There are two options available:
 ***
 
 <a id="listsources"/>
-### Metadata (list sources)
+## Metadata (list sources)
 
 List available sources.
 
-### Resources
+#### Resources
 
 * `http://rest.db.ripe.net/metadata/sources`
 * `https://rest.db.ripe.net/metadata/sources`
 * `http://rest-test.db.ripe.net/metadata/sources`
 * `https://rest-test.db.ripe.net/metadata/sources`
 
-### Method: GET
+#### Method: GET
 
-### URI Format: /metadata/sources
+#### URI Format: /metadata/sources
 
-### URI Parameters
+#### URI Parameters
 
 None.
 
-### Response Body
+#### Response Body
 
 A [WhoisResource](WHOIS REST API WhoisResources) containing all available sources.
 
-### Status Codes
+#### Status Codes
+
 |code|description|
 |----|-----------|
 |200|Request successful|
 
-### Examples
+#### Examples
 
 ```
 http://rest.db.ripe.net/metadata/sources.json
@@ -90,39 +91,38 @@ Example JSON response:
 ***
 
 <a id="objecttemplate">
-### Metadata (Object Template)
+## Metadata (Object Template)
 
 Returns the RPSL template for given object type.
 
-### Resources
+#### Resources
 
 * `http://rest.db.ripe.net/metadata/template`
 * `https://rest.db.ripe.net/metadata/template`
 * `http://rest-test.db.ripe.net/metadata/template`
 * `https://rest-test.db.ripe.net/metadata/template`
 
-### Method: GET
+#### Method: GET
 
-### URI Format: /metadata/templates/{objectType}
+#### URI Format: /metadata/templates/{objectType}
 
-### URI Parameters
+#### URI Parameters
 
 |name       |description                                         |type|default|
 |-----------|----------------------------------------------------|----|-------|
 |objectType |The object type for which the template is requested |
 
-### Response Body
+#### Response Body
 
 A [WhoisResource](WHOIS REST API WhoisResources) containing the template of the specified type.
 
-
-### Status Codes
+#### Status Codes
 |code |description                             |
 |-----|----------------------------------------|
 | 200 | Request successful|
 | 400 | Illegal input - incorrect objectType|
 
-## Examples
+#### Examples
 
 Example querying for the template of PERSON:
 ```
