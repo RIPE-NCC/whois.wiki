@@ -97,10 +97,10 @@ Returns the RPSL template for given object type.
 
 #### Resources
 
-* `http://rest.db.ripe.net/metadata/template`
-* `https://rest.db.ripe.net/metadata/template`
-* `http://rest-test.db.ripe.net/metadata/template`
-* `https://rest-test.db.ripe.net/metadata/template`
+* `http://rest.db.ripe.net/metadata/templates`
+* `https://rest.db.ripe.net/metadata/templates`
+* `http://rest-test.db.ripe.net/metadata/templates`
+* `https://rest-test.db.ripe.net/metadata/templates`
 
 #### Method: GET
 
