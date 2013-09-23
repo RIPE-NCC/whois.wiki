@@ -24,6 +24,11 @@ Additional resources:
 |objectType|Type of given object.|	
 |key|Primary key of the given object.|	
 
+#### Query Parameters
+|name|description|
+|----|-----------|
+|unfiltered|The returned object should not be filtered|
+
 #### Response Body
 A [WhoisResource](WHOIS REST API WhoisResources) containing the filtered object.
 
@@ -182,4 +187,40 @@ Example JSON response:
     ]
   }
 }
+```
+
+Example unfiltered request:
+
+```
+curl 'http://rest-test.db.ripe.net/test/person/AA1-TEST?unfiltered'
+```
+
+```xml
+<?xml version="1.0" ?>
+<whois-resources xmlns:xlink="http://www.w3.org/1999/xlink">
+    <objects>
+        <object xmlns="" type="person">
+            <link xlink:type="locator" xlink:href="http://rest-test.db.ripe.net/test/person/AA1-TEST"></link>
+            <source id="test"></source>
+            <primary-key>
+                <attribute name="nic-hdl" value="AA1-TEST"></attribute>
+            </primary-key>
+            <attributes>
+                <attribute name="person" value="Test Person"></attribute>
+                <attribute name="mnt-by" value="TEST-ROOT-MNT" referenced-type="mntner">
+                    <link xlink:type="locator" xlink:href="http://rest-test.db.ripe.net/test/mntner/TEST-ROOT-MNT"></link>
+                </attribute>
+                <attribute name="address" value="Somewhere in nowhere"></attribute>
+                <attribute name="phone" value="+12 34 5678900"></attribute>
+                <attribute name="fax-no" value="+12 34 5678900"></attribute>
+                <attribute name="e-mail" value="bitbucket@ripe.net"></attribute>
+                <attribute name="nic-hdl" value="AA1-TEST"></attribute>
+                <attribute name="remarks" value="This is an automatically created object."></attribute>
+                <attribute name="changed" value="bitbucket@ripe.net 20051031"></attribute>
+                <attribute name="source" value="TEST"></attribute>
+            </attributes>
+            <tags></tags>
+        </object>
+    </objects>
+</whois-resources>
 ```
