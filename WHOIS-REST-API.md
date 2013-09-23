@@ -8,6 +8,8 @@ If you used the old API, consider reading the [migration guide for old API users
 
 All the services are accessible via HTTPS. Where no sensitive data is involved (e.g. passwords), HTTPS is recommended but not mandatory.
 
+Use of the Whois REST API is governed by the [terms and conditions](http://www.ripe.net/db/support/db-terms-conditions.pdf).
+
 ### RESTful URI format
 
 Each object in the RIPE Database has a unique locator URI, in the following format:
