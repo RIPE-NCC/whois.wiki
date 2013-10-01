@@ -14,9 +14,9 @@ In this section we show how to make a standard setup of whois once you compiled 
 
 * Copy `whois-db/target/whois-db-1.70.jar` to whois root directory and rename to `whois.jar`
 * Copy the contents of the `tools/` directory from the repo to the whois root directory
-* Copy `whois-commons/src/main/resources/whois.properties` from the repo to `tools/properties`
+* Copy `whois-commons/src/main/resources/whois.properties` from the repo to whois root directory and rename to `properties`
 * Adjust the configuration variables at the beginning of `whois.init` script as necessary (e.g. user, jmx port, memory usage, JVM path, etc...)
-* Adjust `tools/properties` to match your setup (e.g. JDBC URLs, port numbers, etc...)
+* Adjust `properties` to match your setup (e.g. JDBC URLs, port numbers, etc...)
 * Start whois by executing `./whois.init start`
    * If the test query for `193.0.0.1` does not result in an inetnum returned, the init script will return a failure. If your database is empty for example, this is normal. You might want to adjust the test whois query to match your needs.
 * Check `var/console.log` for errors or warnings
