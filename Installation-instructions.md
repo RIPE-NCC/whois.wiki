@@ -1,37 +1,24 @@
+In this section we show how to make a standard setup of whois once you compiled the shaded `whois.jar`.
+
 # Requirements
-* your own `whois.jar`, compiled from source
+* `whois.jar` (shaded jar produced by release build)
 * role user to run whois-server (by default, `dbase`)
 * whois root directory, owned by role user
 * mysql set up (for more instructions, see [Getting Started](https://github.com/RIPE-NCC/whois/wiki/Getting-Started)
-* `snmp.acl` set up (if snmp monitoring needed)
-* `hazelcast.xml` present (if non default hazelcast config needed)
-* `log4j.xml` set up
-* `properties` set up
-* `logrotate.conf` set up
-* `var` directory created
-
-# Directory layout
-
-If everything is set up correctly, your whois root directory looks like this:
-
-<pre>
--rw-------. 1     9162 Apr  4 12:57 hazelcast.xml
--rw-------. 1     4139 Apr 16 12:30 log4j.xml
--rw-------. 1      381 Apr 16 12:30 logrotate.conf
--rw-r--r--. 1     5715 Apr 26 11:20 properties
--rw-------. 1       94 Aug  2  2012 snmp.acl
-drwxr-xr-x. 4     4096 Apr  4 13:01 var
--rw-r--r--. 1 31206796 Apr 16 14:18 whois.jar
-</pre>
-
-# Init script
-
-You can find an init script example in the repository, called `whois.init`.
-The init script relies on inetnum 0/0 being present in the database, or it will give an error on startup.
-The init script requires the following unix utilities:
+* `jmxterm-1.0-alpha-4-uber.jar`, downloadable from http://wiki.cyclopsgroup.org/jmxterm
 * `logrotate`
 * `pgrep`
 * `/usr/lib/sendmail`-compatible mailer, like exim
-* JMXTerm to access JMX console (`jmxterm-1.0-alpha-4-uber.jar`)
 
+# Setup
 
+* Copy `whois.jar` and the contents of the `tools/` directory from the repo to the whois root directory
+* Copy `whois-commons/src/main/resources/whois.properties` from the repo to `tools/properties`
+* Adjust the configuration variables at the beginning of `whois.init` script as necessary (e.g. user, jmx port, memory usage, JVM path, etc...)
+* Adjust `tools/properties` to match your setup (e.g. JDBC URLs, port numbers, etc...)
+* Start whois by executing `./whois.init start`
+   * If the test query for `193.0.0.1` does not result in an inetnum returned, the init script will return a failure. If your database is empty for example, this is normal. You might want to adjust the test whois query to match your needs.
+* Check `var/console.log` for errors or warnings
+* Every 4 hours you'll get the latest lines in `var/console.log` sent to the `OPEREMAIL` defined in the init script
+* Use `./whois.init stop` to stop the server
+* Use `./whois.init jmx` to access the administrative interface exported via JMX
