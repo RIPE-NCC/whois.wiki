@@ -1,7 +1,7 @@
 In this section we show how to make a standard setup of whois once you compiled the shaded `whois.jar`.
 
 # Requirements
-* `whois.jar` (shaded jar produced by release build)
+* `whois.jar` (shaded jar produced by release build, located at `whois-db/target/whois-db-*-SNAPSHOT.jar`)
 * role user to run whois-server (by default, `dbase`)
 * whois root directory, owned by role user
 * mysql set up (for more instructions, see [Getting Started](https://github.com/RIPE-NCC/whois/wiki/Getting-Started)
