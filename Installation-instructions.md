@@ -5,7 +5,7 @@ In this section we show how to make a standard setup of whois once you compiled 
 * the shaded jar produced by release build, located at `whois-db/target/`
 * role user to run whois-server (by default, `dbase`)
 * whois root directory, owned by role user
-* mysql set up (for more instructions, see [Getting Started](#Development)
+* mysql set up (for more instructions, see [Getting Started](/#Development)
 * `jmxterm-1.0-alpha-4-uber.jar`, downloadable from http://wiki.cyclopsgroup.org/jmxterm
 * `logrotate`
 * `pgrep`
