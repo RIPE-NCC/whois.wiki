@@ -13,5 +13,4 @@ Create a user that is used in the test suite:
 CREATE USER 'dbint'@'localhost' IDENTIFIED BY '';
 GRANT ALL PRIVILEGES ON *.* TO 'dbint'@'localhost';
 ```
-
-[Continue to Development](https://github.com/RIPE-NCC/whois/wiki/Development)
+[Continue to Development](Development)
