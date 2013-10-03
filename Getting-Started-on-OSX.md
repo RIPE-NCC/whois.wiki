@@ -7,7 +7,7 @@
 * Add the following to `~/.bash_profile` (with the correct path)
 
 ```bash
-export JAVA_HOME=/Library/Java/JavaVirtualMachines/1.7.0_33-b03-424.jdk/Contents/Home
+export JAVA_HOME=/Library/Java/JavaVirtualMachines/<version>.jdk/Contents/Home
 ````
 
 ## Maven
@@ -21,7 +21,7 @@ export MAVEN_OPTS=-Xmx1024m
  * Maven needs more memory by default to complete the build.
 
 ### Configure a mirror close to your location
-If you have access to the ripe repository, update your maven settings in `~/.m2/settings.xml`
+If you have access to the ripe repository, update your maven settings in `~/.m2/settings.xml`. Create the file if it does not exist.
 
 ```bash
 <settings>
@@ -91,6 +91,14 @@ See http://mxcl.github.com/homebrew/
 #### Installer
 http://dev.mysql.com/doc/refman/5.1/en/macosx-installation.html
 
+Install also the MySQLStartupItem.pkg that is contained in the .dmg file. Instructions here:
+
+http://dev.mysql.com/doc/refman/5.1/en/macosx-installation-startupitem.html
+
+Start mysql server with this command:
+```bash
+sudo /Library/StartupItems/MySQLCOM/MySQLCOM start
+````
 ## Configuration
 
 If installed using MacPorts, the commands get an additional version number, e.g. `mysqladmin` becomes `mysqladmin5`
