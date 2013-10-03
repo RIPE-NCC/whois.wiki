@@ -120,6 +120,7 @@ Example XML response:
             <tags/>
         </object>
     </objects>
+    <terms-and-conditions xlink:type="locator" xlink:href="http://www.ripe.net/db/support/db-terms-conditions.pdf"/>
 </whois-resources>
 ```
 
@@ -277,5 +278,10 @@ Example JSON response:
             }
         }
     ]
-}}
+}, 
+"terms-and-conditions": {
+    "xlink:type": "locator",
+    "xlink:href": "http://www.ripe.net/db/support/db-terms-conditions.pdf"
+}
+}
 ```

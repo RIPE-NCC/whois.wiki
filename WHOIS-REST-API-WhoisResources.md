@@ -25,6 +25,7 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
     </grs-sources>
     <geolocation-attributes>...</geolocation-attributes>
     <versions>...</versions>
+    <terms-and-conditions xlink:type="locator" xlink:href="http://www.ripe.net/db/support/db-terms-conditions.pdf"/>
 </whois-resources>
 ```
 
@@ -56,6 +57,10 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
     },
     "geolocation-attributes": { },
     "versions": { },
+    "terms-and-conditions": {
+         "xlink:type": "locator",
+         "xlink:href": "http://www.ripe.net/db/support/db-terms-conditions.pdf"
+    },
 }
 ```
 

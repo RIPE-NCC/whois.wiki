@@ -97,6 +97,7 @@ curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db
             </attributes>
         </object>
     </objects>
+    <terms-and-conditions xlink:type="locator" xlink:href="http://www.ripe.net/db/support/db-terms-conditions.pdf"/>
 </whois-resources>
 ```
 
@@ -232,6 +233,10 @@ curl -X POST -H "Content-Type: application/json" -H "Accept: application/json" -
                 }
             }
         ]
-    }
+    }, 
+    "terms-and-conditions": {
+         "xlink:type": "locator",
+         "xlink:href": "http://www.ripe.net/db/support/db-terms-conditions.pdf"
+    }  
 }
 ```
