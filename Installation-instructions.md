@@ -10,6 +10,7 @@ In this section we show how to make a standard setup of whois once you compiled 
 * `pgrep`
 * `/usr/lib/sendmail`-compatible mailer, like exim
 
+
 # Setup
 
 * Copy `whois-db/target/whois-db-1.70.jar` to whois root directory and rename to `whois.jar`
