@@ -56,6 +56,16 @@ Not Found (404) | No results were found on a search request, or an attempt was m
 Conflict (409) | The request couldn't be accepted because some integrity constraint was violated.
 Internal Server Error (500) | The server encountered an unexpected condition which prevented it from fulfilling the request.
 
+### Environments
+
+The RIPE database is available via the URL:
+
+`http://rest.db.ripe.net/`
+
+The TEST database is available via the URL:
+
+`http://rest-test.db.ripe.net/`
+
 ### Data Model
 
 See [Whois Resources](WHOIS-REST-API-WhoisResources).
