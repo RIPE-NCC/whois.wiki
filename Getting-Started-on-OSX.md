@@ -60,6 +60,14 @@ PS1='\u@local:\w$(__git_ps1 " (%s)")\$ '
 ```bash
 sudo port install mysql5-server 
 ````
+The above command requires certain components from Xcode to be installed. 
+Therefore: 
+- install Xcode from App Store.
+- Accept the License Agreement (some content is being installed when you press "accept/agree") 
+- From Xcode->Preferences->Download->Components add the Command Line Tools and press the button "Check and install now".
+- Try to port install mysql5-server again.
+
+
 
 To start MySQL at boot time (recommended)
 
@@ -80,6 +88,7 @@ Add aliases for starting / stopping in `~/.bash_profile` (optional)
 #MySQL
 alias mysqlstart='sudo /opt/local/share/mysql5/mysql/mysql.server start'
 alias mysqlstop='sudo /opt/local/share/mysql5/mysql/mysql.server stop'
+alias mysql='mysql5'
 ````
 
 ```bash
