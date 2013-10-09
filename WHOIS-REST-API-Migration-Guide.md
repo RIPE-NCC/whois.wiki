@@ -15,7 +15,7 @@ The new service is accessible at:
 
 ### Changes
 
-* The CRUD commands `create`, `read`, `update`, and `delete` always operate on the `RIPE` or `TEST` source, so they require a source parameter on the URI. For example:
+* The CRUD commands `create`, `lookup`, `update`, and `delete` always operate on the `RIPE` or `TEST` source, so they require a source parameter on the URI. For example:
 
 | Operation | HTTP Method | Example URL                                                    |
 |-----------|-------------|:---------------------------------------------------------------|
@@ -81,6 +81,8 @@ http://rest.db.ripe.net/unknown
 ```
 
 * The non-standard MIME types `text/xml` and `text/json` are no longer supported. Use `application/xml` or `application/json`.
+
+* The xlink element `<whois-resources .../><link xlink:type="locator" xlink:href=... />` has been dropped in lookup response. 
 
 ### Testing
 
