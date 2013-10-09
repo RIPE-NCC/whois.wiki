@@ -50,7 +50,6 @@ Example XML response:
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="no" ?>
 <whois-resources service="lookup" xmlns:xlink="http://www.w3.org/1999/xlink">
-    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/mntner/RIPE-DBM-MNT"/>
     <objects>
         <object type="mntner">
             <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/mntner/RIPE-DBM-MNT"/>
