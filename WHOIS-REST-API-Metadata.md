@@ -135,8 +135,9 @@ curl http://rest.db.ripe.net/metadata/templates/person.xml
 Example XML response:
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<template-resources xmlns:xlink="http://www.w3.org/1999/xlink" service="getObjectTemplate">
+<template-resources xmlns:xlink="http://www.w3.org/1999/xlink">
 <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/metadata/templates/person"/>
+<service name="getObjectTemplate"/>
 <templates>
     <template type="person">
         <source id="ripe"/>
@@ -167,6 +168,9 @@ Example JSON response:
   "link": {
     "xlink:type": "locator",
     "xlink:href": "http://rest.db.ripe.net/metadata/templates/peering-set"
+  },
+  "service" : {
+    "name" : "getObjectTemplate"
   },
   "templates": {
     "template": [
