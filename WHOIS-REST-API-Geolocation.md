@@ -45,8 +45,9 @@ curl https://rest.db.ripe.net/geolocation?ipkey=10.0.0.0
 Example XML response:
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<whois-resources xmlns:xlink="http://www.w3.org/1999/xlink" service="geolocation-finder">
+<whois-resources xmlns:xlink="http://www.w3.org/1999/xlink">
     <link xlink:type="locator" xlink:href="https://rest.db.ripe.net/geolocation?source=test&ipkey=10.0.0.0"/>
+    <service name="geolocation-finder"/>
     <geolocation-attributes>
         <location value="52.375599 4.899902">
             <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/test/inetnum/10.0.0.0 - 10.255.255.255"/>
@@ -61,10 +62,12 @@ Example XML response:
 Example JSON response:
 ```json
 {
-  "service": "geolocation-finder",
   "link": {
     "xlink:type": "locator",
     "xlink:href": "https://rest.db.ripe.net/geolocation?source=test&ipkey=10.0.0.0"
+  },
+  "service" : {
+    "name" : "geolocation-finder"
   },
   "geolocation-attributes": {
     "location": [
