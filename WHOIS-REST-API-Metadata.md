@@ -44,8 +44,9 @@ http://rest.db.ripe.net/metadata/sources.json
 Example XML response:
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<whois-resources xmlns:xlink="http://www.w3.org/1999/xlink" service="getSupportedDataSources" >
+<whois-resources xmlns:xlink="http://www.w3.org/1999/xlink">
 <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/metadata/sources"/>
+<service name="getSupportedDataSources"/>
 <sources>
     <source name="RIPE" id="ripe"/>
     <source name="TEST" id="test"/>
@@ -59,10 +60,12 @@ Example XML response:
 Example JSON response:
 ```json
 {
-  "service": "getSupportedDataSources",
   "link": {
     "xlink:type": "locator",
     "xlink:href": "http://rest.db.ripe.net/metadata/sources"
+  }, 
+  "service" : {
+    "name" : "getSupportedDataSources"
   },
   "sources": {
     "source": [
