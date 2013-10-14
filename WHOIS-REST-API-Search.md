@@ -66,6 +66,7 @@ Example XML response:
 ```xml
 <?xml version='1.0' encoding='UTF-8'?>
 <whois-resources xmlns:xlink="http://www.w3.org/1999/xlink">
+    <service name="search"/>
     <parameters>
         <inverse-lookup/>
         <type-filters/>
@@ -125,7 +126,10 @@ Example XML response:
 
 Example JSON response:
 ```json
-{"parameters": {
+{"service": {
+    "name": "search"
+},
+"parameters": {
     "inverse-lookup": {
         "inverse-attribute": []
     },
