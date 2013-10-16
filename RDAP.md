@@ -179,13 +179,15 @@ This section describes the implementations conformance with the draft RFC docume
   <tr><td>Appendix C</td><td></td></tr>
 </table>
 
-#### draft-ietf-weirds-object-inventory-00
+#### draft-ietf-weirds-json-response-[05, 06]
 
-#### draft-ietf-weirds-rdap-query-05
+#### draft-ietf-weirds-object-inventory-[00, 01]
+
+#### draft-ietf-weirds-rdap-query-[05, 06, 07]
 
 #### draft-ietf-weirds-redirects-02
 
-#### draft-ietf-weirds-rdap-sec-04
+#### draft-ietf-weirds-rdap-sec-[04, 05]
 
 #### draft-ietf-weirds-using-http-07
 
