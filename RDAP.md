@@ -179,15 +179,65 @@ This section describes the implementations conformance with the draft RFC docume
   <tr><td>Appendix C</td><td></td></tr>
 </table>
 
-#### draft-ietf-weirds-json-response-[05, 06]
+#### TODO: draft-ietf-weirds-json-response-05
 
-#### draft-ietf-weirds-object-inventory-[00, 01]
+<table>
+  <tr><th><b> Section </b></th><th><b>Implementation</b></th></tr>
+</table>
 
-#### draft-ietf-weirds-rdap-query-[05, 06, 07]
+#### TODO: draft-ietf-weirds-json-response-06
 
-#### draft-ietf-weirds-redirects-02
+<table>
+  <tr><th><b> Section </b></th><th><b>Implementation</b></th></tr>
+</table>
 
-#### draft-ietf-weirds-rdap-sec-[04, 05]
+#### TODO: draft-ietf-weirds-object-inventory-00
+
+<table>
+  <tr><th><b> Section </b></th><th><b>Implementation</b></th></tr>
+</table>
+
+#### TODO: draft-ietf-weirds-object-inventory-01
+
+<table>
+  <tr><th><b> Section </b></th><th><b>Implementation</b></th></tr>
+</table>
+
+#### TODO: draft-ietf-weirds-rdap-query-05
+
+<table>
+  <tr><th><b> Section </b></th><th><b>Implementation</b></th></tr>
+</table>
+
+#### TODO: draft-ietf-weirds-rdap-query-06
+
+<table>
+  <tr><th><b> Section </b></th><th><b>Implementation</b></th></tr>
+</table>
+
+#### TODO: draft-ietf-weirds-rdap-query-07
+
+<table>
+  <tr><th><b> Section </b></th><th><b>Implementation</b></th></tr>
+</table>
+
+#### TODO: draft-ietf-weirds-redirects-02
+
+<table>
+  <tr><th><b> Section </b></th><th><b>Implementation</b></th></tr>
+</table>
+
+#### TODO: draft-ietf-weirds-rdap-sec-04
+
+<table>
+  <tr><th><b> Section </b></th><th><b>Implementation</b></th></tr>
+</table>
+
+#### TODO: draft-ietf-weirds-rdap-sec-05
+
+<table>
+  <tr><th><b> Section </b></th><th><b>Implementation</b></th></tr>
+</table>
 
 #### draft-ietf-weirds-using-http-07
 
