@@ -227,16 +227,21 @@ This section describes the implementations conformance with the draft RFC docume
   <tr><th><b> Section </b></th><th><b>Implementation</b></th></tr>
 </table>
 
-#### TODO: draft-ietf-weirds-rdap-sec-04
+#### draft-ietf-weirds-rdap-sec-04
+
+No relevant changes.
+
+#### draft-ietf-weirds-rdap-sec-05
 
 <table>
   <tr><th><b> Section </b></th><th><b>Implementation</b></th></tr>
-</table>
-
-#### TODO: draft-ietf-weirds-rdap-sec-05
-
-<table>
-  <tr><th><b> Section </b></th><th><b>Implementation</b></th></tr>
+  <tr><td>3.1</td><td><b>Authentication</b>
+  <ul>
+  <li>TODO: Server must support either Basic or Digest authentication over HTTPS (TLS).</li>
+  <li>TODO: Optional: support federated authentication mechanisms (OAuth, OpenID, CA-based).</li>
+  <li>TODO: consider rate limiting.</li>
+  </ul>
+  </td></tr>
 </table>
 
 #### draft-ietf-weirds-using-http-07
