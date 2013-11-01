@@ -56,6 +56,7 @@ Example XML response:
             <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/lookup/test/inetnum/10.0.0.0 - 10.255.255.255"/>
         </language>
     </geolocation-attributes>
+    <terms-and-conditions xlink:type="locator" xlink:href="http://www.ripe.net/db/support/db-terms-conditions.pdf"/>
 </whois-resources>
 ```
 
@@ -88,6 +89,10 @@ Example JSON response:
         }
       }
     ]
+  },
+  "terms-and-conditions" : {
+      "xlink:type" : "locator",
+      "xlink:href" : "http://www.ripe.net/db/support/db-terms-conditions.pdf"
   }
 }
 ```

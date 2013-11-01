@@ -53,6 +53,7 @@ Example XML response:
         <operation>ADD/UPD</operation>
     </version>
 </versions>
+<terms-and-conditions xlink:type="locator" xlink:href="http://www.ripe.net/db/support/db-terms-conditions.pdf"/>
 </whois-resources>
 ```
 
@@ -79,6 +80,10 @@ Example JSON response:
         "operation": "ADD/UPD"
       }
     ]
+  },
+  "terms-and-conditions" : {
+    "xlink:type" : "locator",
+    "xlink:href" : "http://www.ripe.net/db/support/db-terms-conditions.pdf"
   }
 }
 ```
