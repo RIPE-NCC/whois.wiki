@@ -23,14 +23,14 @@ None.
 	
 #### Response Body
 
-A [AbuseResources](WHOIS REST API AbuseResources) containing locator URIs to matching objects.
+An [AbuseResources](WHOIS REST API AbuseResources) containing locator URIs to matching objects.
 
 
 #### Status Codes
 |code|description|
 |----|-----------|
-|200|Geolocation and/or language data was found for the specified address|
-|404|No geolocation data found, or the address does not exist|
+|200|Matching resource found and abuse contact returned correctly|
+|404|Resource specified was not found|
 
 
 ### Examples
