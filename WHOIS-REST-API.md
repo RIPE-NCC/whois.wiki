@@ -28,6 +28,8 @@ Supported methods:
 * [search](WHOIS-REST-API-search)
 * [metadata](WHOIS-REST-API-metadata)
 * [geolocation](WHOIS-REST-API-geolocation)
+* [abuse contact](WHOIS-REST-API-abuse-contact)
+
 
 ### Content Negotiation
 
