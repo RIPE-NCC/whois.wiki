@@ -121,8 +121,22 @@ CREATE USER 'dbint'@'localhost' IDENTIFIED BY '';
 GRANT ALL PRIVILEGES ON *.* TO 'dbint'@'localhost';
 FLUSH PRIVILEGES;
 ````
+Logout with `CTRL+D`
 
-* Logout `CTRL+D`
+
+Also:
+* Copy tools/ripedb.cnf to /etc/mysql/conf.d and restart mysql.
+* If at one point there is a problem from mysql like 'too many open files' then edit the file sysctl.conf under /etc (or create if it does not exist):
+
+```bash
+vi /etc/sysctl.conf
+````
+
+and add the contents
+```bash
+sysctl -w kern.maxfiles=1048600
+sysctl -w kern.maxfilesperproc=1048576
+````
 
 # Prepare /export directory
 
