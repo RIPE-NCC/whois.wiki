@@ -4,7 +4,6 @@ Create an object in the RIPE database.
 
 * `POST http://rest.db.ripe.net/ripe`
 * `POST https://rest.db.ripe.net/ripe`
-* `POST http://rest-test.db.ripe.net/test`
 * `POST https://rest-test.db.ripe.net/test`
 
 #### Method: POST
