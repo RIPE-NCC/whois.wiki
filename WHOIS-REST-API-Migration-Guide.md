@@ -84,6 +84,8 @@ http://rest.db.ripe.net/unknown
 
 * The xlink element `<whois-resources .../><link xlink:type="locator" xlink:href=... />` has been dropped in lookup response. 
 
+* The abuse-finder service has been replaced by abuse-contact (which implements policy RIPE-563). Refer to the new documentation: https://github.com/RIPE-NCC/whois/wiki/WHOIS-REST-API-abuse-contact
+
 ### Testing
 
 Please use `http://rest-test.db.ripe.net/` for testing. This server uses the TEST database, and is functionally identical to production. The TEST database is reset nightly.
