@@ -18,7 +18,7 @@ Offers the well-known whois search via a rest-like interface.
 None.
 
 #### Query Parameters
-|name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|description            |
+|name|description            |
 |:---------------------|:-----------------------|
 | source               | Optional, default is RIPE for `http://rest.db.ripe.net` and TEST for `http://rest-test.db.ripe.net`. Can be subset of RIPE, TEST or GRS source names. It's possible to specify multiple sources (one source per parameter). |
 | query-string         | The search term. Mandatory.|
