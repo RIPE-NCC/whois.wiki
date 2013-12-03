@@ -36,6 +36,7 @@ A [WhoisResource](WHOIS REST API WhoisResources) containing the newly created, u
 |----|-----------|
 |200|Success (object created).|
 |400|Bad request.|
+|409|Object already exists in the database.|
 
 ## Examples
 
