@@ -43,7 +43,7 @@ A [WhoisResource](WHOIS REST API WhoisResources) containing the newly created, u
 * Example XML Request:
 
 ```
-curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db.ripe.net/ripe?password=...
+curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db.ripe.net/ripe/person?password=...
 ```
 
 * Example XML request body:
