@@ -147,7 +147,7 @@ This section describes the implementations conformance with the draft RFC docume
 </ul>
 </td></tr>
   <tr><td>7</td><td><b>Error response body</b> Not Implemented.</td></tr>
-  <tr><td>8</td><td><b>Responding to help queries</b> Not implemented.</td></tr>
+  <tr><td>8</td><td><b>Responding to help queries</b> TODO: Not implemented.</td></tr>
   <tr><td>9</td><td><b>IANA Considerations</b></td></tr>
   <tr><td>9.1</td><td><b>Status:</b> not implemented.</td></tr>
   <tr><td>9.2</td><td><b>Event Actions</b>
