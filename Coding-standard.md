@@ -16,8 +16,8 @@ In general, we follow the standard Java Coding Standard: [Code Conventions for t
 
 ### File Naming Conventions
 * Unit Test classes are named `<Component>Test.java`, located under src/test/java.
-* Java Integration test classes are named <Functionality>TestIntegration.java, also under src/test/java.
-* Groovy Integration tests are named <Functionality>Spec.groovy, under src/test/groovy.
+* Java Integration test classes are named `<Functionality>TestIntegration.java`, also under src/test/java.
+* Groovy Integration tests are named `<Functionality>Spec.groovy`, under src/test/groovy.
 
 ### Testing
 * Use Hamcrest assertions (ie assertThat(..., is(..)) instead of assertEquals(..,..))
