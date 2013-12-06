@@ -21,3 +21,5 @@ In general, we follow the standard Java Coding Standard: [Code Conventions for t
 
 ### Testing
 * Use Hamcrest assertions (ie assertThat(..., is(..)) instead of assertEquals(..,..))
+
+### IntelliJ Editor Settings
