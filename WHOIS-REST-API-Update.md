@@ -28,7 +28,7 @@ A [WhoisResource](WHOIS REST API WhoisResources) containing the new version of t
 
 
 #### Response Body
-A [WhoisResource](WHOIS REST API WhoisResources) containing the newly created, unfiltered object.
+A [WhoisResource](WHOIS REST API WhoisResources) containing either the newly created, unfiltered object or the error message in case of a bad/unauthorized request.
 
 
 #### Status Codes
@@ -226,5 +226,60 @@ Example of a JSON success response:
         "xlink:type" : "locator",
         "xlink:href" : "http://www.ripe.net/db/support/db-terms-conditions.pdf"
     }
+}
+```
+
+Example of a bad XML request when updating a mntner object using as request the person object from the first example:
+
+```
+curl -X PUT -H "Content-Type: application/xml" --data @form.txt https://rest.db.ripe.net/ripe/mntner/PP1-RIPE?password=...
+```
+
+Example XML error response:
+
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<whois-resources xmlns:xlink="http://www.w3.org/1999/xlink">
+    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/mntner/PP1-RIPE?password=..."/>
+    <errormessages>
+        <errormessage severity="Error"
+                      text="Object type and key specified in URI (%s: %s) do not match the WhoisResources contents">
+            <args value="mntner"/>
+            <args value="PP1-RIPE"/>
+        </errormessage>
+    </errormessages>
+    <terms-and-conditions xlink:type="locator" xlink:href="http://www.ripe.net/db/support/db-terms-conditions.pdf"/>
+</whois-resources>
+```
+
+Example of a bad JSON request when updating a mntner object using as request the person object from the first example:
+
+```
+curl -X PUT -H "Content-Type: application/json" --data @form.txt https://rest.db.ripe.net/ripe/person/PP1-RIPE?password=...
+```
+
+Example JSON error response:
+
+```json
+{
+  "link" : {
+    "type" : "locator",
+    "href" : "http://rest.db.ripe.net/ripe/mntner/PP1-RIPE?password=..."
+  },
+  "errormessages" : {
+    "errormessage" : [ {
+      "severity" : "Error",
+      "text" : "Object type and key specified in URI (%s: %s) do not match the WhoisResources contents",
+      "args" : [ {
+        "value" : "mntner"
+      }, {
+        "value" : "PP1-RIPE"
+      } ]
+    } ]
+  },
+  "terms-and-conditions" : {
+    "type" : "locator",
+    "href" : "http://www.ripe.net/db/support/db-terms-conditions.pdf"
+  }
 }
 ```
