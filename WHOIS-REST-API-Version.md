@@ -21,14 +21,14 @@ Show a specific version of a RIPE Database object.
 	
 #### Response Body
 
-A [WhoisResource](WHOIS REST API WhoisResources) containing the requested version of the object.
+A [WhoisResource](WHOIS REST API WhoisResources) containing the requested version of the object or the error message in case of Bad request (see [GET](WHOIS-REST-API-Lookup)).
 
 
 #### Status Codes
 |code|description|
 |----|-----------|
 |200|Version was found|
-|400|Bad request - invalid key or version|
+|400|Bad request - invalid source, key or version|
 |404|Requested object version not found|
 
 #### Examples
