@@ -18,6 +18,10 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
         <source name="..." id="...">...</source>
         <!--...more "source" elements...-->
     </sources>
+    <errormessages>
+        <errormessage severity="..." text="…">...</errormessage>
+        <!--...more "errormessage" elements...-->
+    </errormessages>
     <grs-sources>
         <source name="..." id="..." grs-id="..."/>
         <source name="..." id="..." grs-id="..."> <!--...--> </source>
@@ -49,6 +53,12 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
             { }
         ]
     },
+    "errormessages" : {
+        "errormessage" : [ 
+            { },
+            { } 
+        ]
+    },
     "grs-sources": {
         "source": [
             { },
@@ -70,7 +80,8 @@ Components:
 * [link](#link)
 * [parameters](#parameters)
 * [objects](#objects) 
-* [sources](#sources) 
+* [sources](#sources)
+* [errorMessages](#errorMessages) 
 * [grs-sources](#grs-sources)
 * [geolocation-attributes](#geolocation)
 * [versions](#versions) 
@@ -234,6 +245,27 @@ Components:
 "grs-sources" : {
     "source" : [ {"name" : "APNIC-GRS", "id" : "apnic-grs", "grs-id" : "apnic-grs"} ]
 }
+```
+
+* <a id="errormessages">Error messages</a>: A set of _errormessage_ containing information about the performed operation. A message concerns the operation, an object of the operation, or an attribute of an object. It has a severity (Error, Warning, Info), a text description and a set of arguments supplied to the operation.
+
+```xml
+<errormessages>
+    <errormessage severity="..." text="...">
+       <args value="..."/>
+       <!--...more "args" elements...-->
+    </errormessage>
+    <!--...more "errormessage" elements...-->
+</errormessages>
+```
+```json
+ "errormessages" : {
+     "errormessage" : [ {
+         "severity" : "...",
+         "text" : "...",
+         "args" : [ ]
+        } ]
+  }
 ```
 
 * <a id="versions">Versions</a> enumeration of the changes of a particular object. Will only be in the [versions](Whois-Rest-api-versions) response payload. Consists of _type_ (see Type), _key_ (see Primary key) and _version_.
