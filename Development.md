@@ -60,3 +60,8 @@ If you want to delete all your IntelliJ project files you can use the following 
 find . -iname "*.iml" -print0 | xargs -0 rm
 find . -type d -name ".idea" -print0 | xargs -0 rm -rf
 ````
+
+### Suggested IntelliJ IDE Preferences
+
+* Appearance -> Show tool window bars [on]
+ 
