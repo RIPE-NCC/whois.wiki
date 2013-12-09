@@ -39,7 +39,7 @@ A [WhoisResource](WHOIS REST API WhoisResources) containing the query result.
 |400|Illegal input - incorrect value in one or more of the parameters|
 |404|No object(s) found|
 
-Note that search response can be enormous. Hence, it is streamed on the server side, which means that if there was any error during processing your search, the HTTP response will still be 200. We are considering adding an error structure into [WhoisResource] to let clients know of any errors occured during query processing.
+Note that search response can be enormous. Hence, it is streamed on the server side, which means that if there is any error during processing your search, the HTTP response will still be 200. In this case, there will be the corresponding error messages inside the errormessages element in the response body (see [Whois Resources](WHOIS-REST-API-WhoisResources)).
 
 
 #### Examples
@@ -290,5 +290,51 @@ Example JSON response:
     "xlink:type": "locator",
     "xlink:href": "http://www.ripe.net/db/support/db-terms-conditions.pdf"
 }
+}
+```
+
+* A search request with invalid flag
+
+```
+http://rest.db.ripe.net/search?source=ripe&query-string=PP1-RIPE&flags=k
+```
+
+Example XML response:
+
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<whois-resources xmlns:xlink="http://www.w3.org/1999/xlink">
+    <link xlink:type="locator"
+          xlink:href="http://rest.db.ripe.net/search?query-string=PP1-RIPE&amp;source=RIPE&amp;flags=k"/>
+    <errormessages>
+        <errormessage severity="Error" text="Invalid source '%s'">
+            <args value="RIPE"/>
+        </errormessage>
+    </errormessages>
+    <terms-and-conditions xlink:type="locator" xlink:href="http://www.ripe.net/db/support/db-terms-conditions.pdf"/>
+</whois-resources>
+```
+
+Example JSON response:
+
+```json
+{
+  "link" : {
+    "type" : "locator",
+    "href" : "http://rest.db.ripe.net/search?query-string=PP1-RIPE&source=RIPE&flags=k"
+  },
+  "errormessages" : {
+    "errormessage" : [ {
+      "severity" : "Error",
+      "text" : "Invalid source '%s'",
+      "args" : [ {
+        "value" : "RIPE"
+      } ]
+    } ]
+  },
+  "terms-and-conditions" : {
+    "type" : "locator",
+    "href" : "http://www.ripe.net/db/support/db-terms-conditions.pdf"
+  }
 }
 ```
