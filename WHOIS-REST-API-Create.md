@@ -5,9 +5,9 @@ Create an object in the RIPE database.
 * `POST https://rest.db.ripe.net/ripe`
 * `POST https://rest-test.db.ripe.net/test`
 
-#### Method: POST
+#### HTTPS is mandatory.
 
-HTTPS is mandatory.
+#### Method: POST
 
 #### URI Format: /{source}/{objectType}?password={password}...
 
