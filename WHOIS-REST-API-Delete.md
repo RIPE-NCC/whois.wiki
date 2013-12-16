@@ -37,7 +37,7 @@ Response body is empty.
 #### Status Codes
 |code|description|
 |----|-----------|
-|204|Successful delete.|
+|200|Successful delete.|
 |400|Bad request - invalid syntax for object type or key.|
 |401|Incorrect password.|
 |404|Object not found.|
