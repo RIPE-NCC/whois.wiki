@@ -5,9 +5,9 @@ Deletes an object from the Database.
 * `https://rest.db.ripe.net`
 * `https://rest-test.db.ripe.net`
 
-#### Method: DELETE
-
 HTTPS is mandatory.
+
+#### Method: DELETE
 
 #### URI Format: /{source}/{objectType}/{key}?password={password}...&reason={reason}
 
