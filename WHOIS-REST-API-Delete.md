@@ -9,6 +9,8 @@ Deletes an object from the Database.
 
 #### Method: DELETE
 
+HTTPS is mandatory.
+
 #### URI Format: /{source}/{objectType}/{key}?password={password}...&reason={reason}
 
 #### URI Parameters
