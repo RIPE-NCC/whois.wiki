@@ -6,7 +6,7 @@ For more information about the REST paradigm, see http://en.wikipedia.org/wiki/R
 
 If you used the old API, consider reading the [migration guide for old API users](WHOIS REST API Migration Guide).
 
-All the services are accessible via HTTPS. Where no sensitive data is involved (e.g. passwords), HTTPS is recommended but not mandatory.
+All the services are accessible via HTTPS. Where no sensitive data is involved (e.g. passwords), HTTPS is recommended but not mandatory. HTTPS is only required for creating new objects (POST).
 
 Use of the Whois REST API is governed by the RIPE Database [terms and conditions](http://www.ripe.net/db/support/db-terms-conditions.pdf).
 
