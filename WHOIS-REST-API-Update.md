@@ -9,6 +9,8 @@ Updates an existing object in the RIPE Database.
 
 #### Method: PUT
 
+HTTPS is mandatory.
+
 #### URI Format: /{source}/{objectType}/{key}
 
 #### URI Parameters
