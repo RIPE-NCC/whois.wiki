@@ -7,7 +7,7 @@ Create an object in the RIPE database.
 
 #### Method: POST
 
-HTTPS is mandatory for creating objects in the database.
+HTTPS is mandatory.
 
 #### URI Format: /{source}/{objectType}?password={password}...
 
