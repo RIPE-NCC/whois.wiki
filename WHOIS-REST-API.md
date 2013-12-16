@@ -62,11 +62,11 @@ Internal Server Error (500) | The server encountered an unexpected condition whi
 
 The RIPE database is available via the URL:
 
-`http://rest.db.ripe.net/`
+`http://rest.db.ripe.net/ripe`
 
 The TEST database is available via the URL:
 
-`http://rest-test.db.ripe.net/`
+`http://rest-test.db.ripe.net/test`
 
 ### Data Model
 
