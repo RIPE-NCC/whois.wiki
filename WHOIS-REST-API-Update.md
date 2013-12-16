@@ -5,9 +5,9 @@ Updates an existing object in the RIPE Database.
 * `https://rest.db.ripe.net`
 * `https://rest-test.db.ripe.net`
 
-#### Method: PUT
-
 HTTPS is mandatory.
+
+#### Method: PUT
 
 #### URI Format: /{source}/{objectType}/{key}
 
