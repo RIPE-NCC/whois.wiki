@@ -2,7 +2,6 @@ Create an object in the RIPE database.
 
 #### Resources
 
-* `POST http://rest.db.ripe.net/ripe`
 * `POST https://rest.db.ripe.net/ripe`
 * `POST https://rest-test.db.ripe.net/test`
 
