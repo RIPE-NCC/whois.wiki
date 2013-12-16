@@ -2,9 +2,7 @@ Updates an existing object in the RIPE Database.
 
 #### Resources
 
-* `http://rest.db.ripe.net`
 * `https://rest.db.ripe.net`
-* `http://rest-test.db.ripe.net`
 * `https://rest-test.db.ripe.net`
 
 #### Method: PUT
