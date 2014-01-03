@@ -57,8 +57,8 @@ If there are problems in the project just remove the IntelliJ files and re-impor
 
 If you want to delete all your IntelliJ project files you can use the following commands:
 ```bash
-find . -iname "*.iml" -print0 | xargs -0 rm
-find . -type d -name ".idea" -print0 | xargs -0 rm -rf
+find . -iname '*.iml' -print0 | xargs -0 rm
+find . -type d -name '.idea' -print0 | xargs -0 rm -rf
 ````
 
 ### Suggested IntelliJ IDE Preferences
