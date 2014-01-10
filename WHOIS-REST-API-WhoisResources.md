@@ -211,7 +211,7 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
 ```
 
 
-* <a id="geolocation">Geolocation-attributes</a> extra information for inetnum / inet6num RPSL objects.
+* <a id="geolocation">Geolocation-attributes</a>: extra information for inetnum / inet6num RPSL objects.
  * Location: a link (see Link) to the inet(6)num and a longitude latitude value
  * Language: a link (see Link) to the inet(6)num and an ISO 639-1 language code
 
@@ -259,7 +259,7 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
 ```
 
 
-* <a id="versions">Versions</a> enumeration of the changes of a particular object. Will only be in the [versions](Whois-Rest-api-versions) response payload. Consists of _type_ (see Type), _key_ (see Primary key) and _version_.
+* <a id="versions">Versions</a>: enumeration of the changes of a particular object. Will only be in the [versions](Whois-Rest-api-versions) response payload. Consists of _type_ (see Type), _key_ (see Primary key) and _version_.
  * Version: information about a particular version of the object. It can either be _deleted_, in which case there's only a date, or show information about the revision.
 
 ```xml
@@ -286,7 +286,7 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
 
 
 
-* <a id="errormessages">Errormessages</a> enumeration of any error messages in a response. This element will not be included in a successful response.
+* <a id="errormessages">Errormessages</a>: enumeration of any error messages in a response. This element will not be included in a successful response.
 
 Each errormessage includes the following sub-elements:
 * Severity (Error | Warning | Info)
