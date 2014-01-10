@@ -62,6 +62,53 @@ Internal Server Error (500) | The server encountered an unexpected condition whi
 
 If the request fails, any error messages will be returned in the response body, using the requested Accept format (XML or JSON).
 
+Each error message includes the following information:
+* Severity (Error | Warning | Info)
+* Text
+* (optional) Args (to substitute any arguments in the Text)
+
+
+Example request (with an invalid source):
+```
+curl http://rest.db.ripe.net/invalid/person/TP1-RIPE
+```
+
+Example XML error response:
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<whois-resources xmlns:xlink="http://www.w3.org/1999/xlink">
+<link xlink:type="locator" xlink:href="http://rest.db.ripe.net/invalid/person/TP1-RIPE"/>
+<errormessages>
+    <errormessage severity="Error" text="Invalid source '%s'">
+        <args value="pez"/>
+    </errormessage>
+</errormessages>
+<terms-and-conditions xlink:type="locator" xlink:href="http://www.ripe.net/db/support/db-terms-conditions.pdf"/>
+</whois-resources>
+```
+
+Example JSON error response:
+```json
+{
+  "link" : {
+    "type" : "locator",
+    "href" : "http://rest.db.ripe.net/invalid/person/TP1-RIPE"
+  },
+  "errormessages" : {
+    "errormessage" : [ {
+      "severity" : "Error",
+      "text" : "Invalid source '%s'",
+      "args" : [ {
+        "value" : "invalid"
+      } ]
+    } ]
+  },
+  "terms-and-conditions" : {
+    "type" : "locator",
+    "href" : "http://www.ripe.net/db/support/db-terms-conditions.pdf"
+  }
+}
+```
 
 ### Environments
 
