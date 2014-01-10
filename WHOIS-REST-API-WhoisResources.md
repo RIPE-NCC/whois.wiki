@@ -81,6 +81,7 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
 
 ##
 
+
 * <a id="link">Link</a>: pointer to the resource. 
  * The XLink format is used for the links (ref: http://en.wikipedia.org/wiki/XLink).
 ```xml
@@ -92,6 +93,7 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
     "xlink:href": "http://rest-test.db.ripe.net/test/person/TP1-TEST"
 }
 ```
+
 
 * <a id="parameters">Parameters</a>: part of a search response, indicating which query flags were used.
  * Inverse-lookup: wraps a set of _inverse-attribute_
@@ -136,6 +138,7 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
 }
 ```
 
+
 * <a id="objects">Objects</a>: a set of (RPSL-) _object_ representations.
  * Type: the RPSL object type
  * Link: see above
@@ -159,6 +162,8 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
     "object": [ ... ]
 }
 ```
+
+
 * Object: representation of a RPSL object. Contained within [Objects](#objects).
 ```xml
 <object type="person">
@@ -189,6 +194,7 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
 ]
 ```
 
+
 * Tags: set of _tag_
  * Tag: extra data about a particular object in the RIPE database. Consists of _id_ - the name of the tag, and _data_
 
@@ -203,6 +209,7 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
     "tag": [ {"id": "...", "data": "..."}, ...]
 }
 ```
+
 
 * <a id="geolocation">Geolocation-attributes</a> extra information for inetnum / inet6num RPSL objects.
  * Location: a link (see Link) to the inet(6)num and a longitude latitude value
@@ -221,27 +228,36 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
 }
 ```
 
+
 * <a id="sources">Sources</a>: a set of available _source_ for the RIPE database
- * <a id="grs-sources">Grs-sources</a>: a set of available _grs-source_ for the RIPE database
- * Source: _name_, _id_ and when applicable, _grs-id_
+ * Source: _name_, _id_
 
 ```xml
 <sources>
     <source name="RIPE" id="ripe"/>
     <source name="TEST" id="test"/>
 </sources>
+```
+```json
+"sources" : {
+    "source" : [ {"name" : "RIPE", "id" : "ripe"}, {"name" : "TEST","id" : "test"} ]
+}
+```
+
+
+* <a id="grs-sources">Grs-sources</a>: a set of available _grs-source_ for the RIPE database
+ * Source: _name_, _id_ and _grs-id_
+```xml
 <grs-sources>
     <source name="APNIC-GRS" id="apnic-grs" grs-id="apnic-grs"/>
 </grs-sources>
 ```
 ```json
-"sources" : {
-    "source" : [ {"name" : "RIPE", "id" : "ripe"}, {"name" : "TEST","id" : "test"} ]
-},
 "grs-sources" : {
     "source" : [ {"name" : "APNIC-GRS", "id" : "apnic-grs", "grs-id" : "apnic-grs"} ]
 }
 ```
+
 
 * <a id="versions">Versions</a> enumeration of the changes of a particular object. Will only be in the [versions](Whois-Rest-api-versions) response payload. Consists of _type_ (see Type), _key_ (see Primary key) and _version_.
  * Version: information about a particular version of the object. It can either be _deleted_, in which case there's only a date, or show information about the revision.
@@ -267,6 +283,8 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
     } ]
 }
 ```
+
+
 
 * <a id="errormessages">Errormessages</a> enumeration of any error messages in a response. This element will not be included in a successful response.
 
