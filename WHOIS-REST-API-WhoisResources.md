@@ -68,7 +68,6 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
 
 ## Elements
 
-Components:
 * [link](#link)
 * [parameters](#parameters)
 * [objects](#objects) 
@@ -78,6 +77,7 @@ Components:
 * [versions](#versions) 
 * [errormessages](#errormessages)
 
+##
 
 * <a id="link">Link</a>: pointer to the resource. 
  * The XLink format is used for the links (ref: http://en.wikipedia.org/wiki/XLink).
