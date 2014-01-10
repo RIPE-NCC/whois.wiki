@@ -71,9 +71,11 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
 * [link](#link)
 * [parameters](#parameters)
 * [objects](#objects) 
+* [object](#object) 
+* [tags](#tags)
+* [geolocation-attributes](#geolocation)
 * [sources](#sources) 
 * [grs-sources](#grs-sources)
-* [geolocation-attributes](#geolocation)
 * [versions](#versions) 
 * [errormessages](#errormessages)
 
