@@ -78,6 +78,7 @@ Components:
 * [versions](#versions) 
 * [errormessages](#errormessages)
 
+
 * <a id="link">Link</a>: pointer to the resource. 
  * The XLink format is used for the links (ref: http://en.wikipedia.org/wiki/XLink).
 ```xml
@@ -185,6 +186,7 @@ Components:
    }
 ]
 ```
+
 * Tags: set of _tag_
  * Tag: extra data about a particular object in the RIPE database. Consists of _id_ - the name of the tag, and _data_
 
@@ -266,7 +268,7 @@ Components:
 
 * <a id="errormessages">Errormessages</a> enumeration of any error messages in a response. This element will not be included in a successful response.
 
-Each error message includes the following information:
+Each errormessage includes the following sub-elements:
 * Severity (Error | Warning | Info)
 * Text
 * (optional) Args (to substitute any arguments in the Text)
