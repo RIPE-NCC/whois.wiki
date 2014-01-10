@@ -39,7 +39,9 @@ A [WhoisResource](WHOIS REST API WhoisResources) containing the query result.
 |400|Illegal input - incorrect value in one or more of the parameters|
 |404|No object(s) found|
 
-Note that search response can be enormous. Hence, it is streamed on the server side, which means that if there was any error during processing your search, the HTTP response will still be 200. We are considering adding an error structure into [WhoisResource] to let clients know of any errors occured during query processing.
+Note that search response can be enormous. Hence, it is streamed on the server side, which means that if there was any error during processing your search, the HTTP response will still be 200. 
+
+We are considering adding an error structure into [WhoisResource] to let clients know of any errors which occurred during query processing.
 
 
 #### Examples
