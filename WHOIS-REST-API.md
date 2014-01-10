@@ -46,7 +46,7 @@ Clients can also append an extension of `.xml` or `.json` to the request URL ins
 
 ### Status Codes
 
-Client applications should use the HTTP status code to detect the result of an operation. A plain-text error message may be returned on error, however, it is intended as a description only, and may change at any time.
+Client applications should use the HTTP status code to detect the result of an operation. Any error messages will be includes in the response body (see below).
 
 Possible reasons for various HTTP status codes are as follows:
 
@@ -57,6 +57,11 @@ Forbidden (403) | Query limit exceeded.
 Not Found (404) | No results were found on a search request, or an attempt was made to change a non-existent object.
 Conflict (409) | The request couldn't be accepted because some integrity constraint was violated.
 Internal Server Error (500) | The server encountered an unexpected condition which prevented it from fulfilling the request.
+
+### Error Response (due in next release)
+
+If the request fails, any error messages will be returned in the response body, using the requested Accept format (XML or JSON).
+
 
 ### Environments
 
