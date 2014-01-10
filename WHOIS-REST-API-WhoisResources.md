@@ -25,6 +25,7 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
     </grs-sources>
     <geolocation-attributes>...</geolocation-attributes>
     <versions>...</versions>
+    <errormessages>...</errormessages>
     <terms-and-conditions xlink:type="locator" xlink:href="http://www.ripe.net/db/support/db-terms-conditions.pdf"/>
 </whois-resources>
 ```
@@ -57,6 +58,7 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
     },
     "geolocation-attributes": { },
     "versions": { },
+    "errormessages": {},
     "terms-and-conditions": {
          "xlink:type": "locator",
          "xlink:href": "http://www.ripe.net/db/support/db-terms-conditions.pdf"
@@ -74,6 +76,7 @@ Components:
 * [grs-sources](#grs-sources)
 * [geolocation-attributes](#geolocation)
 * [versions](#versions) 
+* [errormessages](#errormessages)
 
 * <a id="link">Link</a>: pointer to the resource. 
  * The XLink format is used for the links (ref: http://en.wikipedia.org/wiki/XLink).
@@ -261,11 +264,62 @@ Components:
 }
 ```
 
+* <a id="errormessages">Errormessages</a> enumeration of any error messages in a response. This element will not be included in a successful response.
+
+Each error message includes the following information:
+* Severity (Error | Warning | Info)
+* Text
+* (optional) Args (to substitute any arguments in the Text)
+
+Example request (with an invalid source):
+```
+curl http://rest.db.ripe.net/invalid/person/TP1-RIPE
+```
+
+Example XML error response:
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<whois-resources xmlns:xlink="http://www.w3.org/1999/xlink">
+<link xlink:type="locator" xlink:href="http://rest.db.ripe.net/invalid/person/TP1-RIPE"/>
+<errormessages>
+    <errormessage severity="Error" text="Invalid source '%s'">
+        <args value="invalid"/>
+    </errormessage>
+</errormessages>
+<terms-and-conditions xlink:type="locator" xlink:href="http://www.ripe.net/db/support/db-terms-conditions.pdf"/>
+</whois-resources>
+```
+
+Example JSON error response:
+```json
+{
+  "link" : {
+    "type" : "locator",
+    "href" : "http://rest.db.ripe.net/invalid/person/TP1-RIPE"
+  },
+  "errormessages" : {
+    "errormessage" : [ {
+      "severity" : "Error",
+      "text" : "Invalid source '%s'",
+      "args" : [ {
+        "value" : "invalid"
+      } ]
+    } ]
+  },
+  "terms-and-conditions" : {
+    "type" : "locator",
+    "href" : "http://www.ripe.net/db/support/db-terms-conditions.pdf"
+  }
+}
+```
+
 ## Data Types
 
 * Inverse Attribute
  * One of: abuse-c, abuse-mailbox, admin-c, auth, author, ds-rdata, fingerprint, form, ifaddr, irt-nfy, local-as, mbrs-by-ref, member-of, mnt-by, mnt-domains, mnt-irt, mnt-lower, mnt-nfy, mnt-ref, mnt-routes, notify, nserver, org, origin, person, ping-hdl, ref-nfy, tech-c, upd-to, zone-c.
 * Object Type
  * One of: as-block, as-set, aut-num, domain, filter-set, inet6num, inetnum, inet-rtr, irt, key-cert, mntner, organisation, peering-set, person, poem, poetic-form, role, route, route6, route-set, rtr-set.
+* Severity
+ * One of: Error, Warning, Info.
 * Source
  * One of: RIPE, TEST, or a GRS source (AFRINIC-GRS, APNIC-GRS, ARIN-GRS, JPIRR-GRS, LACNIC-GRS, RADB-GRS, RIPE-GRS).
