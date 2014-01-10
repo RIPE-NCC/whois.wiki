@@ -80,7 +80,7 @@ Example XML error response:
 <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/invalid/person/TP1-RIPE"/>
 <errormessages>
     <errormessage severity="Error" text="Invalid source '%s'">
-        <args value="pez"/>
+        <args value="invalid"/>
     </errormessage>
 </errormessages>
 <terms-and-conditions xlink:type="locator" xlink:href="http://www.ripe.net/db/support/db-terms-conditions.pdf"/>
