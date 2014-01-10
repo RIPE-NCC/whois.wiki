@@ -164,7 +164,7 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
 ```
 
 
-* Object: representation of a RPSL object. Contained within [Objects](#objects).
+* <a id="object">Object</a>: representation of a RPSL object. Contained within [Objects](#objects).
 ```xml
 <object type="person">
     <link xlink:type="locator" xlink:href="http://rest-test.db.ripe.net/test/person/LP1-TEST"/>
@@ -195,7 +195,7 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
 ```
 
 
-* Tags: set of _tag_
+* <a id="tags">Tags</a>: set of _tag_
  * Tag: extra data about a particular object in the RIPE database. Consists of _id_ - the name of the tag, and _data_
 
 ```xml
