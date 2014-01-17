@@ -11,7 +11,7 @@ webapplication: http://rc.db.ripe.net
 mailupdates: rc-dbm@ripe.net  
 
 ### Differences from live Whois
-* The mntner passwords has been set to the mntner id. Ex, the object:
+* The mntner passwords has been set to the mntner id. Ex, the object:  
 person: ninja-ripe  
 ....  
 mnt-by: ninja-mnt  
