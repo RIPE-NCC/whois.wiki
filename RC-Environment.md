@@ -18,7 +18,7 @@ mnt-by: ninja-mnt
 ....  
 can be changed by supplying the password: ninja-mnt
 * The database(s) is snapshotted from live and dummified in the beginning of each new testing period. The data is dummified according to the 'Proposed algorithm' here https://labs.ripe.net/Members/kranjbar/proposed-improvements-to-dummification-of-personal-data-in-the-ripe-database 
-* No emails are sent from the system. This means:
+* No emails are sent from the system. This means:  
 	no response from mailupdates  
 	no ack or notify emails are sent  
 
