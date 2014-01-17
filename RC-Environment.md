@@ -22,4 +22,4 @@ can be changed by supplying the password: ninja-mnt
 	no response from mailupdates  
 	no ack or notify emails are sent  
 
-As in the live Whois ACL is active.	 
+As in the live Whois database ACLs are active.	 
