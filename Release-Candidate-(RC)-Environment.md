@@ -22,6 +22,8 @@ can be changed by supplying the password: ninja-mnt. Regardless of the passwords
 	no response from mailupdates submit to the RC Database
 	no ack or notify emails are sent by the RC Database
 
+### Notes
+
 As in the live Whois database Access Control Lists (ACLs) are active. Even though the personal data in the RC Database is dummified, ACLs are active to ensure it operates in the same way as the production system.
 
 Even though the RC Database contains a snapshot of the live data from the start of the testing period, no changes made to the RC Database will have any impact on the live RIPE Database data. The two are completely separated.
