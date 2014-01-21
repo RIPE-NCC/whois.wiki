@@ -228,9 +228,7 @@ Example JSON response:
             "tags": {
                 "tag": []
             }
-        }
-    ],
-    "object": [
+        },
         {
             "type": "person",
             "link": {
