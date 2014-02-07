@@ -56,11 +56,11 @@ http://rest.db.ripe.net/search?inverse-attribute=org&flags=no-referenced&type-fi
 ```
 * A search on multiple sources:
 ```
-http://rest.db.ripe.net/search?source=ripe&source=apnic&flags=no-referenced&flags=no-irt&query-string=MAINT-APNIC-AP
+http://rest.db.ripe.net/search?source=ripe&source=apnic-grs&flags=no-referenced&flags=no-irt&query-string=MAINT-APNIC-AP
 ```
 * A search on multiple sources and multiple type-filters:
 ```
-http://rest.db.ripe.net/search?source=ripe&source=apnic&query-string=google&type-filter=person&type-filter=organisation
+http://rest.db.ripe.net/search?source=ripe&source=apnic-grs&query-string=google&type-filter=person&type-filter=organisation
 ```
 * A search using multiple flags:
 ```
