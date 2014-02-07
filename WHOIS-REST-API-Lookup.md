@@ -6,7 +6,7 @@ Additional resources:
 
 ***
 
-#### Resources
+#### Locations
 
 * `http://rest.db.ripe.net`
 * `https://rest.db.ripe.net`
