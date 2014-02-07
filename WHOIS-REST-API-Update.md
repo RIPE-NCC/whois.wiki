@@ -1,6 +1,6 @@
 Updates an existing object in the RIPE Database.
 
-#### Resources
+#### Locations
 
 * `https://rest.db.ripe.net`
 * `https://rest-test.db.ripe.net`
@@ -14,7 +14,7 @@ HTTPS is mandatory.
 #### URI Parameters
 |name|description|
 |----|-----------|
-|source|RIPE or TEST|
+|source|RIPE or TEST (depending on location)|
 |objectType|The object type|
 |key|Requested object key|
 
