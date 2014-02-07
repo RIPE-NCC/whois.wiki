@@ -14,7 +14,7 @@ HTTPS is mandatory.
 #### URI Parameters
 |name|description|
 |----|-----------|
-|source|RIPE or TEST|
+|source|RIPE or TEST (depending on endpoint)|
 |objectType|object type.|
 
 
