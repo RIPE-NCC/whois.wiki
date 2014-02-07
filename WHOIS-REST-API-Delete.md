@@ -1,6 +1,6 @@
 Deletes an object from the Database.
 
-#### Resources
+#### Locations
 
 * `https://rest.db.ripe.net`
 * `https://rest-test.db.ripe.net`
@@ -15,7 +15,7 @@ HTTPS is mandatory.
 
 |name|description|
 |----|-----------|
-|source|RIPE or TEST|
+|source|RIPE or TEST (depending on location)|
 |objectType|object type.|
 |key|Requested RPSL Object primary key.|
 
