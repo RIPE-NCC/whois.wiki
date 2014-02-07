@@ -10,7 +10,7 @@ There are two options available:
 
 List available sources.
 
-#### Resources
+#### Locations
 
 * `http://rest.db.ripe.net/metadata/sources`
 * `https://rest.db.ripe.net/metadata/sources`
