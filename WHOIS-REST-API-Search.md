@@ -2,7 +2,7 @@ Offers the well-known whois search via a rest-like interface.
 
 [Documentation on the standard RIPE Database query flags](http://www.ripe.net/data-tools/support/documentation/ripe-database-query-reference-manual).
 
-#### Resources
+#### Locations
 
 * `http://rest.db.ripe.net/search`
 * `https://rest.db.ripe.net/search`
