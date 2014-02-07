@@ -1,6 +1,6 @@
 Lookup abuse contact email for an internet resource (IPv4 address, range or prefix, IPv6 address or prefix, AS number).
 
-#### Resources
+#### Locations
 
 * `http://rest.db.ripe.net/abuse-contact`
 * `https://rest.db.ripe.net/abuse-contact`
