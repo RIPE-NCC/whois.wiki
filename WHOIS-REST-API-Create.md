@@ -2,8 +2,8 @@ Create an object in the RIPE database.
 
 #### Resources
 
-* `POST https://rest.db.ripe.net/ripe`
-* `POST https://rest-test.db.ripe.net/test`
+* `https://rest.db.ripe.net/ripe`
+* `https://rest-test.db.ripe.net/test`
 
 HTTPS is mandatory.
 
