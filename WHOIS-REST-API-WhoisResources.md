@@ -82,7 +82,7 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
 ##
 
 
-* <a id="link">Link</a>: pointer to the resource. 
+* <a id="link">**Link**</a>: pointer to the resource. 
  * The XLink format is used for the links (ref: http://en.wikipedia.org/wiki/XLink).
 ```xml
 <link xlink:type="locator" xlink:href="http://rest-test.db.ripe.net/test/person/TP1-TEST"/>
@@ -95,7 +95,7 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
 ```
 
 
-* <a id="parameters">Parameters</a>: part of a search response, indicating which query flags were used.
+* <a id="parameters">**Parameters**</a>: part of a search response, indicating which query flags were used.
  * Inverse-lookup: wraps a set of _inverse-attribute_
  * Inverse-attribute: _value_ of an inverse query flag
  * Type-filters: wraps a set of _type-filter_
@@ -139,7 +139,7 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
 ```
 
 
-* <a id="objects">Objects</a>: a set of (RPSL-) _object_ representations.
+* <a id="objects">**Objects**</a>: a set of (RPSL-) _object_ representations.
  * Type: the RPSL object type
  * Link: see above
  * Source: indication of which RIPE source object is registered in
@@ -164,7 +164,7 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
 ```
 
 
-* <a id="object">Object</a>: representation of a RPSL object. Contained within [Objects](#objects).
+* <a id="object">**Object**</a>: representation of a RPSL object. Contained within [Objects](#objects).
 ```xml
 <object type="person">
     <link xlink:type="locator" xlink:href="http://rest-test.db.ripe.net/test/person/LP1-TEST"/>
