@@ -64,7 +64,7 @@ http://rest.db.ripe.net/search?source=ripe&source=apnic-grs&query-string=google&
 ```
 * A search using multiple flags:
 ```
-http://rest.db.ripe.net/search?source=ripe&query-string=aardvark-mnt&flags=no-filtering&flags=brief&flags=no-referenced
+http://rest.db.ripe.net/search?source=ripe&query-string=aardvark-mnt&flags=no-filtering&flags=no-referenced
 ```
 
 Example XML response:
