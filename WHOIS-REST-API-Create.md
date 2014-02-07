@@ -1,6 +1,6 @@
 Create an object in the RIPE database.
 
-#### Resources
+#### Locations
 
 * `https://rest.db.ripe.net/ripe`
 * `https://rest-test.db.ripe.net/test`
@@ -14,7 +14,7 @@ HTTPS is mandatory.
 #### URI Parameters
 |name|description|
 |----|-----------|
-|source|RIPE or TEST (depending on endpoint)|
+|source|RIPE or TEST (depending on location)|
 |objectType|object type.|
 
 
