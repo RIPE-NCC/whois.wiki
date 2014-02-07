@@ -231,6 +231,7 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
 
 * <a id="sources">Sources</a>: a set of available _source_ for the RIPE database
  * Source: _name_, _id_
+ * Valid values: RIPE, TEST
 
 ```xml
 <sources>
@@ -247,11 +248,14 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
 
 * <a id="grs-sources">Grs-sources</a>: a set of available _grs-source_ for the RIPE database
  * Source: _name_, _id_ and _grs-id_
+ * Valid Values: AFRINIC-GRS, APNIC-GRS, ARIN-GRS, JPIRR-GRS, LACNIC-GRS, RADB-GRS
+ * Example XML:
 ```xml
 <grs-sources>
     <source name="APNIC-GRS" id="apnic-grs" grs-id="apnic-grs"/>
 </grs-sources>
 ```
+ * Example JSON:
 ```json
 "grs-sources" : {
     "source" : [ {"name" : "APNIC-GRS", "id" : "apnic-grs", "grs-id" : "apnic-grs"} ]
