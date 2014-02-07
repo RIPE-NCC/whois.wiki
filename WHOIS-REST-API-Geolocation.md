@@ -4,7 +4,7 @@ Returns geolocation information for the specified address.
 
 For further background information on the Geolocation feature, refer to the RIPE Labs article here: https://labs.ripe.net/Members/denis/geolocation-prototype-for-ripe-database
 
-#### Resources
+#### Locations
 
 * `http://rest.db.ripe.net/geolocation`
 * `https://rest.db.ripe.net/geolocation`
@@ -13,7 +13,7 @@ For further background information on the Geolocation feature, refer to the RIPE
 
 #### Method: GET
 
-#### URI Format: /geolocation?ipkey={ipkey}
+#### URI Format: /geolocation?ipkey={key}
 
 #### URI Parameters
 
@@ -22,7 +22,7 @@ None.
 #### Query Parameters
 |name|description|
 |----|-----------|
-|ipkey|IPv4 or IPv6 address|
+|key|IPv4 or IPv6 address|
 	
 #### Response Body
 
