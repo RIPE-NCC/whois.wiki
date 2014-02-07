@@ -58,7 +58,7 @@ Not Found (404) | No results were found on a search request, or an attempt was m
 Conflict (409) | The request couldn't be accepted because some integrity constraint was violated.
 Internal Server Error (500) | The server encountered an unexpected condition which prevented it from fulfilling the request.
 
-### Error Response (due in next release)
+### Error Response
 
 If the request fails, any error messages will be returned in the response body, using the requested Accept format (XML or JSON). This element will not be included on a successful response.
 
