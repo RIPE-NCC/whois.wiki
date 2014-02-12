@@ -30,7 +30,7 @@ Additional resources:
 |unfiltered|The returned object should not be filtered|
 
 #### Response Body
-A [WhoisResource](WHOIS REST API WhoisResources) containing the filtered object.
+A [WhoisResource](WHOIS REST API WhoisResources) containing the object, which is filtered by default.
 
 
 #### Status Codes
