@@ -206,7 +206,7 @@ Example unfiltered response:
     <objects>
         <object xmlns="" type="person">
             <link xlink:type="locator" xlink:href="http://rest-test.db.ripe.net/test/person/AA1-TEST"></link>
-            <source id="test"></source>
+            <source id="test"/>
             <primary-key>
                 <attribute name="nic-hdl" value="AA1-TEST"></attribute>
             </primary-key>
