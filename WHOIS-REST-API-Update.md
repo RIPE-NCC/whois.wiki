@@ -26,6 +26,7 @@ HTTPS is mandatory.
 #### Request Body
 A [WhoisResource](WHOIS REST API WhoisResources) containing the new version of the specified objects.
 
+For more details on how an object is composed, please refer to the RIPE Database Update Reference Manual in the Database document library: http://www.ripe.net/data-tools/support/documentation
 
 #### Response Body
 A [WhoisResource](WHOIS REST API WhoisResources) containing the newly created, unfiltered object.
