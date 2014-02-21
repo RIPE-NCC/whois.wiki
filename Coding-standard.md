@@ -8,6 +8,9 @@ In general, we follow the standard Java Coding Standard: [Code Conventions for t
 * Don't embed tab characters, expand tabs to 4 spaces. No extra/trailing whitespace.
 * When in doubt, look at existing code & follow conventions.
 
+### Java Conventions
+* Use the final keyword on variables, so they cannot change unexpectedly (no side-effects).
+
 ### Commits
 * You spend hours, days before making a commit. Do spend that 30 seconds to break it into meaningful parts (e.g. using git gui).
 * Commit cosmetic changes separately (e.g. as 'reformatted code') to make code review easier.
