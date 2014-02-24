@@ -7,10 +7,6 @@
 * A beta implementation is available at: http://rdap.db.ripe.net
  * For example, http://rdap.db.ripe.net/ip/193.0.0.1
 
-### In Progress
-
-Request to /rdap/ will redirect to /rdap-doc/ containing documentation in HTML format.
-
 ### Open Questions
 
 How will search support for reverse domains be specified? Discussion at the moment is around forward domains.
@@ -31,23 +27,23 @@ A. Draft documents will be updated with this definition later.
 
 ### Open Issues
 
-TODO: how to handle invalid URLs - will normally be caught by Jetty or Jersey - we need to intercept and send a JSON error response (if including body).
-Do we need to create a separate JettyBootstrap for the rdap servlet on a separate port, and intercept all requests?
-TODO: For 301 Moved Permanently add new URL to Location header, not Content-location header.
-TODO: define base URLs for other RIRs (including scheme name).
-TODO: what to do with as blocks? Should we return 404 even if the range is allocated but the number is not yet assigned?
-TODO: what to do with single as numbers - set the start and end addresses - treat it as a range with a single number.
-TODO: we should not be returning 0/0 for an ip request, but instead the most accurate resource range, or redirect to another RIR.
-TODO: what is the correct way to return addresses in vCard format?
-how to handle multi-line address attributes (add as label)?
-treat as unstructured data, with vcard value null/empty ?
-vCard spec mentions setting the value to an array of empty strings (add reference).
-Entity not found 404 response format is in text/html, should be JSON error response.
-Example: https://rdap.db.ripe.net/rdap/entity/XXX
-Content-Type and Content-Length headers are set in a 301 redirect response.
-Content-Length is zero so not an error, but still should remove both if not needed.
-Should we include body text in a 301 response (plain text or JSON), as explanatory text, e.g. "Redirecting request for entity AA1-TEST to APNIC"?
-Include a JSON error response for requests with an invalid syntax.
-TODO: currently return plaintext body "Invalid syntax" but content-type is JSON.
-Remove syntax checking for entities, do not return bad request?
-Syntax format may differ between RIRs, allow for that (return 404 or 301, not 400).
+* TODO: how to handle invalid URLs - will normally be caught by Jetty or Jersey - we need to intercept and send a JSON error response (if including body).
+ * Do we need to create a separate JettyBootstrap for the rdap servlet on a separate port, and intercept all requests?
+* TODO: For 301 Moved Permanently add new URL to Location header, not Content-location header.
+* TODO: define base URLs for other RIRs (including scheme name).
+* TODO: what to do with as blocks? Should we return 404 even if the range is allocated but the number is not yet assigned?
+* TODO: what to do with single as numbers - set the start and end addresses - treat it as a range with a single number.
+* TODO: we should not be returning 0/0 for an ip request, but instead the most accurate resource range, or redirect to another RIR.
+* TODO: what is the correct way to return addresses in vCard format?
+ * how to handle multi-line address attributes (add as label)?
+ * treat as unstructured data, with vcard value null/empty ?
+ * vCard spec mentions setting the value to an array of empty strings (add reference).
+* Entity not found 404 response format is in text/html, should be JSON error response.
+ * Example: https://rdap.db.ripe.net/rdap/entity/XXX
+* Content-Type and Content-Length headers are set in a 301 redirect response.
+ * Content-Length is zero so not an error, but still should remove both if not needed.
+ * Should we include body text in a 301 response (plain text or JSON), as explanatory text, e.g. "Redirecting request for entity AA1-TEST to APNIC"?
+* Include a JSON error response for requests with an invalid syntax.
+ * TODO: currently return plaintext body "Invalid syntax" but content-type is JSON.
+* Remove syntax checking for entities, do not return bad request?
+ * Syntax format may differ between RIRs, allow for that (return 404 or 301, not 400).
