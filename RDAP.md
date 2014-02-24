@@ -1,17 +1,17 @@
-## WEIRDS
+### WEIRDS
 
 * The URL for the IETF WEIRDS working group is:  https://wiki.tools.ietf.org/wg/weirds/
 
-## RIPE RDAP Implementation
+### RIPE RDAP Implementation
 
 * A beta implementation is available at: http://rdap.db.ripe.net
  * For example, http://rdap.db.ripe.net/ip/193.0.0.1
 
-## In Progress
+### In Progress
 
 Request to /rdap/ will redirect to /rdap-doc/ containing documentation in HTML format.
 
-## Open Questions
+### Open Questions
 
 How will search support for reverse domains be specified? Discussion at the moment is around forward domains.
 Return closest match (encompassing domain).
@@ -24,12 +24,12 @@ However, we have confirmed there are currently no resource overlaps between GRS 
 TODO: compare NRO website stats with GRS delegated stats
 What is the difference between tech-c and zone-c in a domain object? Are they being used differently - do we need to separate them.
 
-## Closed Questions
+### Closed Questions
 
 Q. Media type "application/rdap+json" is not defined in draft-ietf-weirds-using-http-07, just a reference in the examples (removed from section 4.1).
 A. Draft documents will be updated with this definition later.
 
-## Open Issues
+### Open Issues
 
 TODO: how to handle invalid URLs - will normally be caught by Jetty or Jersey - we need to intercept and send a JSON error response (if including body).
 Do we need to create a separate JettyBootstrap for the rdap servlet on a separate port, and intercept all requests?
