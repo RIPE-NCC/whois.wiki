@@ -51,3 +51,9 @@
  * Syntax format may differ between RIRs, allow for that (return 404 or 301, not 400).
 * Server returns 400 Bad Request for domain name queries (except in-addr.arpa domains) because it doesn't support them. The correct return code would be 404.
 * Server doesn't implement /help (returns 404 not found).
+* Request for /unknown/xyz returns HTML 
+* Start and end IPv4 address format is incorrect (should not include prefix length)
+* Start and end IPv6 address format is incorrect (should not include prefix length)
+* Invalid /ip/xyz - invalid syntax
+* /ip/1.2.3.4//32 - should be 400 - Bad Request, not 200 OK 
+ * :://128 same issue
