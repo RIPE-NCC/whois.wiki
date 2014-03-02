@@ -34,6 +34,7 @@
 * TODO: what to do with as blocks? Should we return 404 even if the range is allocated but the number is not yet assigned?
 * TODO: what to do with single as numbers - set the start and end addresses - treat it as a range with a single number.
 * TODO: we should not be returning 0/0 for an ip request, but instead the most accurate resource range, or redirect to another RIR.
+ * Server returns ::/0 object for :://128 query.
 * TODO: what is the correct way to return addresses in vCard format?
  * how to handle multi-line address attributes (add as label)?
  * treat as unstructured data, with vcard value null/empty ?
@@ -48,3 +49,5 @@
  * 400 Bad Request error with application/rdap+json content-type doesn't actually contain JSON.
 * Remove syntax checking for entities, do not return bad request?
  * Syntax format may differ between RIRs, allow for that (return 404 or 301, not 400).
+* Server returns 400 Bad Request for domain name queries (except in-addr.arpa domains) because it doesn't support them. The correct return code would be 404.
+* Server doesn't implement /help (returns 404 not found).
