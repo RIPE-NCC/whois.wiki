@@ -45,5 +45,6 @@
  * Should we include body text in a 301 response (plain text or JSON), as explanatory text, e.g. "Redirecting request for entity AA1-TEST to APNIC"?
 * Include a JSON error response for requests with an invalid syntax.
  * TODO: currently return plaintext body "Invalid syntax" but content-type is JSON.
+ * 400 Bad Request error with application/rdap+json content-type doesn't actually contain JSON.
 * Remove syntax checking for entities, do not return bad request?
  * Syntax format may differ between RIRs, allow for that (return 404 or 301, not 400).
