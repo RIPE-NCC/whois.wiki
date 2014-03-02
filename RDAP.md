@@ -50,6 +50,7 @@
 * Remove syntax checking for entities, do not return bad request?
  * Syntax format may differ between RIRs, allow for that (return 404 or 301, not 400).
 * Server returns 400 Bad Request for domain name queries (except in-addr.arpa domains) because it doesn't support them. The correct return code would be 404.
+ * Also the response body "RIPE NCC does not support forward domain queries." needs to be JSON.
 * Server doesn't implement /help (returns 404 not found).
 * Request for /unknown/xyz returns HTML 
 * nameserver - not supported, returns 404 - should return JSON not HTML
