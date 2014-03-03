@@ -27,7 +27,7 @@ Additional resources:
 #### Query Parameters
 |name|description|
 |----|-----------|
-|unfiltered|The returned object should not be filtered ("notify:", "changed:" and "e-mail:" attributes will not be removed).|
+|unfiltered|The returned object should not be filtered ("notify", "changed" and "e-mail" attributes will not be removed).|
 
 #### Response Body
 A [WhoisResource](WHOIS REST API WhoisResources) containing the object, which is filtered by default.
