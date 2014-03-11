@@ -1,5 +1,6 @@
 import com.lowagie.text.DocumentException;
-import com.petebevin.markdown.MarkdownProcessor;
+import org.pegdown.Extensions;
+import org.pegdown.PegDownProcessor;
 import org.apache.commons.io.IOUtils;
 import org.apache.xalan.xsltc.trax.SAX2DOM;
 import org.ccil.cowan.tagsoup.Parser;
@@ -72,8 +73,8 @@ public class ConvertMarkdown {
     }
 
     private static String convertFromMarkdownToHtml(final String markdown) {
-        final MarkdownProcessor markdownProcessor = new MarkdownProcessor();
-        return "<html><body>" + markdownProcessor.markdown(markdown) + "</body></html>";
+        final PegDownProcessor markdownProcessor = new PegDownProcessor(Extensions.ALL);
+        return "<html><body>" + markdownProcessor.markdownToHtml(markdown) + "</body></html>";
     }
 
     private static Document convertFromHtmlToDocument(final String html) throws SAXException, IOException, ParserConfigurationException {
