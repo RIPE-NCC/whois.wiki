@@ -1,9 +1,15 @@
 import com.lowagie.text.DocumentException;
-import org.pegdown.Extensions;
-import org.pegdown.PegDownProcessor;
 import org.apache.commons.io.IOUtils;
 import org.apache.xalan.xsltc.trax.SAX2DOM;
 import org.ccil.cowan.tagsoup.Parser;
+import org.pegdown.Extensions;
+import org.pegdown.LinkRenderer;
+import org.pegdown.ParsingTimeoutException;
+import org.pegdown.PegDownProcessor;
+import org.pegdown.ToHtmlSerializer;
+import org.pegdown.VerbatimSerializer;
+import org.pegdown.ast.CodeNode;
+import org.pegdown.ast.RootNode;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.w3c.dom.Document;
@@ -24,6 +30,7 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.SimpleFileVisitor;
 import java.nio.file.attribute.BasicFileAttributes;
+import java.util.Map;
 
 public class ConvertMarkdown {
 
@@ -73,7 +80,7 @@ public class ConvertMarkdown {
     }
 
     private static String convertFromMarkdownToHtml(final String markdown) {
-        final PegDownProcessor markdownProcessor = new PegDownProcessor(Extensions.ALL);
+        final GithubPegDownProcessor markdownProcessor = new GithubPegDownProcessor(Extensions.ALL);
         return "<html><body>" + markdownProcessor.markdownToHtml(markdown) + "</body></html>";
     }
 
@@ -103,6 +110,41 @@ public class ConvertMarkdown {
 
     private static String getUserDir() {
         return System.getProperty("user.dir");
+    }
+
+    private static class GithubPegDownProcessor extends PegDownProcessor {
+
+        public GithubPegDownProcessor(int options) {
+            super(options);
+        }
+
+        @Override
+        public String markdownToHtml(char[] markdownSource, LinkRenderer linkRenderer, Map<String, VerbatimSerializer> verbatimSerializerMap) {
+            try {
+                RootNode astRoot = parseMarkdown(markdownSource);
+                return new GithubHtmlSerializer(linkRenderer, verbatimSerializerMap).toHtml(astRoot);
+            } catch(ParsingTimeoutException e) {
+                return null;
+            }
+        }
+    }
+
+    private static class GithubHtmlSerializer extends ToHtmlSerializer {
+
+        public GithubHtmlSerializer(final LinkRenderer linkRenderer, final Map<String, VerbatimSerializer> verbatimSerializers) {
+            super(linkRenderer, verbatimSerializers);
+        }
+
+        @Override
+        public void visit(CodeNode node) {
+            printer.print("\n<pre><code>");
+            printer.printEncoded(removeLanguageIdentifier(node.getText()));
+            printer.print("</code></pre>\n");
+        }
+
+        private String removeLanguageIdentifier(final String text) {
+            return text.replaceFirst(".*", "");
+        }
     }
 
 }
