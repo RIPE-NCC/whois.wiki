@@ -77,3 +77,10 @@ The TEST database is available via the URL:
 ### Data Model
 
 See [Whois Resources](WHOIS-REST-API-WhoisResources).
+
+
+### Update latency
+
+It could take up to 10 seconds before an update becomes visible for lookup or search operations. For non-hierarchical object types (person, role, organisation, ....), the typical latency is less than 1 second. For hierarchical object types (inet(6)num, route(6), domain), it is about 3-5 seconds on average, up to 10 seconds maximum.
+
+A way to work around this is limitation is to rely on the response of the the muting operation in REST API (PUT, POST, DELETE). These all return the object as it appears in the database in their response body after the successful update. This object is never filtered or altered in any way.
