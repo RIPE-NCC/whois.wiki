@@ -37,6 +37,7 @@ A [WhoisResource](WHOIS REST API WhoisResources) containing the object, which is
 |code|description|
 |----|-----------|
 |200|Object found for the specified key|
+|400|Bad request|
 |404|The query didn't return any valid object|
 
 #### Examples
@@ -200,6 +201,7 @@ curl 'http://rest-test.db.ripe.net/test/person/AA1-TEST?unfiltered'
 ```
 
 Example unfiltered response:
+
 ```xml
 <?xml version="1.0" ?>
 <whois-resources xmlns:xlink="http://www.w3.org/1999/xlink">
@@ -227,6 +229,27 @@ Example unfiltered response:
             <tags></tags>
         </object>
     </objects>
+    <terms-and-conditions xlink:type="locator" xlink:href="http://www.ripe.net/db/support/db-terms-conditions.pdf"/>
+</whois-resources>
+```
+
+Example bad request when source is incorrect:
+
+```sh
+curl 'http://rest.db.ripe.net/pez/person/PP1-RIPE'
+```
+
+Example response for bad request:
+
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<whois-resources xmlns:xlink="http://www.w3.org/1999/xlink">
+    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/pez/person/PP1-RIPE"/>
+    <errormessages>
+        <errormessage severity="Error" text="Invalid source '%s'">
+            <args value="pez"/>
+        </errormessage>
+    </errormessages>
     <terms-and-conditions xlink:type="locator" xlink:href="http://www.ripe.net/db/support/db-terms-conditions.pdf"/>
 </whois-resources>
 ```

@@ -18,6 +18,10 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
         <source name="..." id="...">...</source>
         <!--...more "source" elements...-->
     </sources>
+    <errormessages>
+        <errormessage severity="..." text="…">...</errormessage>
+        <!--...more "errormessage" elements...-->
+    </errormessages>
     <grs-sources>
         <source name="..." id="..." grs-id="..."/>
         <source name="..." id="..." grs-id="..."> <!--...--> </source>
@@ -50,6 +54,12 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
             { }
         ]
     },
+    "errormessages" : {
+        "errormessage" : [ 
+            { },
+            { } 
+        ]
+    },
     "grs-sources": {
         "source": [
             { },
@@ -75,7 +85,7 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
 * [tags](#tags)
 * [geolocation-attributes](#geolocation)
 * [sources](#sources) 
-* [grs-sources](#grs-sources)
+* [errorMessages](#errorMessages) 
 * [versions](#versions) 
 * [errormessages](#errormessages)
 
@@ -282,6 +292,7 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
     </version>
 </versions>
 ```
+
 ```json
 "versions" : {
     "type" : "aut-num",
@@ -297,16 +308,26 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
 
 ***
 
-* <a id="errormessages">**Errormessages**</a>: enumeration of any error messages in a response. This element will not be included in a successful response.
+* <a id="errormessages">Error messages</a>: A set of _errormessage_ containing information about the performed operation. A message concerns the operation, an object of the operation, or an attribute of an object. It has a severity (Error, Warning, Info), a text description and a set of arguments supplied to the operation.
 
-Each errormessage includes the following sub-elements:
-* Severity (Error | Warning | Info)
-* Text
-* (optional) Args (to substitute any arguments in the Text)
-
-Example request (with an invalid source):
+```xml
+<errormessages>
+    <errormessage severity="..." text="...">
+       <args value="..."/>
+       <!--...more "args" elements...-->
+    </errormessage>
+    <!--...more "errormessage" elements...-->
+</errormessages>
 ```
-curl http://rest.db.ripe.net/invalid/person/TP1-RIPE
+
+```json
+ "errormessages" : {
+     "errormessage" : [ {
+         "severity" : "...",
+         "text" : "...",
+         "args" : [ ]
+        } ]
+  }
 ```
 
 Example XML error response:

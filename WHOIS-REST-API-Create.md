@@ -77,13 +77,13 @@ curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <whois-resources xmlns:xlink="http://www.w3.org/1999/xlink">
-    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/whois/ripe?password=test"/>
+    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe?password=test"/>
     <objects>
         <object type="person">
-            <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/person/PP1-TEST"/>
-            <source id="test"/>
+            <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/person/PP1-RIPE"/>
+            <source id="ripe"/>
             <primary-key>
-                <attribute name="nic-hdl" value="PP1-TEST"/>
+                <attribute name="nic-hdl" value="PP1-RIPE"/>
             </primary-key>
             <attributes>
                 <attribute name="person" value="Pauleth Palthen"/>
@@ -93,7 +93,7 @@ curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db
                 <attribute name="mnt-by" value="OWNER-MNT" referenced-type="mntner">
                     <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/mntner/OWNER-MNT"/>
                 </attribute>
-                <attribute name="nic-hdl" value="PP1-TEST"/>
+                <attribute name="nic-hdl" value="PP1-RIPE"/>
                 <attribute name="changed" value="noreply@ripe.net 20120101"/>
                 <attribute name="remarks" value="remark"/>
                 <attribute name="source" value="RIPE"/>
@@ -176,10 +176,10 @@ curl -X POST -H "Content-Type: application/json" -H "Accept: application/json" -
                 "type": "person",
                 "link": {
                     "xlink:type": "locator",
-                    "xlink:href": "http://rest.db.ripe.net/ripe/person/PP1-TEST"
+                    "xlink:href": "http://rest.db.ripe.net/ripe/person/PP1-RIPE"
                 },
                 "source": {
-                    "id": "test"
+                    "id": "ripe"
                 },
                 "primary-key": {
                     "attribute": [
@@ -241,5 +241,157 @@ curl -X POST -H "Content-Type: application/json" -H "Accept: application/json" -
          "xlink:type": "locator",
          "xlink:href": "http://www.ripe.net/db/support/db-terms-conditions.pdf"
     }  
+}
+```
+
+* Example request body with error in source and in admin-c attribute:
+
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<whois-resources>
+<objects>
+    <object type="person">
+        <source id="INVALID_SOURCE"/>
+        <attributes>
+            <attribute name="person" value="Pauleth Palthen"/>
+            <attribute name="address" value="Singel 258"/>
+            <attribute name="phone" value="+31-1234567890"/>
+            <attribute name="e-mail" value="noreply@ripe.net"/>
+            <attribute name="admin-c" value="INVALID"/>
+            <attribute name="mnt-by" value="OWNER-MNT"/>
+            <attribute name="nic-hdl" value="PP1-RIPE"/>
+            <attribute name="changed" value="ppalse@ripe.net 20101228"/>
+            <attribute name="source" value="INVALID_SOURCE"/>
+        </attributes>
+    </object>
+</objects>
+</whois-resources>
+```
+
+* Example XML response with error in source and in admin-c attribute:
+
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<whois-resources xmlns:xlink="http://www.w3.org/1999/xlink">
+<link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/person?password=test"/>
+<objects>
+    <object type="person">
+        <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/invalid_source/person/PP1-RIPE"/>
+        <source id="invalid_source"/>
+        <primary-key>
+            <attribute name="nic-hdl" value="PP1-RIPE"/>
+        </primary-key>
+        <attributes>
+            <attribute name="person" value="Pauleth Palthen"/>
+            <attribute name="address" value="Singel 258"/>
+            <attribute name="phone" value="+31-1234567890"/>
+            <attribute name="e-mail" value="noreply@ripe.net"/>
+            <attribute name="admin-c" value="INVALID"/>
+            <attribute name="mnt-by" value="OWNER-MNT" referenced-type="mntner">
+                <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/invalid_source/mntner/OWNER-MNT"/>
+            </attribute>
+            <attribute name="nic-hdl" value="PP1-RIPE"/>
+            <attribute name="changed" value="ppalse@ripe.net 20101228"/>
+            <attribute name="source" value="INVALID_SOURCE"/>
+        </attributes>
+    </object>
+</objects>
+<errormessages>
+    <errormessage severity="Error" text="Unrecognized source: %s">
+        <args value="INVALID_SOURCE"/>
+    </errormessage>
+    <errormessage severity="Error" text="&quot;%s&quot; is not valid for this object type">
+        <attribute name="admin-c" value="INVALID"/>
+        <args value="admin-c"/>
+    </errormessage>
+</errormessages>
+<terms-and-conditions xlink:type="locator" xlink:href="http://www.ripe.net/db/support/db-terms-conditions.pdf"/>
+</whois-resources>
+```
+
+* Example JSON response with error in source and in admin-c attribute:
+
+```json
+{
+  "link" : {
+    "type" : "locator",
+    "href" : "http://rest.db.ripe.net/ripe/person?password=test"
+  },
+  "objects" : {
+    "object" : [ {
+      "type" : "person",
+      "link" : {
+        "type" : "locator",
+        "href" : "http://rest.db.ripe.net/invalid_source/person/PP1-RIPE"
+      },
+      "source" : {
+        "id" : "invalid_source"
+      },
+      "primary-key" : {
+        "attribute" : [ {
+          "name" : "nic-hdl",
+          "value" : "PP1-RIPE"
+        } ]
+      },
+      "attributes" : {
+        "attribute" : [ {
+          "name" : "person",
+          "value" : "Pauleth Palthen"
+        }, {
+          "name" : "address",
+          "value" : "Singel 258"
+        }, {
+          "name" : "phone",
+          "value" : "+31-1234567890"
+        }, {
+          "name" : "e-mail",
+          "value" : "noreply@ripe.net"
+        }, {
+          "name" : "admin-c",
+          "value" : "INVALID"
+        }, {
+          "link" : {
+            "type" : "locator",
+            "href" : "http://rest.db.ripe.net/invalid_source/mntner/OWNER-MNT"
+          },
+          "name" : "mnt-by",
+          "value" : "OWNER-MNT",
+          "referenced-type" : "mntner"
+        }, {
+          "name" : "nic-hdl",
+          "value" : "PP1-RIPE"
+        }, {
+          "name" : "changed",
+          "value" : "ppalse@ripe.net 20101228"
+        }, {
+          "name" : "source",
+          "value" : "INVALID_SOURCE"
+        } ]
+      }
+    } ]
+  },
+  "errormessages" : {
+    "errormessage" : [ {
+      "severity" : "Error",
+      "text" : "Unrecognized source: %s",
+      "args" : [ {
+        "value" : "INVALID_SOURCE"
+      } ]
+    }, {
+      "severity" : "Error",
+      "attribute" : {
+        "name" : "admin-c",
+        "value" : "INVALID"
+      },
+      "text" : "\"%s\" is not valid for this object type",
+      "args" : [ {
+        "value" : "admin-c"
+      } ]
+    } ]
+  },
+  "terms-and-conditions" : {
+    "type" : "locator",
+    "href" : "http://www.ripe.net/db/support/db-terms-conditions.pdf"
+  }
 }
 ```

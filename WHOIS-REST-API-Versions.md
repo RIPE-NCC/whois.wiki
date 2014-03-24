@@ -18,8 +18,7 @@ Lists all versions of RIPE Database object, including the date and operation for
 	
 #### Response Body
 
-A [WhoisResource](WHOIS REST API WhoisResources) containing information about updates for the requested object.
-
+A [WhoisResource](WHOIS REST API WhoisResources) containing information about updates for the requested object or the error message in case of Bad request (see [GET](WHOIS-REST-API-Lookup)).
 
 #### Status Codes
 |code|description|
