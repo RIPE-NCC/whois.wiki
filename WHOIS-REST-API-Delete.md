@@ -54,7 +54,7 @@ curl -X DELETE https://rest.db.ripe.net/ripe/person/pp1-ripe?password=123
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <whois-resources xmlns:xlink="http://www.w3.org/1999/xlink">
-    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/person/PP1-RIPE?password=test"/>
+    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/person/PP1-RIPE"/>
     <objects>
         <object type="person">
             <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/person/PP1-RIPE"/>
@@ -87,7 +87,7 @@ curl -X DELETE https://rest.db.ripe.net/ripe/person/pp1-ripe?password=123
 {
   "link" : {
     "type" : "locator",
-    "href" : "http://rest.db.ripe.net/ripe/person/PP1-RIPE?password=test"
+    "href" : "http://rest.db.ripe.net/ripe/person/PP1-RIPE"
   },
   "objects" : {
     "object" : [ {
@@ -154,7 +154,7 @@ curl -X DELETE https://rest.db.ripe.net/ripe/person/pp1-ripe?password=123
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <whois-resources xmlns:xlink="http://www.w3.org/1999/xlink">
-    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/person/PP1-RIPE?password=test"/>
+    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/person/PP1-RIPE"/>
     <objects>
         <object type="person">
             <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/person/PP1-RIPE"/>
@@ -191,7 +191,7 @@ curl -X DELETE https://rest.db.ripe.net/ripe/person/pp1-ripe?password=123
 {
   "link" : {
     "type" : "locator",
-    "href" : "http://rest.db.ripe.net/ripe/person/PP1-RIPE?password=test"
+    "href" : "http://rest.db.ripe.net/ripe/person/PP1-RIPE"
   },
   "objects" : {
     "object" : [ {
@@ -263,7 +263,7 @@ curl -X DELETE https://rest.db.ripe.net/ripe/person/pp1-ripe?password=123
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <whois-resources xmlns:xlink="http://www.w3.org/1999/xlink">
-    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/person/PP1-RIPE?password=invalid"/>
+    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/person/PP1-RIPE"/>
     <objects>
         <object type="person">
             <link xlink:type="locator" xlink:href="rest.db.ripe.net/ripe/person/PP1-RIPE"/>
@@ -305,7 +305,7 @@ curl -X DELETE https://rest.db.ripe.net/ripe/person/pp1-ripe?password=123
 {
   "link" : {
     "type" : "locator",
-    "href" : "http://rest.db.ripe.net/ripe/person/PP1-RIPE?password=invalid"
+    "href" : "http://rest.db.ripe.net/ripe/person/PP1-RIPE"
   },
   "objects" : {
     "object" : [ {
