@@ -241,7 +241,7 @@ Example XML error response:
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <whois-resources xmlns:xlink="http://www.w3.org/1999/xlink">
-    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/mntner/PP1-RIPE?password=..."/>
+    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/mntner/PP1-RIPE"/>
     <errormessages>
         <errormessage severity="Error"
                       text="Object type and key specified in URI (%s: %s) do not match the WhoisResources contents">
@@ -265,7 +265,7 @@ Example JSON error response:
 {
   "link" : {
     "type" : "locator",
-    "href" : "http://rest.db.ripe.net/ripe/mntner/PP1-RIPE?password=..."
+    "href" : "http://rest.db.ripe.net/ripe/mntner/PP1-RIPE"
   },
   "errormessages" : {
     "errormessage" : [ {
