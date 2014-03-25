@@ -77,7 +77,7 @@ curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <whois-resources xmlns:xlink="http://www.w3.org/1999/xlink">
-    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe?password=test"/>
+    <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe"/>
     <objects>
         <object type="person">
             <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/person/PP1-RIPE"/>
@@ -168,7 +168,7 @@ curl -X POST -H "Content-Type: application/json" -H "Accept: application/json" -
 {
     "link": {
         "xlink:type": "locator",
-        "xlink:href": "http://rest.db.ripe.net/ripe?password=test"
+        "xlink:href": "http://rest.db.ripe.net/ripe"
     },
     "objects": {
         "object": [
@@ -273,7 +273,7 @@ curl -X POST -H "Content-Type: application/json" -H "Accept: application/json" -
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <whois-resources xmlns:xlink="http://www.w3.org/1999/xlink">
-<link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/person?password=test"/>
+<link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/person"/>
 <objects>
     <object type="person">
         <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/invalid_source/person/PP1-RIPE"/>
@@ -315,7 +315,7 @@ curl -X POST -H "Content-Type: application/json" -H "Accept: application/json" -
 {
   "link" : {
     "type" : "locator",
-    "href" : "http://rest.db.ripe.net/ripe/person?password=test"
+    "href" : "http://rest.db.ripe.net/ripe/person"
   },
   "objects" : {
     "object" : [ {
