@@ -10,6 +10,7 @@ In general, we follow the standard Java Coding Standard: [Code Conventions for t
 
 ### Java Conventions
 * Use the final keyword on variables, so they cannot change unexpectedly (no side-effects).
+* Use static imports when it makes sense. E.g. do not use them when there are more than one libraries providing the methods you are importing.
 
 ### Commits
 * You spend hours, days before making a commit. Do spend that 30 seconds to break it into meaningful parts (e.g. using git gui).
