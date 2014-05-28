@@ -2,8 +2,8 @@ Create an object in the RIPE database.
 
 #### Locations
 
-* `https://rest.db.ripe.net/ripe`
-* `https://rest-test.db.ripe.net/test`
+* `https://rest.db.ripe.net`
+* `https://rest-test.db.ripe.net`
 
 HTTPS is mandatory.
 
