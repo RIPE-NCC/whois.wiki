@@ -49,7 +49,7 @@ A [WhoisResource](WHOIS REST API WhoisResources) containing the newly created, u
 curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db.ripe.net/ripe/person?password=...
 ```
 
-* Example XML request body:
+* Example XML request body (the content of the local file form.txt):
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
