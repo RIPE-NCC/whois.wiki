@@ -46,7 +46,7 @@ A [WhoisResource](WHOIS REST API WhoisResources) containing the newly created, u
 * Example XML Request:
 
 ```
-curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db.ripe.net/ripe/person?password=...
+curl -X POST -H "Content-Type: application/xml" --data @form.txt 'https://rest.db.ripe.net/ripe/person?password=...'
 ```
 
 * Example XML request body (the content of the local file form.txt):
@@ -107,7 +107,7 @@ curl -X POST -H "Content-Type: application/xml" --data @form.txt https://rest.db
 * Example JSON Request:
 
 ```
-curl -X POST -H "Content-Type: application/json" -H "Accept: application/json" --data @form.txt https://rest.db.ripe.net/ripe/person?password=...
+curl -X POST -H "Content-Type: application/json" -H "Accept: application/json" --data @form.txt 'https://rest.db.ripe.net/ripe/person?password=...'
 ```
 
 * JSON request body:
