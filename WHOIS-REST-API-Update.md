@@ -44,7 +44,7 @@ A [WhoisResource](WHOIS REST API WhoisResources) containing either the newly cre
 
 Example XML Request:
 ```
-curl -X PUT -H "Content-Type: application/xml" --data @form.txt https://rest.db.ripe.net/ripe/person/PP1-RIPE?password=...
+curl -X PUT -H 'Content-Type: application/xml' --data @form.txt 'https://rest.db.ripe.net/ripe/person/PP1-RIPE?password=...'
 ```
 
 Example XML request:
@@ -100,7 +100,7 @@ Example XML response:
 
 Example JSON Request:
 ```
-curl -X PUT -H "Content-Type: application/json" --data @form.txt https://rest.db.ripe.net/ripe/person/PP1-RIPE?password=...
+curl -X PUT -H 'Content-Type: application/json' --data @form.txt 'https://rest.db.ripe.net/ripe/person/PP1-RIPE?password=...'
 ```
 
 Example of a JSON request body:
@@ -233,7 +233,7 @@ Example of a JSON success response:
 Example of a bad XML request when updating a mntner object using as request the person object from the first example:
 
 ```
-curl -X PUT -H "Content-Type: application/xml" --data @form.txt https://rest.db.ripe.net/ripe/mntner/PP1-RIPE?password=...
+curl -X PUT -H 'Content-Type: application/xml' --data @form.txt 'https://rest.db.ripe.net/ripe/mntner/PP1-RIPE?password=...'
 ```
 
 Example XML error response:
@@ -256,7 +256,7 @@ Example XML error response:
 Example of a bad JSON request when updating a mntner object using as request the person object from the first example:
 
 ```
-curl -X PUT -H "Content-Type: application/json" --data @form.txt https://rest.db.ripe.net/ripe/person/PP1-RIPE?password=...
+curl -X PUT -H 'Content-Type: application/json' --data @form.txt 'https://rest.db.ripe.net/ripe/person/PP1-RIPE?password=...'
 ```
 
 Example JSON error response:
