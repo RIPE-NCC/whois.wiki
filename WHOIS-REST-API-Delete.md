@@ -46,7 +46,7 @@ A [WhoisResource](WHOIS REST API WhoisResources) containing the (filtered) delet
 
 * Example Request:
 ```
-curl -X DELETE https://rest.db.ripe.net/ripe/person/pp1-ripe?password=123
+curl -X DELETE 'https://rest.db.ripe.net/ripe/person/pp1-ripe?password=123'
 ```
 
 * Example XML Response for successful delete:
