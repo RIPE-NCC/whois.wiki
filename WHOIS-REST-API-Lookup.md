@@ -44,7 +44,7 @@ A [WhoisResource](WHOIS REST API WhoisResources) containing the object, which is
 
 Example request:
 ```sh
-curl http://rest.db.ripe.net/ripe/mntner/RIPE-DBM-MNT
+curl 'http://rest.db.ripe.net/ripe/mntner/RIPE-DBM-MNT'
 ```
 
 Example XML response:
@@ -88,7 +88,7 @@ Example XML response:
 
 Example JSON request:
 ```sh
-curl -H "Accept: application/json" http://rest.db.ripe.net/ripe/mntner/RIPE-DBM-MNT
+curl -H 'Accept: application/json' 'http://rest.db.ripe.net/ripe/mntner/RIPE-DBM-MNT'
 ```
 
 Example JSON response:
