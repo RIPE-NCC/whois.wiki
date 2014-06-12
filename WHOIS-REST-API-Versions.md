@@ -31,7 +31,7 @@ A [WhoisResource](WHOIS REST API WhoisResources) containing information about up
 
 Example Request:
 ```
-curl http://rest-test.db.ripe.net/TEST/aut-num/AS102/versions
+curl 'http://rest-test.db.ripe.net/TEST/aut-num/AS102/versions'
 ```
 
 Example XML response:
