@@ -34,7 +34,7 @@ A [WhoisResource](WHOIS REST API WhoisResources) containing the requested versio
 #### Examples
 
 ```
-curl https://rest-test.db.ripe.net/TEST/aut-num/AS102/versions/2
+curl 'https://rest-test.db.ripe.net/TEST/aut-num/AS102/versions/2'
 ```
 
 Example XML response:
