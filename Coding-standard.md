@@ -29,3 +29,8 @@ In general, we follow the standard Java Coding Standard: [Code Conventions for t
 ### IntelliJ Editor Settings
 * Settings / Code Style / Java / Wrapping / Field Annotations = 'do not wrap'
 * Settings / Code Style / Java / Imports / class count = 999, names count = 999
+
+### Git
+
+* Please use "git pull --rebase" to merge remote changes.
+* git config --global pull.rebase true
