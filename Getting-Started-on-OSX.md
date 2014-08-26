@@ -4,11 +4,7 @@
 
 ## Java
 * Download and install JDK 1.7
-* Add the following to `~/.bash_profile` (with the correct path)
-
-```bash
-export JAVA_HOME=/Library/Java/JavaVirtualMachines/<version>.jdk/Contents/Home
-````
+* Make sure that running 'java -version' reports Java 1.7.
 
 ## Maven
 * Download and install Maven 3 (http://maven.apache.org)
@@ -39,63 +35,9 @@ PS1='\u@local:\w$(__git_ps1 " (%s)")\$ '
 ## MySQL
 
 ### Installation
-* Install Mysql locally
+* Install Mysql 5.1 locally
 
-#### MacPorts (recommended)
-```bash
-sudo port install mysql5-server 
-````
-The above command requires certain components from Xcode to be installed. 
-Therefore: 
-- install Xcode from App Store.
-- Accept the License Agreement (some content is being installed when you press "accept/agree") 
-- From Xcode->Preferences->Download->Components add the Command Line Tools and press the button "Check and install now".
-- Try to port install mysql5-server again.
-
-
-
-To start MySQL at boot time (recommended)
-
-```bash
-sudo launchctl load -w /Library/LaunchDaemons/org.macports.mysql5.plist
-````
-
-or
-
-```bash
-sudo port load mysql5-server
-````
-
-
-Add aliases for starting / stopping in `~/.bash_profile` (optional)
-
-```bash
-#MySQL
-alias mysqlstart='sudo /opt/local/share/mysql5/mysql/mysql.server start'
-alias mysqlstop='sudo /opt/local/share/mysql5/mysql/mysql.server stop'
-alias mysql='mysql5'
-````
-
-```bash
-mysqlstart
-````
-#### Homebrew
-See http://mxcl.github.com/homebrew/
-
-#### Installer
-http://dev.mysql.com/doc/refman/5.1/en/macosx-installation.html
-
-Install also the MySQLStartupItem.pkg that is contained in the .dmg file. Instructions here:
-
-http://dev.mysql.com/doc/refman/5.1/en/macosx-installation-startupitem.html
-
-Start mysql server with this command:
-```bash
-sudo /Library/StartupItems/MySQLCOM/MySQLCOM start
-````
 ## Configuration
-
-If installed using MacPorts, the commands get an additional version number, e.g. `mysqladmin` becomes `mysqladmin5`
 
 * Check if MySQL is working `mysqladmin -u root -p ping`
 * Login to mysql using `mysql -u root -p`
