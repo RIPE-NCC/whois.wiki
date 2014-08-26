@@ -20,21 +20,6 @@ export MAVEN_OPTS=-Xmx1024m
  * In the shell, 'mci' can be used instead of typing 'mvn clean install'
  * Maven needs more memory by default to complete the build.
 
-### Configure a mirror close to your location
-If you have access to the ripe repository, update your maven settings in `~/.m2/settings.xml`. Create the file if it does not exist.
-
-```bash
-<settings>
-  <mirrors>
-    <mirror>
-      <id>ripe-db-repo</id>
-      <url>http://tools.db.ripe.net/artifactory/repo</url>
-      <mirrorOf>external:*</mirrorOf>
-    </mirror>
-  </mirrors>
-</settings>
-````
-
 ## Git 
 * Download and install Git (http://git-scm.com)
 
