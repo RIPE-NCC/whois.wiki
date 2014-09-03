@@ -105,21 +105,21 @@ Returns the RPSL template for given object type.
 * `http://rest-test.db.ripe.net/metadata/templates`
 * `https://rest-test.db.ripe.net/metadata/templates`
 
-#### Method: GET
+#### HTTP Method: GET
 
 #### URI Format: /metadata/templates/{objectType}
 
-#### URI Parameters
+#### URI Path Parameters
 
 |name       |description                                         |type|default|
 |-----------|----------------------------------------------------|----|-------|
 |objectType |The object type for which the template is requested |
 
-#### Response Body
+#### HTTP Response Body
 
 A [WhoisResource](WHOIS REST API WhoisResources) containing the template of the specified type.
 
-#### Status Codes
+#### HTTP Status Codes
 |code |description                             |
 |-----|----------------------------------------|
 | 200 | Request successful|
