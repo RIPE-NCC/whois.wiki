@@ -8,9 +8,9 @@
 * [Getting started with OSX](wiki/Getting-Started-on-OSX)
 * [Getting started with Ubuntu Linux](wiki/Getting-started-on-Ubuntu-Linux)
 * [Development](wiki/Development)
-* [Installation instructions](wiki/Installation-instructions)
 * [Coding Standard](wiki/Coding-standard)
 
 # Installation
 
+* [Installation instructions](wiki/Installation-instructions)
 * [Setting up a RIPE-GRS mirror](wiki/Setup-RIPE-GRS-Mirror)
