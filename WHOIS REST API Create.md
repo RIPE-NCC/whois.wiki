@@ -22,7 +22,7 @@ HTTPS is mandatory.
 |name|description|
 |----|-----------|
 |password|Password for maintainer authentication (one or more values).|
-
+|unformatted|Keep the formatting of the resource as provided in the request (spaces, end-of-lines) .|
 
 #### HTTP Request Body
 A [WhoisResource](WHOIS REST API WhoisResources) containing the object to be created.
