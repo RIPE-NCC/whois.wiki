@@ -10,3 +10,7 @@
 * [Development](wiki/Development)
 * [Installation instructions](wiki/Installation-instructions)
 * [Coding Standard](wiki/Coding-standard)
+
+# Installation
+
+* [Setting up a RIPE-GRS mirror](wiki/Setup-RIPE-GRS-Mirror)
