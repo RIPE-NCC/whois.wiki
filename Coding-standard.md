@@ -7,6 +7,7 @@ In general, we follow the standard Java Coding Standard: [Code Conventions for t
 * Use readable variable names, which are descriptive of the purpose. Rely on variable name completion of your IDE.
 * Don't embed tab characters, expand tabs to 4 spaces. No extra/trailing whitespace.
 * When in doubt, look at existing code & follow conventions.
+* Use explicit imports, not .*
 
 ### Java Conventions
 * Use the final keyword on variables, so they cannot change unexpectedly (no side-effects).
