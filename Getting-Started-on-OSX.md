@@ -72,5 +72,9 @@ Some tests need /export directory to be readable/writable by your user:
 sudo mkdir /export
 sudo chown YOUR_USERNAME /export
 ````
-
+## Logrotate
+Logrotate is no more installed by default in OSX, but you can install it using 
+```bash
+sudo port install logrotate
+```
 [Continue to Development](https://github.com/RIPE-NCC/whois/wiki/Development)
