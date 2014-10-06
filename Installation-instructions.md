@@ -1,6 +1,6 @@
 In this section we show how to make a standard setup of whois once you compiled the shaded `whois.jar`.
 
-# Requirements
+## Requirements
 
 * the shaded jar produced by release build, located at `whois-db/target/`
 * role user to run whois-server (by default, `dbase`)
@@ -12,7 +12,7 @@ In this section we show how to make a standard setup of whois once you compiled 
 * `pgrep`
 * `/usr/lib/sendmail`-compatible mailer, like exim
 
-# Setup
+## Setup
 
 * Copy `whois-db/target/whois-db-1.70.jar` to whois root directory and rename to `whois.jar`
 * Copy the files `tools/hazelcast.xml`, `tools/log4j.xml`, `tools/logrotate.conf`, `tools/whois.init` from the repo to the whois root directory
