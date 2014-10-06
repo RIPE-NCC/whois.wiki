@@ -6,7 +6,8 @@ In this section we show how to make a standard setup of whois once you compiled 
 * role user to run whois-server (by default, `dbase`)
 * whois root directory, owned by role user
 * mysql set up (for more instructions, see [Getting Started with development manuals](Home#Development))
-* `jmxterm-1.0-alpha-4-uber.jar`, downloadable from http://wiki.cyclopsgroup.org/jmxterm. For MAC OSX the 1.0-alpha-4 version of jmxterm has a problem but there is a fix here: https://github.com/jiaqi/jmxterm. You can checkout the latest version and build the jar using mvn clean package.
+* `jmxterm-1.0-alpha-4-uber.jar`, downloadable from http://wiki.cyclopsgroup.org/jmxterm. 
+   * For MAC OSX the 1.0-alpha-4 version of jmxterm has a problem but there is a fix here: https://github.com/jiaqi/jmxterm. You can checkout the latest version and build the jar using mvn clean package.
 * `logrotate`
 * `pgrep`
 * `/usr/lib/sendmail`-compatible mailer, like exim
@@ -18,6 +19,7 @@ In this section we show how to make a standard setup of whois once you compiled 
 * Copy `whois-commons/src/main/resources/whois.properties` from the repo to whois root directory and rename to `properties`
 * Adjust the configuration variables at the beginning of `whois.init` script as necessary (e.g. user, jmx port, memory usage, JVM path, etc...)
 * Adjust `properties` to match your setup (e.g. JDBC URLs, port numbers, etc...)
+   * Create the databases WHOIS_LOCAL, MAILUPDATES_LOCAL, DNSCHECK_LOCAL, ACL_LOCAL, INTERNALS_LOCAL 
 * Start whois by executing `./whois.init start`
    * If the test query for `193.0.0.1` does not result in an inetnum returned, the init script will return a failure. If your database is empty for example, this is normal. You might want to adjust the test whois query to match your needs.
 * Check `var/console.log` for errors or warnings
