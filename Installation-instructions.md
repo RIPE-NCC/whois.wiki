@@ -6,7 +6,7 @@ In this section we show how to make a standard setup of whois once you compiled 
 * role user to run whois-server (by default, `dbase`)
 * whois root directory, owned by role user
 * mysql set up (for more instructions, see [Getting Started with development manuals](Home#Development))
-* `jmxterm-1.0-alpha-4-uber.jar`, downloadable from http://wiki.cyclopsgroup.org/jmxterm
+* `jmxterm-1.0-alpha-4-uber.jar`, downloadable from http://wiki.cyclopsgroup.org/jmxterm. For MAC OSX the 1.0-alpha-4 version has a problem but there is a fix here: https://github.com/jiaqi/jmxterm
 * `logrotate`
 * `pgrep`
 * `/usr/lib/sendmail`-compatible mailer, like exim
