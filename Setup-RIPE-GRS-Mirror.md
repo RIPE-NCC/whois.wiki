@@ -30,7 +30,7 @@ whois.db.grs.slave.baseurl=jdbc:mysql://localhost/WHOIS_MIRROR
 ...
 ```
 
-Start whois, using something like the following command:
+Start whois, using either the `./whois.init start` command or something like the following command:
 
 ```
 java -Dwhois -Xms1024m -Xmx8g -XX:PermSize=256m -XX:MaxPermSize=256m -XX:+UseG1GC -Dwhois.config=properties -Dlog4j.configuration=file:log4j.xml -jar whois.jar
@@ -39,7 +39,7 @@ java -Dwhois -Xms1024m -Xmx8g -XX:PermSize=256m -XX:MaxPermSize=256m -XX:+UseG1G
 - The GRS import will run automatically every midnight. Or, connect to the process using JMX, and start the GRS import.
 
 ```
-$ java -jar jmxterm-1.0-alpha-4-uber.jar
+$ java -jar jmxterm-<version>-uber.jar
 > open <pid>
 > bean net.ripe.db.whois:name=GrsImport
 > run grsImport "RIPE-GRS" "test"
