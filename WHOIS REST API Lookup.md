@@ -34,7 +34,7 @@ Additional resources:
 A [WhoisResource](WHOIS REST API WhoisResources) containing the object, which is filtered by default.
 
 
-#### HTTP tatus Codes
+#### HTTP status Codes
 |code|description|
 |----|-----------|
 |200|Object found for the specified key|
