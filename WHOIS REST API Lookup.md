@@ -254,3 +254,9 @@ Example response for bad request:
     <terms-and-conditions xlink:type="locator" xlink:href="http://www.ripe.net/db/support/db-terms-conditions.pdf"/>
 </whois-resources>
 ```
+
+Example request with encoded query parameter:
+
+```sh
+curl 'http://rest.db.ripe.net/ripe/inetnum/193.0.0.0%20-%20193.0.7.255.json'
+```
