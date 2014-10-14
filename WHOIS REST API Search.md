@@ -20,7 +20,7 @@ None.
 #### URI Query Parameters
 |name|description            |
 |:---------------------|:-----------------------|
-| `source`               | Optional, default is RIPE for `http://rest.db.ripe.net` and TEST for `http://rest-test.db.ripe.net`. Can be subset of RIPE, TEST or GRS source names. It's possible to specify multiple sources (one source per parameter). |
+| `source`               | Optional, default is RIPE for `http://rest.db.ripe.net`. Can specify RIPE or GRS source names. It's possible to specify multiple sources (one source per parameter). The TEST datasource can only be searched at `http://rest-test.db.ripe.net`.|
 | `query-string`         | The search term. Mandatory.|
 | `inverse-attribute`    | Optional. If specified the query is an inverse lookup on the given attribute, if not specified the query is a direct lookup search.|
 | `include-tag`          | Optional. Only show RPSL objects with given tags. Can be multiple.|
