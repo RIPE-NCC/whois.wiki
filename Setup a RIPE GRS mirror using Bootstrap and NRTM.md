@@ -46,4 +46,4 @@ When the import is finished exit the jmx console, and test that it worked by exe
 telnet localhost 1043
 -s RIPE-GRS 193.0.0.1 - 193.0.7.255
 ```
-If the query is successful, we can proceed with [Setup automatic updating using NRTM|Setup automatic updating using NRTM]]. 
+If the query is successful, we can proceed with [[Setup automatic updating with NRTM]]. 
