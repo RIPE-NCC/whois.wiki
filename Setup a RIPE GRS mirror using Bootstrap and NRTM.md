@@ -1,15 +1,12 @@
+This page describes the process of loading the empty mirror database with a nightly export of the RIPE database.
+
 - First follow the whois [[installation instructions|installation instructions]] here, to have a working whois installation. 
-
 - Create a LOCAL database, and a WHOIS_MIRROR_RIPE_GRS database, and create tables in both using the whois_schema.sql script.
-
 - Download a snapshot of the RIPE DB here: ftp://ftp.ripe.net/ripe/dbase/ripe.db.gz
 - Save the serial number that corresponds to the above snapshot from here: ftp://ftp.ripe.net/ripe/dbase/RIPE.CURRENTSERIAL
-
  -  Both snapshot and RIPE.CURRENTSERIAL are updated every night. 
  -  If you want to use automatic updates using NRTM, the dump should be at most 2 weeks old.
-
 - Configure the properties file as follows (you will need to customise the example whois.properties):
-
 ```
 whois.source=LOCAL
 …
@@ -23,7 +20,6 @@ grs.import.sources=
 # NRTM client
 nrtm.import.enabled=false
 nrtm.import.sources=
-
 ...
 whois.db.master.url=jdbc:log:mysql://localhost/LOCAL;driver=com.mysql.jdbc.Driver
 ...
@@ -32,10 +28,8 @@ whois.db.slave.url=jdbc:mysql://localhost/LOCAL
 whois.db.grs.master.baseurl=jdbc:mysql://localhost/WHOIS_MIRROR
 whois.db.grs.slave.baseurl=jdbc:mysql://localhost/WHOIS_MIRROR
 ```
-
 - Start the whois server using `./whois.init start`
 - Initiate the loading of the dump file using the Bootstrap command from JMX. The import could take several hours.
-
 ```
 ./whois.init jmx
 bean net.ripe.db.whois:name=Bootstrap
