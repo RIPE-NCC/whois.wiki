@@ -1,0 +1,42 @@
+## Setup automatic updating using NRTM 
+
+This page describes how to enable automatic updating of your mirror database from RIPE using NRTM. You can find more information here http://www.ripe.net/data-tools/db/nrtm-mirroring.
+
+Pre-conditions:
+- you have a working installation of whois 
+- you have already imported an export from the RIPE Database using [[bootsrap]]
+- you have kept the RIPE.CURRENTSERIAL that corresponds to the snapshot you downloaded.
+
+Steps
+
+- Stop whois using `./whois.init stop`
+- change the properties as follows:
+
+```
+# NRTM client
+nrtm.import.enabled=true
+nrtm.import.sources=RIPE-GRS
+nrtm.import.RIPE-GRS.source=RIPE
+nrtm.import.RIPE-GRS.host=whois.ripe.net
+nrtm.import.RIPE-GRS.port=4444
+```
+- Update the last serial number in the mirrored database with RIPE.CURRENTSERIAL the using the following commands:
+
+```sql
+mysql -udbint -p
+USE WHOIS_MIRROR_RIPE_GRS;
+SELECT max(serial_id) AS max_serial_id FROM serials;
+
+## copy the result of the previous query and use it to the following query:
+UPDATE serials SET serial_id = RIPE.CURRENTSERIAL WHERE serial_id = max_serial_id;
+ALTER TABLE serials AUTO_INCREMENT = RIPE.CURRENTSERIAL;
+```
+
+- Start whois using `./whois.init start` and check the ouput (var/console.log) for updates. 
+
+- test that it worked by executing a query using telnet:
+```
+telnet localhost 1043
+-s RIPE-GRS 193.0.0.1 - 193.0.7.255
+```
+
