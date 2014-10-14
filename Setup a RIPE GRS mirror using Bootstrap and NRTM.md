@@ -1,4 +1,3 @@
-
 - First follow the whois [[installation instructions|installation instructions]] here, to have a working whois installation. 
 
 - Create a LOCAL database, and a WHOIS_MIRROR_RIPE_GRS database, and create tables in both using the whois_schema.sql script.
@@ -48,4 +47,4 @@ When the import is finished exit the jmx console, and test that it worked by exe
 telnet localhost 1043
 -s RIPE-GRS 193.0.0.1 - 193.0.7.255
 ```
-If the query is successful, we can proceed with [[setting up NRTM client]]. 
+If the query is successful, we can proceed with [[Setup automatic updating using NRTM]]. 
