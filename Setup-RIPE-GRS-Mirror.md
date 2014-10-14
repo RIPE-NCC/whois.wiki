@@ -2,8 +2,6 @@ How to configure a RIPE-GRS mirror.
 
 - First follow the whois [[installation instructions|installation instructions]] here, to have a working whois installation. 
 
-- Clone the whois repository and create a release build using 'mvn clean install -Prelease', the whois shaded jar is in whois-db/target.
-
 - Create a LOCAL database, and a WHOIS_MIRROR_RIPE_GRS database, and create tables in both using the whois_schema.sql script.
 
 - Configure the properties file as follows (you will need to customise the example whois.properties):
