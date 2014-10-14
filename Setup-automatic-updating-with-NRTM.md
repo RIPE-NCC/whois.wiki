@@ -2,12 +2,12 @@
 
 This page describes how to enable automatic updating of your mirror database from RIPE using NRTM. You can find more information here http://www.ripe.net/data-tools/db/nrtm-mirroring.
 
-Pre-conditions:
+**Pre-conditions:**
 - you have a working installation of whois 
-- you have already imported an export from the RIPE Database using [[bootsrap]]
+- you have already imported an export from the RIPE Database using [[Setup a RIPE GRS mirror using Bootstrap and NRTM|Setup a RIPE GRS mirror using Bootstrap and NRTM]]
 - you have kept the RIPE.CURRENTSERIAL that corresponds to the snapshot you downloaded.
 
-Steps
+**Steps**
 
 - Stop whois using `./whois.init stop`
 - change the properties as follows:
