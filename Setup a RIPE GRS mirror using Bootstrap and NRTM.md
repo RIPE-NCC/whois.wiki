@@ -1,5 +1,3 @@
-## Set up a RIPE-GRS mirror using Bootstrap and NRTM
-
 
 - First follow the whois [[installation instructions|installation instructions]] here, to have a working whois installation. 
 
