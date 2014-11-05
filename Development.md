@@ -65,4 +65,4 @@ find . -type d -name '.idea' -print0 | xargs -0 rm -rf
 
 * Appearance -> Show tool window bars \[on\]
 * Project Settings -> Compiler -> Compile independent modules in parallel \[off\] (to prevent "Internal AspectJ compiler error")
- 
+* Editor -> General -> Strip spaces on save (All)
