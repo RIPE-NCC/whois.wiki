@@ -38,6 +38,7 @@ PS1='\u@local:\w$(__git_ps1 " (%s)")\$ '
 * Install Mysql 5.1 locally
 
 ## Configuration
+* Copy tools/ripedb.cnf to /etc/mysql/conf.d and restart mysql.
 
 * Check if MySQL is working `mysqladmin -u root -p ping`
 * Login to mysql using `mysql -u root -p`
