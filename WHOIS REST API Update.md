@@ -45,7 +45,7 @@ A [WhoisResource](WHOIS REST API WhoisResources) containing either the newly cre
 
 Example XML Request:
 ```
-curl -X PUT -H 'Content-Type: application/xml' --data @form.txt 'https://rest.db.ripe.net/ripe/person/PP1-RIPE?password=...'
+curl -X PUT -H 'Content-Type: application/xml' 'Acceot:application/xml' --data @form.txt 'https://rest.db.ripe.net/ripe/person/PP1-RIPE?password=...'
 ```
 
 Example XML request:
