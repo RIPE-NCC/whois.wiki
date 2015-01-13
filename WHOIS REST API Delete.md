@@ -25,6 +25,7 @@ HTTPS is mandatory.
 |----|-----------|
 |password|Password for maintainer authentication (one or more values). Mandatory.|
 |reason|Reason for deleting given object. Optional.|
+|dryrun|Optional. Perform validation but don't delete the object. |
 
 #### HTTP Request Body
 
@@ -380,4 +381,12 @@ curl -X DELETE 'https://rest.db.ripe.net/ripe/person/pp1-ripe?password=123'
     "href" : "http://www.ripe.net/db/support/db-terms-conditions.pdf"
   }
 }
+```
+* Example dryrun requests:
+
+```
+curl -X DELETE 'https://rest.db.ripe.net/ripe/person/TP1-RIPE?dryrun=yes&password=...'
+
+curl -X PUT --data @form.txt 'https://rest.db.ripe.net/ripe/person/TP1-RIPE?dryrun=true&password=...'
+curl -X PUT --data @form.txt 'https://rest.db.ripe.net/ripe/person/TP1-RIPE?dryrun=&password=...'
 ```
