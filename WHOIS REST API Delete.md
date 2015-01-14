@@ -385,8 +385,7 @@ curl -X DELETE 'https://rest.db.ripe.net/ripe/person/pp1-ripe?password=123'
 * Example dryrun requests:
 
 ```
-curl -X DELETE 'https://rest.db.ripe.net/ripe/person/TP1-RIPE?dryrun=yes&password=...'
+curl -X PUT --data @form.txt 'https://rest.db.ripe.net/ripe/person/TP1-RIPE?dryrun&password=...'
 
 curl -X PUT --data @form.txt 'https://rest.db.ripe.net/ripe/person/TP1-RIPE?dryrun=true&password=...'
-curl -X PUT --data @form.txt 'https://rest.db.ripe.net/ripe/person/TP1-RIPE?dryrun=&password=...'
 ```

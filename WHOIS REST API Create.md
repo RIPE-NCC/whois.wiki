@@ -399,8 +399,7 @@ curl -X POST -H 'Content-Type: application/json' -H 'Accept: application/json' -
 * Example dryrun requests:
 
 ```
-curl -X POST --data @form.txt 'https://rest.db.ripe.net/ripe/person?dryrun=yes&password=...'
+curl -X POST --data @form.txt 'https://rest.db.ripe.net/ripe/person?dryrun&password=...'
 
 curl -X POST --data @form.txt 'https://rest.db.ripe.net/ripe/person?dryrun=true&password=...'
-curl -X POST --data @form.txt 'https://rest.db.ripe.net/ripe/person?dryrun=&password=...'
 ```
