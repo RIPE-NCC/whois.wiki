@@ -23,7 +23,7 @@ HTTPS is mandatory.
 |----|-----------|
 |password|Password for maintainer authentication (one or more values).|
 |unformatted|Keep the formatting of the resource as provided in the request (spaces, end-of-lines).|
-|dryrun|Optional. Perform validation but don't save the update. |
+|dry-run|Optional. Perform validation but don't perform the update. |
 
 #### HTTP Request Body
 A [WhoisResource](WHOIS REST API WhoisResources) containing the new version of the specified objects.
@@ -286,10 +286,10 @@ Example JSON error response:
   }
 }
 ```
-* Example dryrun requests:
+* Example dry-run requests:
 
 ```
-curl -X PUT --data @form.txt 'https://rest.db.ripe.net/ripe/person/TP1-RIPE?dryrun&password=...'
+curl -X PUT --data @form.txt 'https://rest.db.ripe.net/ripe/person/TP1-RIPE?dry-run&password=...'
 
-curl -X PUT --data @form.txt 'https://rest.db.ripe.net/ripe/person/TP1-RIPE?dryrun=true&password=...'
+curl -X PUT --data @form.txt 'https://rest.db.ripe.net/ripe/person/TP1-RIPE?dry-run=true&password=...'
 ```
