@@ -3,6 +3,9 @@
 
 - Create a LOCAL database, and a WHOIS_MIRROR_RIPE_GRS database, and create tables in both using the whois_schema.sql script.
 
+  - The LOCAL database will be used for any local changes.
+  - The WHOIS_MIRROR_RIPE_GRS database will be used for the mirror data.
+
 - Configure the properties file as follows (you will need to customise the example whois.properties):
 
 ```
