@@ -1,5 +1,5 @@
 
-- First follow the whois [[installation instructions|installation instructions]] here, to have a working whois installation. 
+- First follow the whois [[installation instructions|installation instructions]], to have a working whois installation. 
 
 - Create a LOCAL database, and a WHOIS_MIRROR_RIPE_GRS database, and create tables in both using the whois_schema.sql script.
 
