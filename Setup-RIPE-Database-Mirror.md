@@ -1,6 +1,6 @@
 There are two ways to set up a mirror of the RIPE database.
 
-1. Using [[GRS import|Setup a RIPE GRS mirror using GRS Import]]. 
+1. Using [[GRS import|Setup a RIPE Database mirror using GRS Import]]. 
   
   The GRS Import method gets updates once per day.
 
