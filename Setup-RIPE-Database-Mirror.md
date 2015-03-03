@@ -1,7 +1,5 @@
 There are two ways to set up a mirror of the RIPE database.
 
-Please note that running your own mirror is not supported!
-
 1. Using [[GRS import|Setup a RIPE GRS mirror using GRS Import]]. 
   
   The GRS Import method gets updates once per day.
@@ -9,3 +7,6 @@ Please note that running your own mirror is not supported!
 2. Using [[Bootstrap and NRTM|Setup a RIPE-GRS mirror using Bootstrap and NRTM]]. 
   
   With this method the mirror database gets updated in near real time. You must be a RIPE member, and to sign an NRTM Mirroring agreement. (http://www.ripe.net/data-tools/db/nrtm-mirroring).
+
+
+Please note that running your own mirror is not supported!
