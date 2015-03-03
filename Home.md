@@ -13,4 +13,4 @@
 # Installation
 
 * [Installation instructions](wiki/Installation-instructions)
-* [Setting up a mirror of the RIPE database](wiki/Setup-RIPE-GRS-Mirror)
+* [Setting up a mirror of the RIPE database](wiki/Setup-RIPE-Database-Mirror)
