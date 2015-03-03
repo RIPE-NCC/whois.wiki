@@ -1,6 +1,6 @@
 There are two ways to set up a mirror of the RIPE database.
 
-Please note that running your own mirror is unsupported!
+Please note that running your own mirror is not supported!
 
 1. Using [[GRS import|Setup a RIPE GRS mirror using GRS Import]]. 
   
