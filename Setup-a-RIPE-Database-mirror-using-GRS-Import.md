@@ -1,4 +1,3 @@
-How to configure a RIPE Database mirror using GRS Import.
 
 - First follow the whois [[installation instructions|installation instructions]] here, to have a working whois installation. 
 
