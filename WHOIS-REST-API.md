@@ -68,7 +68,7 @@ For more details, see [Whois Resources](WHOIS-REST-API-WhoisResources).
 
 Please take into account the following points to avoid unexpected encoding behaviour:
 * The database currently supports latin1_swedish_ci collation. It is supposed to support all ISO/IEC_8859-1 character set (http://en.wikipedia.org/wiki/ISO/IEC_8859-1). This includes the basic and also extended ASCII characters (e.g. Å, ç etc.)
-* If input is UTF-8, then the characters are converted to ISO-8859-1, and if this is not successful, question marks replace the unsupported characters. In this case a warning is NOT included in the response. This will be added in one of the next releases.
+* If input is UTF-8, then the characters are converted to ISO-8859-1, and if this is not successful, question marks replace the unsupported characters. In this case a warning is NOT always included in the response. This will be added in one of the next releases.
 Unrecognised encodings that cannot be converted to latin-1 will result in an unsuccessful operation.
 * In general, for successful create/update operations, in every interface, the response object will always be the one contained in the input. To be absolutely certain of what's stored in the database, do a follow-up query. This is because some non latin-1 characters may be converted and generated attributes can be updated. This was a design decision to increase the performance of the updates.
 * The response will be in UTF-8. 
