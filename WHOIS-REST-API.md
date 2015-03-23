@@ -64,6 +64,20 @@ If the request fails, any error messages will be returned in the response body, 
 
 For more details, see [Whois Resources](WHOIS-REST-API-WhoisResources).
 
+### Response Encoding
+
+Please take into account the following points to avoid unexpected encoding behaviour:
+* The database currently supports latin1_swedish_ci collation. It is supposed to support all ISO/IEC_8859-1 character set (http://en.wikipedia.org/wiki/ISO/IEC_8859-1). This includes the basic and also extended ASCII characters (e.g. Å, ç etc.)
+* If input is UTF-8, then the characters are converted to ISO-8859-1, and if this is not successful, question marks are in place of unsupported characters. 
+Unrecognised encodings that cannot be converted to latin1 will result in unsuccessful operation.
+* In general, in successful create/update operations, in every interface, the response object will **NOT** be the object in the database, but the input object instead. This means that if some characters where converted, or if some generated attributes where automatically updated by the system, the only way for the client to see them, is with a follow-up query. This is the trade-off for increased performance in updates.
+* The response is in UTF-8.
+
+
+Remaining issues:
+* When non latin1 characters are converted to ‘?’, a warning is NOT included in the response. This will be added in one of the next releases.
+* Updates using REST, follow the above rules. However if the input is in latin1 (not UTF8) and contains characters that belong to the extended ASCII charset, (e.g.  Å, ç) then the update fails. This is because of a limitation of the jersey library we use to handle the updates. Until this is fixed, you can use UTF8 encoding for the latin1 charset, or use the basic ASCII characters in the object content or use Syncupdates.
+
 ### Environments
 
 The RIPE database is available via the URL:
