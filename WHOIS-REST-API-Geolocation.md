@@ -28,7 +28,7 @@ None.
 
 A [WhoisResource](WHOIS REST API WhoisResources) containing locator URIs to matching objects.
 
-If an error occurs while handling the request, the response error will be in plaintext.
+For non-200 OK responses, the response body will be in plaintext.
 
 #### HTTP Status Codes
 |code|description|
