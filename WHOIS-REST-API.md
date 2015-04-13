@@ -67,14 +67,13 @@ For more details, see [Whois Resources](WHOIS-REST-API-WhoisResources).
 ### Request / Response Encoding
 
 Please take into account the following points to avoid unexpected encoding behaviour:
-* The database currently supports latin1_swedish_ci collation. It is supposed to support all ISO/IEC_8859-1 character set (http://en.wikipedia.org/wiki/ISO/IEC_8859-1). This includes the basic and also extended ASCII characters (e.g. Å, ç etc.)
-* If input is UTF-8, then the characters are converted to ISO-8859-1, and if this is not successful, question marks replace the unsupported characters. In this case a warning is NOT always included in the response. This will be added in one of the next releases.
-Unrecognised encodings that cannot be converted to latin-1 will result in an unsuccessful operation.
-* In general, for successful create/update operations, in every interface, the response object will always be the one contained in the input. To be absolutely certain of what's stored in the database, do a follow-up query. This is because some non latin-1 characters may be converted and generated attributes can be updated. This was a design decision to increase the performance of the updates.
-* The response will be in UTF-8. 
-* To increase success rate of updates, use UTF-8 encoded inputs. If the input contains characters that belong to the extended ASCII charset, (e.g.  Å, ç) and input is not UTF-8 encoded, the update fails. This is because of a limitation of the jersey library we use to handle the updates. Alternatively, use the basic ASCII characters in the object content or use Syncupdates which accepts latin-1 encoding.
-
- 
+* Objects are stored using the latin-1 (ISO-8859-1) character set.
+* If the request character set is not latin-1, then the request body is converted to latin-1. A question mark character ('?' or 0x3F) is used as a replacement character, if the character is outside the latin-1 character set.
+* The response should contain a warning, if conversion was necessary. (Ref. known issue #291).
+* Unrecognised encodings that cannot be converted to latin-1 will result in an unsuccessful operation.
+* To be absolutely certain of what was stored in the database, do a follow-up query.
+* The REST API response will be in UTF-8. 
+* We recommend to use UTF-8 character encoding in all REST API requests, but restrict to valid latin-1 characters.
 
 ### Environments
 
