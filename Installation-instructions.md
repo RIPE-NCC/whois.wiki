@@ -20,7 +20,7 @@ In this section we show how to make a standard setup of whois once you compiled 
 * Copy `whois-commons/src/main/resources/whois.properties` from the repo to whois root directory and rename to `properties`
 * Adjust the configuration variables at the beginning of `whois.init` script as necessary (e.g. user, jmx port, memory usage, JVM path, etc...)
 * Adjust `properties` to match your setup (e.g. JDBC URLs, port numbers, etc...)
-   * Create the databases WHOIS_LOCAL, MAILUPDATES_LOCAL, dnscheck_local, ACL_LOCAL, INTERNALS_LOCAL 
+   * Create the databases LOCAL, MAILUPDATES_LOCAL, dnscheck_local, ACL_LOCAL, INTERNALS_LOCAL 
    * For each of the above databases, run the <database>_schema.sql scripts found in ./whois/whois-commons/src/main/resources/ 
 * Start whois by executing `./whois.init start`
    * If the test query for `193.0.0.1` does not result in an inetnum returned, the init script will return a failure. If your database is empty for example, this is normal. You might want to adjust the test whois query to match your needs.
