@@ -30,11 +30,13 @@ whois.db.grs.slave.baseurl=jdbc:mysql://localhost/WHOIS_MIRROR
 ```
 - Start the whois server using `./whois.init start`
 - Initiate the loading of the dump file using the Bootstrap command from JMX. The import could take several hours.
+  - if jmxterm complains about JDK version or similar, check the [[Installation-instructions]] because it could be a bug in jmxterm.
 ```
 ./whois.init jmx
 bean net.ripe.db.whois:name=Bootstrap
 run loadDump initialimport <path to ripe.db.gz>
 ```
+
 When the import is finished exit the jmx console, and test that it worked by executing a query using telnet:
 ```
 telnet localhost 1043
