@@ -36,9 +36,21 @@ ALTER TABLE serials AUTO_INCREMENT = RIPE.CURRENTSERIAL;
 
 - Start whois using `./whois.init start` and check the ouput (var/console.log) for updates. 
 
-- test that it worked by executing a query using telnet:
+you should see a log line like this:
+```
+2015-08-21 15:47:14,908 INFO  [NrtmClientFactory] Connected to whois.ripe.net:4444
+```
+if the above line is repeated multiple times, something is wrong. please stop the whois server.
+
+- test that it worked by executing a query on the mirrored source using telnet:
 ```
 telnet localhost 1043
 -s RIPE-GRS 193.0.0.1 - 193.0.7.255
+```
+
+or by checking that the max(serial_id) in the database is bigger than RIPE.CURRENTSERIAL
+```
+mysql -udbint -p
+select max(serial_id) from WHOIS_MIRROR_RIPE_GRS.serials
 ```
 
