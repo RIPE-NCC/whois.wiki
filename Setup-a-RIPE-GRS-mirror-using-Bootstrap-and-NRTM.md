@@ -36,10 +36,29 @@ whois.db.grs.slave.baseurl=jdbc:mysql://localhost/WHOIS_MIRROR
 bean net.ripe.db.whois:name=Bootstrap
 run loadDump initialimport <path to ripe.db.gz>
 ```
-
-When the import is finished exit the jmx console, and test that it worked by executing a query using telnet:
+- When the import is finished exit the jmx console, and test that it worked by executing a query using telnet:
 ```
+telnet localhost 1043
+193.0.0.1 - 193.0.7.255
+```
+The above jmx call will load the LOCAL database with the snapshot of the objects from the FTP dump.
+
+- Now you need to stop the server and copy the LOCAL database to WHOIS_MIRROR_RIPE_GRS. This step is important because you cannot mirror a remote database directly to the main source (LOCAL)
+
+```
+./whois.init stop
+mysqldump -uUSER -pPASSWORD  LOCAL > LOCAL.sql
+mysql -uUSER -pPASSWORD WHOIS_MIRROR_RIPE_GRS < LOCAL.sql
+```
+
+- Start the server and check that the mirrored source is working:
+
+```
+./whois.init start
+<wait>
 telnet localhost 1043
 -s RIPE-GRS 193.0.0.1 - 193.0.7.255
 ```
-If the query is successful, we can proceed with [[Setup automatic updating with NRTM]]. 
+
+- If the query is successful, we can proceed with [[Setup automatic updating with NRTM]]. 
+
