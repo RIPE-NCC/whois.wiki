@@ -46,8 +46,8 @@ The above jmx call will load the LOCAL database with the snapshot of the objects
 - Now you need to stop the server and copy the LOCAL database to WHOIS_MIRROR_RIPE_GRS. 
 ```
 ./whois.init stop
-mysqldump -uUSER -pPASSWORD  LOCAL > LOCAL.sql
-mysql -uUSER -pPASSWORD WHOIS_MIRROR_RIPE_GRS < LOCAL.sql
+mysqldump -udbint -p  LOCAL > LOCAL.sql
+mysql -udbint -p WHOIS_MIRROR_RIPE_GRS < LOCAL.sql
 ```
   - The above steps are important because you cannot mirror a remote database directly to the main source (LOCAL), and also you cannot load directly with the JMX call an FTP dump to the mirrored database. 
   - The mirrored content has to be persisted to WHOIS_MIRROR_grs.source, in our case WHOIS_MIRROR_RIPE_GRS. 
