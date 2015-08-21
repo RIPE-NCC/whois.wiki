@@ -11,6 +11,10 @@ This page describes how to enable automatic updating of your mirror database fro
 - change the properties as follows:
 
 ```
+# NRTM server
+nrtm.enabled=false
+nrtm.update.interval=15
+
 # NRTM client
 nrtm.import.enabled=true
 nrtm.import.sources=RIPE-GRS
