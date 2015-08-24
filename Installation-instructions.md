@@ -2,6 +2,7 @@ In this section we show how to make a standard setup of whois once you compiled 
 
 ## Requirements
 
+* A server with 8GB RAM, 8GB swap, and 120GB disk space is recommended to run Whois.
 * the shaded jar produced by release build, located at `whois-db/target/`
 * create a role user to run whois server (by default, `dbase`)
 * whois root directory, owned by role user
