@@ -10,4 +10,4 @@ There are two ways to set up a mirror of the RIPE database.
 
 A server with 16GB RAM, 8 GB swap, and 160GB disk space is recommended for mirroring.
 
-Please note that running your own mirror is not supported!
+*Please note that running your own mirror is not supported!*
