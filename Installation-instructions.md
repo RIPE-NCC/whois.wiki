@@ -3,7 +3,7 @@ In this section we show how to make a standard setup of whois once you compiled 
 ## Requirements
 
 * the shaded jar produced by release build, located at `whois-db/target/`
-* role user to run whois-server (by default, `dbase`)
+* create a role user to run whois server (by default, `dbase`)
 * whois root directory, owned by role user
 * mysql set up (for more instructions, see [Getting Started with development manuals](Home#Development))
 * `jmxterm-1.0-alpha-4-uber.jar`, downloadable from http://wiki.cyclopsgroup.org/jmxterm. 
@@ -11,7 +11,6 @@ In this section we show how to make a standard setup of whois once you compiled 
 * `logrotate`
 * `pgrep`
 * `/usr/lib/sendmail`-compatible mailer, like exim
-* Server should have at least 16GB RAM, 8 GB Swap, 160GB disk space
 
 ## Setup
 * create a "fat"/shaded  jar using:
