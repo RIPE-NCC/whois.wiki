@@ -11,6 +11,7 @@ In this section we show how to make a standard setup of whois once you compiled 
 * `logrotate`
 * `pgrep`
 * `/usr/lib/sendmail`-compatible mailer, like exim
+* Server should have at least 16GB RAM, 8 GB Swap, 160GB disk space
 
 ## Setup
 * create a "fat"/shaded  jar using:
