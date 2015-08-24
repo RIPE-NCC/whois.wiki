@@ -8,5 +8,6 @@ There are two ways to set up a mirror of the RIPE database.
   
   With this method the mirror database gets updated in near real time. You must be a RIPE member, and to sign an NRTM Mirroring agreement. (http://www.ripe.net/data-tools/db/nrtm-mirroring).
 
+A server with 16GB RAM, 8 GB swap, and 160GB disk space is recommended for mirroring.
 
 Please note that running your own mirror is not supported!
