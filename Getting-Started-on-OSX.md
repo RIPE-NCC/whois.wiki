@@ -35,7 +35,11 @@ PS1='\u@local:\w$(__git_ps1 " (%s)")\$ '
 ## MySQL
 
 ### Installation
-* Install Mysql 5.1 locally
+There are multiple ways to install MySQL on OS X, we will cover how to do this with Brew (http://brew.sh).
+Since MySQL5.1 is not the latest MySQL version on Brew there there is an extra step you will need to in order to create the necessary symlinks.
+* `brew install homebrew/version/mysql51`
+* `brew link mysql51 —force`
+Brew will provide you with the steps required for initial base configuration of MySQL.
 
 ## Configuration
 * Copy tools/ripedb.cnf to /etc/mysql/conf.d and restart mysql.
