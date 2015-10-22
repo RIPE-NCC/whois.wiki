@@ -32,7 +32,7 @@ export MAVEN_OPTS=-Xmx1024m
 PS1='\u@local:\w$(__git_ps1 " (%s)")\$ '
 ````
 
-## MySQL
+## MySQL 5.1
 
 ### Installation
 There are multiple ways to install MySQL on OS X, we will cover how to do this with Brew (http://brew.sh).
