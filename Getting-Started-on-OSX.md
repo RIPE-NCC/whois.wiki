@@ -57,7 +57,7 @@ Logout with `CTRL+D`
 
 
 Also:
-* Copy tools/ripedb.cnf to /etc/mysql/conf.d and restart mysql.
+* Copy tools/ripedb.cnf to /etc/mysql/conf.d and restart mysql (This file is in the Whois GIT repository, skip to https://github.com/RIPE-NCC/whois/wiki/Development for details)
 * If at one point there is a problem from mysql like 'too many open files' then edit the file sysctl.conf under /etc (or create if it does not exist):
 
 ```bash
