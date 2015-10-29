@@ -56,7 +56,7 @@ select max(serial_id) from WHOIS_MIRROR_RIPE_GRS.serials
 
 **NRTM and Keepalive**
 
-There is no support in the NRTM protocol for polling, so a client or server may not detect a socket disconnection for some time. Clients should set the TCP socket option SO_KEEPALIVE to enable the standard TCP keepalive mechanism. Clients should also set the platform-specific keepalive interval, as the default is very long (2 hours or so). Do not change this interval on a system-wide basis.
+There is no support in the NRTM protocol for polling, so a client or server may not detect a socket disconnection for some time. Clients should set the TCP socket option SO_KEEPALIVE to enable the standard TCP keepalive mechanism. Clients should also set the platform-specific keepalive interval, as the system-wide default is very long.
 * Linux
 ** set TCP_KEEPINTVL socket option.
 ** System-wide default is 2 hours (read the current value in seconds using cat /proc/sys/net/ipv4/tcp_keepalive_time).
