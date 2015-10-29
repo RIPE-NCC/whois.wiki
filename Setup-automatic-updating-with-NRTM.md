@@ -60,18 +60,12 @@ There is no support in the NRTM protocol for polling, so a client or server may 
 
 * Linux
  * set TCP_KEEPINTVL socket option.
- * System-wide default is 2 hours. Read the current value in seconds using:
-```
-cat /proc/sys/net/ipv4/tcp_keepalive_time
-```
+ * System-wide default is 2 hours. Read the current value in seconds using: cat /proc/sys/net/ipv4/tcp_keepalive_time
  * Ref: http://www.manpages.info/linux/tcp.7.html
 
 * OSX 
  * set TCP_KEEPALIVE socket option.
- * System-wide default is 2 hours. Read the current value in ms using:
-```
-/usr/sbin/sysctl net.inet.tcp.keepidle
-```
+ * System-wide default is 2 hours. Read the current value in ms using: /usr/sbin/sysctl net.inet.tcp.keepidle
  * Ref: https://developer.apple.com/library/mac/documentation/Darwin/Reference/ManPages/man4/tcp.4.html
 
 * Windows
