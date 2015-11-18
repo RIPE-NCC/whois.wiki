@@ -21,6 +21,7 @@ In this section we show how to make a standard setup of whois once you compiled 
 * Copy `whois-commons/src/main/resources/whois.properties` from the repo to whois root directory and rename to `properties`
 * Adjust the configuration variables at the beginning of `whois.init` script as necessary (e.g. user, jmx port, memory usage, JVM path, etc...)
 * Adjust `properties` to match your setup (e.g. JDBC URLs, port numbers, etc...)
+   * for the example below we use port.query=1043 and port.api=1080
    * Create the databases LOCAL, MAILUPDATES_LOCAL, dnscheck_local, ACL_LOCAL, INTERNALS_LOCAL 
    * For each of the above databases, run the <database>_schema.sql scripts found in ./whois/whois-commons/src/main/resources/ 
 * Start whois by executing `./whois.init start`
@@ -30,3 +31,30 @@ In this section we show how to make a standard setup of whois once you compiled 
 * Every 4 hours you'll get the latest lines in `var/console.log` sent to the `OPEREMAIL` defined in the init script
 * Use `./whois.init stop` to stop the server
 * Use `./whois.init jmx` to access the administrative interface exported via JMX
+
+Load local whois with initial test content
+* copy the file `whois-scheduler/src/test/resources/TEST.db` to the whois root directory
+  * The file TEST.db contains an initial set of RPSL objects used for testing purposes.
+* make sure that in properties the port.query and port.api are not zero (e.g. 1043, 1080 respectively).
+* make sure that in properties source=TEST
+* while the server is running, use JMX to load the database with the content of TEST.db:
+```
+./whois.init jmx
+bean net.ripe.db.whois:name=Bootstrap
+run loadDump comment TEST.db
+```
+* When the import is finished you should see a message in output like `220 succeeded` (objects)
+* exit the jmx console, and test that it worked by executing a query using telnet:
+```
+telnet localhost 1043
+10.11.11.0
+```
+test the REST API with curl:
+```
+curl http://localhost:1080/whois/test/inetnum/10.11.11.0/24
+```
+or 
+```
+curl http://localhost:1080/whois/test/mntner/TEST-DBM-MNT?password=emptypassword
+```
+you can check the instructions in [WHOIS-REST-API] for more info about the REST API
