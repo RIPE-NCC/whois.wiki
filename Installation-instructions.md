@@ -32,11 +32,11 @@ In this section we show how to make a standard setup of whois once you compiled 
 * Use `./whois.init stop` to stop the server
 * Use `./whois.init jmx` to access the administrative interface exported via JMX
 
-Load local whois with initial test content
+## Load local whois with initial test content
+* for testing purposes, use `source=TEST` in the `properties` file
+* make sure that in `properties` the `port.query` and `port.api` are not zero (e.g. 1043, 1080 respectively).
 * copy the file `whois-scheduler/src/test/resources/TEST.db` to the whois root directory
   * The file TEST.db contains an initial set of RPSL objects used for testing purposes.
-* make sure that in properties the port.query and port.api are not zero (e.g. 1043, 1080 respectively).
-* make sure that in properties source=TEST
 * while the server is running, use JMX to load the database with the content of TEST.db:
 ```
 ./whois.init jmx
@@ -57,4 +57,4 @@ or
 ```
 curl http://localhost:1080/whois/test/mntner/TEST-DBM-MNT?password=emptypassword
 ```
-you can check the instructions in [WHOIS-REST-API] for more info about the REST API
+you can check the instructions in [[WHOIS-REST-API]] for more info about the REST API
