@@ -53,11 +53,11 @@ test the REST API with curl:
 ```
 curl http://localhost:1080/whois/test/inetnum/10.11.11.0/24
 ```
-or 
+
+if you want to add content, you can use the `TEST-DBM-MNT` mntner whose password (emptypassword) is the `remarks` line.
+
 ```
 curl http://localhost:1080/whois/test/mntner/TEST-DBM-MNT?password=emptypassword
 ```
-
-if you want to add content, you can use the TEST-DBM-MNT mntner whose password is the remarks line.
 
 you can check the instructions in [[WHOIS-REST-API]] for more info about the REST API
