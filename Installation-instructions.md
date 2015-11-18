@@ -57,4 +57,7 @@ or
 ```
 curl http://localhost:1080/whois/test/mntner/TEST-DBM-MNT?password=emptypassword
 ```
+
+if you want to add content, you can use the TEST-DBM-MNT mntner whose password is the remarks line.
+
 you can check the instructions in [[WHOIS-REST-API]] for more info about the REST API
