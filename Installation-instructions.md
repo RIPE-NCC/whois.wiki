@@ -77,11 +77,13 @@ VALUES
 ```
 also make sure there is no other line with the same prefix ('192.168.0.1/32') in this table.
 
-In case this IP is permanently denied, run these queries: 
+Also run the following, just in case this IP is permanently denied: 
 ```
 DELETE FROM ACL_LOCAL.acl_denied WHERE prefix = '192.168.0.1/32'
 DELETE FROM ACL_LOCAL.acl_event WHERE prefix = '192.168.0.1/32';
 ```
+If mysql says that no row was affected, it is fine.
+
 if your client has IPv6, use the IPv6/64 prefix.
 
 Commit the changes and in a couple of minutes the Whois server will pick it up and will not block that IP again.
