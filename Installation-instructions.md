@@ -61,3 +61,27 @@ curl http://localhost:1080/whois/test/mntner/TEST-DBM-MNT?password=emptypassword
 ```
 
 you can check the instructions in [[WHOIS-REST-API]] for more info about the REST API
+
+## Allow unlimited queries from certain client IP
+
+The Whois server can block a client's IP as explained [here](https://www.ripe.net/manage-ips-and-asns/db/support/documentation/ripe-database-query-reference-manual#2-11-access-control-for-queries). 
+
+You can allow unlimited queries from a certain IP by running a few queries as follows.
+
+The database ACL_LOCAL contains tables related to access control logic in whois. Let's say that the blocked IP is 192.168.0.1. 
+
+```
+INSERT INTO ACL_LOCAL.acl_limit (prefix, daily_limit, comment, unlimited_connections)
+VALUES
+('192.168.0.1/32', -1, 'a comment', 10000000);
+```
+also make sure there is no other line with the same prefix ('192.168.0.1/32') in this table.
+
+In case this IP is permanently denied, run these queries: 
+```
+DELETE FROM ACL_LOCAL.acl_denied WHERE prefix = '192.168.0.1/32'
+DELETE FROM ACL_LOCAL.acl_event WHERE prefix = '192.168.0.1/32';
+```
+if your client has IPv6, use the IPv6/64 prefix.
+
+Commit the changes and in a couple of minutes the Whois server will pick it up and will not block that IP again.
