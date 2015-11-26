@@ -62,7 +62,7 @@ curl http://localhost:1080/whois/test/mntner/TEST-DBM-MNT?password=emptypassword
 
 you can check the instructions in [[WHOIS-REST-API]] for more info about the REST API
 
-## Allow unlimited queries from certain client IP
+## How to allow unlimited queries
 
 The Whois server can block a client's IP as explained [here](https://www.ripe.net/manage-ips-and-asns/db/support/documentation/ripe-database-query-reference-manual#2-11-access-control-for-queries). 
 
