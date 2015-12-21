@@ -27,7 +27,7 @@ Additional resources:
 #### URI Query Parameters
 |name|description|
 |----|-----------|
-|unfiltered|The returned object should not be filtered ("notify", "changed" and "e-mail" attributes will not be removed).|
+|unfiltered|The returned object should not be filtered ("notify" and "e-mail" attributes will not be removed).|
 |unformatted|Return the resource in its original formatting (including spaces, end-of-lines) .|
 
 #### HTTP Response Body
@@ -78,7 +78,6 @@ Example XML response:
                 <attribute name="mnt-by" value="RIPE-DBM-MNT" referenced-type="mntner">
                     <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/mntner/RIPE-DBM-MNT"/>
                 </attribute>
-                <attribute name="changed" value="hostmaster@ripe.net 20050830"/>
                 <attribute name="source" value="RIPE" comment="Filtered"/>
             </attributes>
         </object>
@@ -175,10 +174,6 @@ Example JSON response:
               "referenced-type": "mntner"
             },
             {
-              "name": "changed",
-              "value": "hostmaster@ripe.net 20050830"
-            },
-            {
               "name": "source",
               "value": "RIPE",
               "comment": "Filtered"
@@ -224,7 +219,6 @@ Example unfiltered response:
                 <attribute name="e-mail" value="bitbucket@ripe.net"></attribute>
                 <attribute name="nic-hdl" value="AA1-TEST"></attribute>
                 <attribute name="remarks" value="This is an automatically created object."></attribute>
-                <attribute name="changed" value="bitbucket@ripe.net 20051031"></attribute>
                 <attribute name="source" value="TEST"></attribute>
             </attributes>
             <tags></tags>
