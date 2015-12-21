@@ -153,7 +153,6 @@ Example XML response:
             <attribute name="notify" requirement="OPTIONAL" cardinality="MULTIPLE" keys="INVERSE_KEY"/>
             <attribute name="abuse-mailbox" requirement="OPTIONAL" cardinality="MULTIPLE" keys="INVERSE_KEY"/>
             <attribute name="mnt-by" requirement="MANDATORY" cardinality="MULTIPLE" keys="INVERSE_KEY"/>
-            <attribute name="changed" requirement="MANDATORY" cardinality="MULTIPLE" keys=""/>
             <attribute name="source" requirement="MANDATORY" cardinality="SINGLE" keys=""/>
         </attributes>
     </template>
@@ -246,12 +245,6 @@ Example JSON response:
               "requirement": "OPTIONAL",
               "cardinality": "MULTIPLE",
               "keys": ["INVERSE_KEY"]
-            },
-            {
-              "name": "changed",
-              "requirement": "MANDATORY",
-              "cardinality": "MULTIPLE",
-              "keys": []
             },
             {
               "name": "source",
