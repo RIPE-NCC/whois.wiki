@@ -72,7 +72,6 @@ curl -X DELETE 'https://rest.db.ripe.net/ripe/person/pp1-ripe?password=123'
                     <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/mntner/OWNER-MNT"/>
                 </attribute>
                 <attribute name="nic-hdl" value="PP1-RIPE"/>
-                <attribute name="changed" value="noreply@ripe.net 20120101"/>
                 <attribute name="remarks" value="remark"/>
                 <attribute name="source" value="TEST"/>
             </attributes>
@@ -131,9 +130,6 @@ curl -X DELETE 'https://rest.db.ripe.net/ripe/person/pp1-ripe?password=123'
           "name" : "nic-hdl",
           "value" : "PP1-RIPE"
         }, {
-          "name" : "changed",
-          "value" : "noreply@ripe.net 20120101"
-        }, {
           "name" : "remarks",
           "value" : "remark"
         }, {
@@ -171,7 +167,6 @@ curl -X DELETE 'https://rest.db.ripe.net/ripe/person/pp1-ripe?password=123'
                 <attribute name="mnt-by" value="OWNER-MNT" referenced-type="mntner">
                     <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/mntner/OWNER-MNT"/>
                 </attribute>
-                <attribute name="changed" value="dbtest@ripe.net 20120101"/>
                 <attribute name="source" value="RIPE"/>
             </attributes>
         </object>
@@ -232,9 +227,6 @@ curl -X DELETE 'https://rest.db.ripe.net/ripe/person/pp1-ripe?password=123'
           "value" : "OWNER-MNT",
           "referenced-type" : "mntner"
         }, {
-          "name" : "changed",
-          "value" : "dbtest@ripe.net 20120101"
-        }, {
           "name" : "source",
           "value" : "RIPE"
         } ]
@@ -281,7 +273,6 @@ curl -X DELETE 'https://rest.db.ripe.net/ripe/person/pp1-ripe?password=123'
                     <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/mntner/OWNER-MNT"/>
                 </attribute>
                 <attribute name="nic-hdl" value="PP1-RIPE"/>
-                <attribute name="changed" value="noreply@ripe.net 20120101"/>
                 <attribute name="remarks" value="remark"/>
                 <attribute name="source" value="RIPE"/>
             </attributes>
@@ -348,9 +339,6 @@ curl -X DELETE 'https://rest.db.ripe.net/ripe/person/pp1-ripe?password=123'
         }, {
           "name" : "nic-hdl",
           "value" : "PP1-RIPE"
-        }, {
-          "name" : "changed",
-          "value" : "noreply@ripe.net 20120101"
         }, {
           "name" : "remarks",
           "value" : "remark"
