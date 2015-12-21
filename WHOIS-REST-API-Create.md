@@ -65,7 +65,6 @@ curl -X POST -H 'Content-Type: application/xml' --data @form.txt 'https://rest.d
                 <attribute name="e-mail" value="noreply@ripe.net"/>
                 <attribute name="mnt-by" value="OWNER-MNT"/>
                 <attribute name="nic-hdl" value="AUTO-1"/>
-                <attribute name="changed" value="noreply@ripe.net 20120101"/>
                 <attribute name="source" value="RIPE"/>
             </attributes>
         </object>
@@ -95,7 +94,6 @@ curl -X POST -H 'Content-Type: application/xml' --data @form.txt 'https://rest.d
                     <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/mntner/OWNER-MNT"/>
                 </attribute>
                 <attribute name="nic-hdl" value="PP1-RIPE"/>
-                <attribute name="changed" value="noreply@ripe.net 20120101"/>
                 <attribute name="remarks" value="remark"/>
                 <attribute name="source" value="RIPE"/>
             </attributes>
@@ -146,10 +144,6 @@ curl -X POST -H 'Content-Type: application/json' -H 'Accept: application/json' -
             {
               "name": "remarks",
               "value": "remark"
-            },
-            {
-              "name": "changed",
-              "value": "noreply@ripe.net 20120101"
             },
             {
               "name": "source",
@@ -222,10 +216,6 @@ curl -X POST -H 'Content-Type: application/json' -H 'Accept: application/json' -
                             "value": "PP1-RIPE"
                         },
                         {
-                            "name": "changed",
-                            "value": "noreply@ripe.net 20120101"
-                        },
-                        {
                             "name": "remarks",
                             "value": "remark"
                         },
@@ -261,7 +251,6 @@ curl -X POST -H 'Content-Type: application/json' -H 'Accept: application/json' -
             <attribute name="admin-c" value="INVALID"/>
             <attribute name="mnt-by" value="OWNER-MNT"/>
             <attribute name="nic-hdl" value="PP1-RIPE"/>
-            <attribute name="changed" value="ppalse@ripe.net 20101228"/>
             <attribute name="source" value="INVALID_SOURCE"/>
         </attributes>
     </object>
@@ -292,7 +281,6 @@ curl -X POST -H 'Content-Type: application/json' -H 'Accept: application/json' -
                 <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/invalid_source/mntner/OWNER-MNT"/>
             </attribute>
             <attribute name="nic-hdl" value="PP1-RIPE"/>
-            <attribute name="changed" value="ppalse@ripe.net 20101228"/>
             <attribute name="source" value="INVALID_SOURCE"/>
         </attributes>
     </object>
@@ -361,9 +349,6 @@ curl -X POST -H 'Content-Type: application/json' -H 'Accept: application/json' -
         }, {
           "name" : "nic-hdl",
           "value" : "PP1-RIPE"
-        }, {
-          "name" : "changed",
-          "value" : "ppalse@ripe.net 20101228"
         }, {
           "name" : "source",
           "value" : "INVALID_SOURCE"
