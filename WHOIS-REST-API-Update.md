@@ -63,7 +63,6 @@ Example XML request:
                 <attribute name="e-mail" value="ppalse@ripe.net"/>
                 <attribute name="mnt-by" value="OWNER-MNT" />
                 <attribute name="nic-hdl" value="PP1-RIPE" />
-                <attribute name="changed" value="ppalse@ripe.net 20101228"/>
                 <attribute name="source" value="RIPE"/>
             </attributes>
         </object>
@@ -87,7 +86,6 @@ Example XML response:
                 <attribute name="address" value="Singel 123"/>
                 <attribute name="phone" value="+31-0987654321"/>
                 <attribute name="e-mail" value="ppalse@ripe.net"/>
-                <attribute name="changed" value="ppalse@ripe.net 20101228"/>
                 <attribute name="mnt-by" value="OWNER-MNT" referenced-type="mntner">
                     <link xlink:type="locator" xlink:href="http://rest.db.ripe.net/ripe/mntner/OWNER-MNT"/>
                 </attribute>
@@ -140,10 +138,6 @@ Example of a JSON request body:
             {
               "name": "mnt-by",
               "value": "OWNER-MNT"
-            },
-            {
-              "name": "changed",
-              "value": "ppalse@ripe.net 20101228"
             },
             {
               "name": "source",
@@ -210,10 +204,6 @@ Example of a JSON success response:
               "name": "mnt-by",
               "value": "OWNER-MNT",
               "referenced-type": "mntner"
-            },
-            {
-              "name": "changed",
-              "value": "ppalse@ripe.net 20101228"
             },
             {
               "name": "source",
