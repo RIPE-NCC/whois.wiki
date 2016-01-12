@@ -68,7 +68,7 @@ For more details, see [Whois Resources](WHOIS-REST-API-WhoisResources).
 
 Please take into account the following points to avoid unexpected encoding behaviour:
 * Objects are stored using the latin-1 (ISO-8859-1) character set.
-* If the request character set is not latin-1, then the request body is converted to latin-1. A question mark character ('?' or 0x3F) is used as a replacement character, if the character is outside the latin-1 character set.
+* If the request character set is not latin-1, then the request body is converted to latin-1. A question mark character ('?' or 0x3F) is used as a substitution character, if the character is outside the latin-1 character set.
 * The response should contain a warning, if conversion was necessary. (Ref. known issue #291).
 * Unrecognised encodings that cannot be converted to latin-1 will result in an unsuccessful operation.
 * To be absolutely certain of what was stored in the database, do a follow-up query.
