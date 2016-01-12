@@ -73,7 +73,7 @@ Please take into account the following points to avoid unexpected encoding behav
 * Unrecognised encodings that cannot be converted to latin-1 will result in an unsuccessful operation.
 * To be absolutely certain of what was stored in the database, do a follow-up query.
 * The REST API response will be in UTF-8. 
-* We recommend to use UTF-8 character encoding in all REST API requests, but restrict to valid latin-1 characters.
+* We recommend to use UTF-8 character encoding in all REST API requests, but restrict the content to valid latin-1 characters.
 
 ### Environments
 
