@@ -89,6 +89,11 @@ The TEST database is available via the URL:
 
 See [Whois Resources](WHOIS-REST-API-WhoisResources).
 
+### Authentication
+
+Currently only passwords are supported to authenticate updates, using the 'password' query parameter. Multiple passwords can be supplied in the same request.
+
+The authentication model is explained in the Whois Update Reference manual: https://www.ripe.net/manage-ips-and-asns/db/support/documentation/update-ref-manual#section-54
 
 ### Update latency
 
