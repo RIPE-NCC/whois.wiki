@@ -35,6 +35,8 @@ There are multiple ways to install MariaDB on OS X.
  * `brew install mariadb`
 * Using MacPorts (https://www.macports.org/)
  * `port install mariadb; port install mariadb-server`
+ * optionally, you can load mariadb to start it and also with every boot of the system
+   `sudo port load mariadb-server`
 
 ## Configuration
 * Copy tools/ripedb.cnf to /etc/mysql/conf.d and restart mariadb.
