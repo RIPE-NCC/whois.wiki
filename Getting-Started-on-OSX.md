@@ -8,9 +8,11 @@
 
 ## Maven
 * Download and install Maven 3 (http://maven.apache.org)
- * In the shell, 'mci' can be used instead of typing 'mvn clean install'
- * Maven needs more memory by default to complete the build.
-  * Add {{{export MAVEN_OPTS=-Xmx1024m}}} to ~/.bash_profile
+* Maven needs more memory by default to complete the build.
+ * Update ~/.bash_profile
+```
+export MAVEN_OPTS=-Xmx1024m
+```
 
 ## Git 
 * Download and install Git (http://git-scm.com)
@@ -28,19 +30,16 @@
 PS1='\u@local:\w$(__git_ps1 " (%s)")\$ '
 ````
 
-## MySQL 5.1
+## MariaDB 5.5
 
 ### Installation
-There are multiple ways to install MySQL on OS X, we will cover how to do this with Brew (http://brew.sh).
-Since MySQL5.1 is not the latest MySQL version on Brew there there is an extra step you will need to in order to create the necessary symlinks.
-* `brew install homebrew/version/mysql51`
-* `brew link mysql51 —force`
-Brew will provide you with the steps required for initial base configuration of MySQL.
+There are multiple ways to install MariaDB on OS X, we will cover how to do this with Brew (http://brew.sh).
+* `brew install homebrew/version/mariadb55`
 
 ## Configuration
-* Copy tools/ripedb.cnf to /etc/mysql/conf.d and restart mysql.
+* Copy tools/ripedb.cnf to /etc/mysql/conf.d and restart mariadb.
 
-* Check if MySQL is working `mysqladmin -u root -p ping`
+* Check if MariaDB is working `mysqladmin -u root -p ping`
 * Login to mysql using `mysql -u root -p`
 * Create user dbint without a password
 
@@ -53,7 +52,7 @@ Logout with `CTRL+D`
 
 
 Also:
-* Copy tools/ripedb.cnf to /etc/mysql/conf.d and restart mysql (This file is in the Whois GIT repository, skip to https://github.com/RIPE-NCC/whois/wiki/Development for details)
+* Copy tools/ripedb.cnf to /etc/mysql/conf.d and restart mysql (This file is in the Whois git repository, skip to https://github.com/RIPE-NCC/whois/wiki/Development for details)
 * If at one point there is a problem from mysql like 'too many open files' then edit the file sysctl.conf under /etc (or create if it does not exist):
 
 ```bash
