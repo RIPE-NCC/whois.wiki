@@ -53,17 +53,6 @@ Logout with `CTRL+D`
 
 Also:
 * Copy tools/ripedb.cnf to /etc/mysql/conf.d and restart mysql (This file is in the Whois git repository, skip to https://github.com/RIPE-NCC/whois/wiki/Development for details)
-* If at one point there is a problem from mysql like 'too many open files' then edit the file sysctl.conf under /etc (or create if it does not exist):
-
-```bash
-vi /etc/sysctl.conf
-````
-
-and add the contents
-```bash
-sysctl -w kern.maxfiles=1048600
-sysctl -w kern.maxfilesperproc=1048576
-````
 
 # Prepare /export directory
 
@@ -72,9 +61,5 @@ Some tests need /export directory to be readable/writable by your user:
 sudo mkdir /export
 sudo chown YOUR_USERNAME /export
 ````
-## Logrotate
-Logrotate is no more installed by default in OSX, but you can install it using 
-```bash
-sudo port install logrotate
-```
+
 [Continue to Development](https://github.com/RIPE-NCC/whois/wiki/Development)
