@@ -3,18 +3,14 @@
 * Source init script after making changes: `. ~/.bash_profile`.
 
 ## Java
-* Download and install JDK 1.7
-* Make sure that running 'java -version' reports Java 1.7.
+* Download and install JDK 1.8
+* Make sure that running 'java -version' reports Java 1.8.
 
 ## Maven
 * Download and install Maven 3 (http://maven.apache.org)
-* Update `~/.bash_profile`:
-```bash
-function mci() { mvn clean install "$@" ;}
-export MAVEN_OPTS=-Xmx1024m
-````
  * In the shell, 'mci' can be used instead of typing 'mvn clean install'
  * Maven needs more memory by default to complete the build.
+  * Add {{{export MAVEN_OPTS=-Xmx1024m}}} to ~/.bash_profile
 
 ## Git 
 * Download and install Git (http://git-scm.com)
