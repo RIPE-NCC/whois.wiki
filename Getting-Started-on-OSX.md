@@ -9,10 +9,7 @@
 ## Maven
 * Download and install Maven 3 (http://maven.apache.org)
 * Maven needs more memory by default to complete the build.
- * Update ~/.bash_profile
-```
-export MAVEN_OPTS=-Xmx1024m
-```
+ * Update ~/.bash_profile and add: export MAVEN_OPTS=-Xmx1024m
 
 ## Git 
 * Download and install Git (http://git-scm.com)
