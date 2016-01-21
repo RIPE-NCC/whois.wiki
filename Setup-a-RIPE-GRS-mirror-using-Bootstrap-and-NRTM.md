@@ -21,12 +21,12 @@ grs.import.sources=
 nrtm.import.enabled=false
 nrtm.import.sources=
 ...
-whois.db.master.url=jdbc:log:mysql://localhost/LOCAL;driver=com.mysql.jdbc.Driver
+whois.db.master.url=jdbc:log:mariadb://localhost/LOCAL;driver=org.mariadb.jdbc.Driver
 ...
-whois.db.slave.url=jdbc:mysql://localhost/LOCAL
+whois.db.slave.url=jdbc:mariadb://localhost/LOCAL
 …
-whois.db.grs.master.baseurl=jdbc:mysql://localhost/WHOIS_MIRROR
-whois.db.grs.slave.baseurl=jdbc:mysql://localhost/WHOIS_MIRROR
+whois.db.grs.master.baseurl=jdbc:mariadb://localhost/WHOIS_MIRROR
+whois.db.grs.slave.baseurl=jdbc:mariadb://localhost/WHOIS_MIRROR
 ```
 - Start the whois server using `./whois.init start`
 - Initiate the loading of the dump file using the Bootstrap command from JMX. The import could take several hours.
@@ -53,8 +53,8 @@ mysql -udbint -p WHOIS_MIRROR_RIPE_GRS < LOCAL.sql
   - The mirrored content has to be persisted to WHOIS_MIRROR_grs.source, in our case WHOIS_MIRROR_RIPE_GRS. 
   - Note that the properties:
 ```
-whois.db.grs.master.baseurl=jdbc:mysql://localhost/WHOIS_MIRROR
-whois.db.grs.slave.baseurl=jdbc:mysql://localhost/WHOIS_MIRROR
+whois.db.grs.master.baseurl=jdbc:mariadb://localhost/WHOIS_MIRROR
+whois.db.grs.slave.baseurl=jdbc:mariadb://localhost/WHOIS_MIRROR
 ```
 have to be like that, because they are dynamically suffixed by the grs.sources (RIPE-GRS)
 
