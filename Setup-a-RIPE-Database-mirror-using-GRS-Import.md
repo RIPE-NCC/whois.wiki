@@ -21,12 +21,12 @@ grs.import.ripe.resourceDataUrl=ftp://ftp.ripe.net/ripe/stats/delegated-ripencc-
 grs.import.ripe.download=ftp://ftp.ripe.net/ripe/dbase/ripe.db.gz
 grs.import.ripe.source=RIPE-GRS
 ...
-whois.db.master.url=jdbc:mysql://localhost/LOCAL;driver=com.mysql.jdbc.Driver
+whois.db.master.url=jdbc:mariadb://localhost/LOCAL;driver=org.mariadb.jdbc.Driver
 ...
-whois.db.slave.url=jdbc:mysql://localhost/LOCAL
+whois.db.slave.url=jdbc:mariadb://localhost/LOCAL
 ...
-whois.db.grs.master.baseurl=jdbc:mysql://localhost/WHOIS_MIRROR
-whois.db.grs.slave.baseurl=jdbc:mysql://localhost/WHOIS_MIRROR
+whois.db.grs.master.baseurl=jdbc:mariadb://localhost/WHOIS_MIRROR
+whois.db.grs.slave.baseurl=jdbc:mariadb://localhost/WHOIS_MIRROR
 ...
 ```
 
