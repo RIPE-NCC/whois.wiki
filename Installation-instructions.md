@@ -6,7 +6,7 @@ In this section we show how to make a standard setup of whois once you compiled 
 * the shaded jar produced by release build, located at `whois-db/target/`
 * create a role user to run whois server (by default, `dbase`)
 * whois root directory, owned by role user
-* mysql set up (for more instructions, see [Getting Started with development manuals](Home#Development))
+* MariaDB set up (for more instructions, see [Getting Started with development manuals](Home#Development))
 * `jmxterm-1.0-alpha-4-uber.jar`, downloadable from http://wiki.cyclopsgroup.org/jmxterm. 
    * For MAC OSX the 1.0-alpha-4 version of jmxterm has a problem but there is a fix here: https://github.com/jiaqi/jmxterm. You can checkout the latest version and build the jar using mvn clean package.
 * `logrotate`
@@ -82,7 +82,7 @@ Also run the following, just in case this IP is permanently denied:
 DELETE FROM ACL_LOCAL.acl_denied WHERE prefix = '192.168.0.1/32'
 DELETE FROM ACL_LOCAL.acl_event WHERE prefix = '192.168.0.1/32';
 ```
-If mysql says that no row was affected, it is fine.
+If MariaDB says that no row was affected, it is fine.
 
 if your client has IPv6, use the IPv6/64 prefix.
 
