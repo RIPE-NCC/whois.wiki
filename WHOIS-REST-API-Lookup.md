@@ -17,14 +17,14 @@ Additional resources:
 
 #### URI Format: /{source}/{objectType}/{key}
 
-#### URI Path Parameters
+#### Path Parameters
 |name|description|
 |----|-----------|
 |source|Source name (RIPE, TEST or a GRS source name).|
 |objectType|Type of given object.|	
 |key|Primary key of the given object.|	
 
-#### URI Query Parameters
+#### Query Parameters
 |name|description|
 |----|-----------|
 |unfiltered|The returned object should not be filtered ("notify" and "e-mail" attributes will not be removed).|
