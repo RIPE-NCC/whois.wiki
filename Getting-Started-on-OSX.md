@@ -29,17 +29,21 @@ PS1='\u@local:\w$(__git_ps1 " (%s)")\$ '
 
 ## MariaDB 5.5
 
-### Installation
+### Installation & Configuration
 There are multiple ways to install MariaDB on OS X.
 * Using Brew (http://brew.sh)
  * `brew install mariadb`
-* Using MacPorts (https://www.macports.org/)
- * `port install mariadb; port install mariadb-server`
- * optionally, you can load mariadb to start it and also with every boot of the system
-   `sudo port load mariadb-server`
-
 ## Configuration
 * Copy tools/ripedb.cnf to /etc/mysql/conf.d and restart mariadb.
+
+* Using MacPorts (https://www.macports.org/)
+ * `port install mariadb; port install mariadb-server`
+Optionally, you can load mariadb to start it and also with every boot of the system
+ * `sudo port load mariadb-server`
+Change the default configuration that does not allow tcp connections with the 'skip-networking' config directive. Therefore, change it at least to the following.
+`my.cnf 
+[mysqld]
+`
 
 * Check if MariaDB is working `mysqladmin -u root -p ping`
 * Login to mysql using `mysql -u root -p`
