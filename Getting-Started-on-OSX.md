@@ -30,15 +30,18 @@ PS1='\u@local:\w$(__git_ps1 " (%s)")\$ '
 ## MariaDB 5.5
 
 ### Installation
-There are multiple ways to install MariaDB on OS X, we will cover how to do this with Brew (http://brew.sh).
-* `brew install homebrew/version/mariadb55`
+There are multiple ways to install MariaDB on OS X.
+* Using Brew (http://brew.sh)
+ * `brew install mariadb`
+* Using MacPorts (https://www.macports.org/)
+ * `port install mariadb; port install mariadb-server`
 
 ## Configuration
 * Copy tools/ripedb.cnf to /etc/mysql/conf.d and restart mariadb.
 
 * Check if MariaDB is working `mysqladmin -u root -p ping`
 * Login to mysql using `mysql -u root -p`
-* Create user dbint without a password
+* Create user dbint with no (empty) password
 
 ```sql
 CREATE USER 'dbint'@'localhost' IDENTIFIED BY '';
