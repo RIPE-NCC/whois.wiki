@@ -11,14 +11,14 @@ HTTPS is mandatory.
 
 #### URI Format: /{source}/{objectType}?password={password}...
 
-#### URI Path Parameters
+#### Path Parameters
 |name|description|
 |----|-----------|
 |source|RIPE or TEST (depending on location)|
 |objectType|object type.|
 
 
-#### URI Query Parameters
+#### Query Parameters
 |name|description|
 |----|-----------|
 |password|Password for maintainer authentication (one or more values).|
