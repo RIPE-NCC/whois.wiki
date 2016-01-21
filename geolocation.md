@@ -1,5 +1,5 @@
 ***
-Mount Point: /geolocation
+Path: /geolocation
 ***
 
 ### GET
