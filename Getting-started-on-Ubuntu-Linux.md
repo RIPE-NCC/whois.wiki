@@ -2,11 +2,11 @@
 
 As root, install a set of packages already available in the Ubuntu Linux repositories:
 
-`sudo apt-get install git maven openjdk-7-doc openjdk-7-jdk openjdk-7-source mysql-server mysql-client`
+`sudo apt-get install git maven oracle-java8-jdk mariadb-client-5.5 mariadb-server-5.5`
 
-# Set up MySQL
+# Set up MariaDB
 
-Copy `tools/ripedb.cnf` to `/etc/mysql/conf.d` and restart mysql.
+Copy `tools/ripedb.cnf` to `/etc/mysql/conf.d` and restart mariadb.
 
 Create a user that is used in the test suite:
 ```
