@@ -11,7 +11,7 @@ HTTPS is mandatory.
 
 #### URI Format: /{source}/{objectType}/{key}?password={password}...&reason={reason}
 
-#### URI Path Parameters
+#### Path Parameters
 
 |name|description|
 |----|-----------|
@@ -19,7 +19,7 @@ HTTPS is mandatory.
 |objectType|object type.|
 |key|Requested RPSL Object primary key.|
 
-### URI Query Parameters
+### Query Parameters
 
 |name|description|
 |----|-----------|
