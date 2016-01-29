@@ -36,19 +36,31 @@ There are multiple ways to install MariaDB on OS X.
 #### Using Brew (http://brew.sh)
  * `brew install mariadb`
 
-Copy mariadb configuration with the following:
- * `cp tools/ripedb.cnf /etc/mysql/conf.d`
- * and restart mariadb
-
 #### Using MacPorts (https://www.macports.org/)
  * `port install mariadb; port install mariadb-server`
 
-Optionally, you can load mariadb to start it and also with every boot of the system
- * `sudo port load mariadb-server`
+#### Configuration
+
+Set the following variables in the MariaDB configuration (location varies depending on installation method, for example /opt/local/etc/mariadb/my.cnf for MacPorts)
+
+* max_allowed_packet = 20M
+ * We need big packet sizes as some objects are very big
+ * Default is 1M Ref. https://mariadb.com/kb/en/mariadb/server-system-variables/#max_allowed_packet
+
+* wait_timeout = 31536000
+ * 
+
+
+Restart MariaDB once all configuration changes have been made.
 
 Change the default configuration that does not allow TCP connections with the 'skip-networking' config directive. Configuration mariadb with network settings with the following
  * `sudo cp tools/ripedb.cnf /opt/local/etc/mariadb/my.cnf`
- * and restart mariadb.
+
+
+
+
+Optionally, you can load mariadb to start it and also with every boot of the system
+ * `sudo port load mariadb-server`
 
 ### Configure access to the database
 * Check if MariaDB is working `mysqladmin -u root -p ping`
