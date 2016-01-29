@@ -1,4 +1,4 @@
-Running a local MariaDB server is useful for development, or for running your own Whois server.
+Installing a MariaDB server is useful for development, or for running your own Whois server.
 
 #### Configuration
 
