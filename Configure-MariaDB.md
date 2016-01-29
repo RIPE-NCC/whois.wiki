@@ -27,8 +27,9 @@ Set the following variables in the MariaDB configuration (location varies depend
 
 Restart MariaDB once all configuration changes have been made.
 
-### Configure access to the database
-* Check if MariaDB is working `mysqladmin -u root -p ping`
+#### Configure access to the database
+
+* Check if MariaDB is running `mysqladmin -u root -p ping`
 * Login to mysql using `mysql -u root -p`
 * Create user dbint with no (empty) password
 
