@@ -38,6 +38,9 @@ There are multiple ways to install MariaDB on OS X.
 
 #### Using MacPorts (https://www.macports.org/)
  * `port install mariadb; port install mariadb-server`
+ * Optionally, you can load mariadb to start it and also with every boot of the system
+  * `sudo port load mariadb-server`
+
 
 # Prepare /export directory
 
