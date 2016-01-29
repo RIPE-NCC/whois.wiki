@@ -40,7 +40,8 @@ There are multiple ways to install MariaDB on OS X.
  * `port install mariadb; port install mariadb-server`
  * Optionally, you can load mariadb to start it and also with every boot of the system
   * `sudo port load mariadb-server`
-
+ * Start MariaDB manually
+  * `sudo /opt/local/lib/mariadb/bin/mysqld_safe --datadir='/opt/local/var/db/mariadb' &`
 
 # Prepare /export directory
 
