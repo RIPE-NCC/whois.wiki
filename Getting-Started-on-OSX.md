@@ -3,7 +3,7 @@
 * Source init script after making changes: `. ~/.bash_profile`.
 
 ## Java
-* Download and install JDK 1.8
+* Download and install Oracle JDK 1.8 from http://www.oracle.com/technetwork/java/index.html
 * Make sure that running 'java -version' reports Java 1.8.
 
 ## Maven
@@ -33,10 +33,10 @@ PS1='\u@local:\w$(__git_ps1 " (%s)")\$ '
 
 There are multiple ways to install MariaDB on OS X.
 
-#### Using Brew (http://brew.sh)
+#### Using [Brew](http://brew.sh)
  * `brew install mariadb`
 
-#### Using MacPorts (https://www.macports.org/)
+#### Using [MacPorts](https://www.macports.org/)
  * `port install mariadb; port install mariadb-server`
  * Optionally, you can load mariadb to start it and also with every boot of the system
   * `sudo port load mariadb-server`
