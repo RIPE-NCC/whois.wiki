@@ -29,7 +29,7 @@ PS1='\u@local:\w$(__git_ps1 " (%s)")\$ '
 
 ## MariaDB 5.5
 
-### Installation & Configuration
+### Installation
 
 There are multiple ways to install MariaDB on OS X.
 
@@ -42,6 +42,10 @@ There are multiple ways to install MariaDB on OS X.
   * `sudo port load mariadb-server`
  * Start MariaDB manually
   * `cd /opt/local; sudo /opt/local/lib/mariadb/bin/mysqld_safe --datadir='/opt/local/var/db/mariadb' &`
+
+### Configuration
+
+[Configure MariaDB](https://github.com/RIPE-NCC/whois/wiki/Configure-MariaDB)
 
 # Prepare /export directory
 
