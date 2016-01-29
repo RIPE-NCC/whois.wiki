@@ -45,19 +45,24 @@ Set the following variables in the MariaDB configuration (location varies depend
 
 * max_allowed_packet = 20M
  * We need big packet sizes as some objects are very big
- * Default is 1M Ref. https://mariadb.com/kb/en/mariadb/server-system-variables/#max_allowed_packet
+ * Default is 1M 
+ * Ref. https://mariadb.com/kb/en/mariadb/server-system-variables/#max_allowed_packet
 
 * wait_timeout = 31536000
- * 
+ * Time in seconds that the server waits for a connection to become active before closing it.
+ * Default is 28800 (8 hours) 
+ * Ref. https://mariadb.com/kb/en/mariadb/server-system-variables/#wait_timeout
 
+* innodb_buffer_pool_size
+ * as we only have innodb databases, this should be set to use all the remaining memory available
+ * leave some memory for the OS, and the Whois Java process, and check for swap activity
+ * Ref.
+
+* innodb_additional_mem_pool_size
+ * Make sure it is big enough to store data about all your InnoDB tables (you will see warnings in the error log if the server is using OS memory instead)
+ * Ref. https://mariadb.com/kb/en/xtradbinnodb-server-system-variables/#innodb_additional_mem_pool_size
 
 Restart MariaDB once all configuration changes have been made.
-
-Change the default configuration that does not allow TCP connections with the 'skip-networking' config directive. Configuration mariadb with network settings with the following
- * `sudo cp tools/ripedb.cnf /opt/local/etc/mariadb/my.cnf`
-
-
-
 
 Optionally, you can load mariadb to start it and also with every boot of the system
  * `sudo port load mariadb-server`
