@@ -46,7 +46,7 @@ Clients can also append an extension of `.xml` or `.json` to the request URL ins
 
 ### Status Codes
 
-Client applications should use the HTTP status code to detect the result of an operation. Any error messages will be includes in the response body (see below).
+Client applications should use the HTTP status code to detect the result of an operation. Any error messages will be included in the response body (see below).
 
 Possible reasons for various HTTP status codes are as follows:
 
