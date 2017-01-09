@@ -7,7 +7,7 @@ In this section we show how to make a standard setup of whois once you compiled 
 * create a role user to run whois server (by default, `dbase`)
 * whois root directory, owned by role user
 * MariaDB set up (for more instructions, see [Getting Started with development manuals](Home#Development))
-* `jmxterm-1.0-alpha-4-uber.jar`, downloadable from http://wiki.cyclopsgroup.org/jmxterm. 
+* `jmxterm-1.0-alpha-4-uber.jar`, downloadable from http://wiki.cyclopsgroup.org/jmxterm.
    * For MAC OSX the 1.0-alpha-4 version of jmxterm has a problem but there is a fix here: https://github.com/jiaqi/jmxterm. You can checkout the latest version and build the jar using mvn clean package.
 * `logrotate`
 * `pgrep`
@@ -22,8 +22,23 @@ In this section we show how to make a standard setup of whois once you compiled 
 * Adjust the configuration variables at the beginning of `whois.init` script as necessary (e.g. user, jmx port, memory usage, JVM path, etc...)
 * Adjust `properties` to match your setup (e.g. JDBC URLs, port numbers, etc...)
    * for the example below we use port.query=1043 and port.api=1080
-   * Create the databases LOCAL, MAILUPDATES_LOCAL, dnscheck_local, ACL_LOCAL, INTERNALS_LOCAL 
-   * For each of the above databases, run the <database>_schema.sql scripts found in ./whois/whois-commons/src/main/resources/ 
+   * Create the databases WHOIS_LOCAL, MAILUPDATES_LOCAL, dnscheck_local, ACL_LOCAL, INTERNALS_LOCAL.
+
+   For example:
+   ```
+   mysql
+   create database WHOIS_LOCAL;
+   ```
+   <i>Explanation: Firstly connect to mysql server with `mysql` command and then create database one by one with `create database DATABASE_NAME` command</i>
+   * For each of the above databases, run the _schema.sql scripts found in ./whois/whois-commons/src/main/resources/.
+
+   For example:
+   ```
+   use WHOIS_LOCAL;
+   source ./whois-commons/src/main/resources/whois_schema.sql
+   ```
+   <i>Explanation: Select database with command `use DATABASE_NAME` to be able to run schema on it with command `source PATH_TO_SCHEMA`</i>
+
 * Start whois by executing `./whois.init start`
    * If the test query for `193.0.0.1` does not result in an inetnum returned, the init script will return a failure. If your database is empty for example, this is normal. You might want to adjust the test whois query to match your needs.
    * Ignore exceptions in the log starting with [DatabaseVersionCheck] Error checking datasource...  
@@ -64,11 +79,11 @@ you can check the instructions in [[WHOIS-REST-API]] for more info about the RES
 
 ## How to allow unlimited queries
 
-The Whois server can block a client's IP as explained [here](https://www.ripe.net/manage-ips-and-asns/db/support/documentation/ripe-database-query-reference-manual#2-11-access-control-for-queries). 
+The Whois server can block a client's IP as explained [here](https://www.ripe.net/manage-ips-and-asns/db/support/documentation/ripe-database-query-reference-manual#2-11-access-control-for-queries).
 
 You can allow unlimited queries from a certain IP by running a few queries as follows.
 
-The database ACL_LOCAL contains tables related to access control logic in whois. Let's say that the blocked IP is 192.168.0.1. 
+The database ACL_LOCAL contains tables related to access control logic in whois. Let's say that the blocked IP is 192.168.0.1.
 
 ```
 INSERT INTO ACL_LOCAL.acl_limit (prefix, daily_limit, comment, unlimited_connections)
@@ -77,7 +92,7 @@ VALUES
 ```
 also make sure there is no other line with the same prefix ('192.168.0.1/32') in this table.
 
-Also run the following, just in case this IP is permanently denied: 
+Also run the following, just in case this IP is permanently denied:
 ```
 DELETE FROM ACL_LOCAL.acl_denied WHERE prefix = '192.168.0.1/32'
 DELETE FROM ACL_LOCAL.acl_event WHERE prefix = '192.168.0.1/32';

@@ -2,16 +2,21 @@
 * Some paths may need to be modified based on your local configuration.
 * Source init script after making changes: `. ~/.bash_profile`.
 
+<i>It is recommended that for quick installation of necessary following binaries use one of package managers:
+  * Brew(http://brew.sh)
+  * MacPorts(https://www.macports.org/)</i>
+
 ## Java
-* Download and install Oracle JDK 1.8 from http://www.oracle.com/technetwork/java/index.html
+* Run `brew install java` or `port install java` or
+download and install manually Oracle JDK 1.8 from http://www.oracle.com/technetwork/java/index.html
 * Make sure that running 'java -version' reports Java 1.8.
 
 ## Maven
-* Download and install Maven 3 (http://maven.apache.org)
+* Run `brew install maven` or `port install maven` or download and install manually Maven 3 (http://maven.apache.org)
 * Maven needs more memory by default to complete the build.
  * Update ~/.bash_profile and add: export MAVEN_OPTS=-Xmx1024m
 
-## Git 
+## Git
 * Download and install Git (http://git-scm.com)
 
 ### Bash extension (optional)
