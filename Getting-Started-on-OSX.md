@@ -7,13 +7,34 @@
   * MacPorts(https://www.macports.org/)</i>
 
 ## Java
-* Run `brew install java` or `port install java` or
-download and install manually Oracle JDK 1.8 from http://www.oracle.com/technetwork/java/index.html
-* Make sure that running 'java -version' reports Java 1.8.
+
+Java can be installed on OS X on one of the 3 offered ways
+
+#### Using [Brew](http://brew.sh)
+* Run `brew install java`
+
+#### Using [MacPorts](https://www.macports.org/)
+* Run `port install java`
+
+#### Manually
+* Download and install manually Oracle JDK 1.8 from http://www.oracle.com/technetwork/java/index.html
+
+Make sure after installation that running 'java -version' reports Java 1.8.
 
 ## Maven
-* Run `brew install maven` or `port install maven` or download and install manually Maven 3 (http://maven.apache.org)
-* Maven needs more memory by default to complete the build.
+
+Maven can be installed on OS X on one of the 3 offered ways
+
+#### Using [Brew](http://brew.sh)
+* Run `brew install maven`
+
+#### Using [MacPorts](https://www.macports.org/)
+* Run `port install maven`
+
+#### Manually
+* Download and install manually Maven 3 (http://maven.apache.org)
+
+Maven needs more memory by default to complete the build.
  * Update ~/.bash_profile and add: export MAVEN_OPTS=-Xmx1024m
 
 ## Git
@@ -58,6 +79,6 @@ Some tests need /export directory to be readable/writable by your user:
 ```bash
 sudo mkdir /export
 sudo chown YOUR_USERNAME /export
-````
+```
 
 [Continue to Development](https://github.com/RIPE-NCC/whois/wiki/Development)
