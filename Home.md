@@ -1,7 +1,7 @@
 # Documentation
 
 * [RIPE Whois REST API](wiki/WHOIS-REST-API)
-* [Migration guide for old API users](wiki/WHOIS REST API Migration Guide) 
+* [Migration guide for old API users](wiki/WHOIS%20REST%20API%20Migration%20Guide) 
 
 # Development
 
