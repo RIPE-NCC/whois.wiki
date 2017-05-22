@@ -21,7 +21,7 @@ Show a specific version of a RIPE Database object.
 	
 #### Response Body
 
-A [WhoisResource](WHOIS REST API WhoisResources) containing the requested version of the object or the error message in case of Bad request (see [GET](WHOIS-REST-API-Lookup)).
+A [WhoisResource](WHOIS-REST-API-WhoisResources) containing the requested version of the object or the error message in case of Bad request (see [GET](WHOIS-REST-API-Lookup)).
 
 
 #### Status Codes
