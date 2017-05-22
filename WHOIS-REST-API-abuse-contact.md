@@ -23,7 +23,7 @@ None.
 	
 #### HTTP Response Body
 
-An [AbuseResources](WHOIS REST API AbuseResources) containing locator URIs to matching objects.
+An [WHOIS-REST-API-AbuseResources](WHOIS REST API AbuseResources) containing locator URIs to matching objects.
 
 
 #### HTTP Status Codes
