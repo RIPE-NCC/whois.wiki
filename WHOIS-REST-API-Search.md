@@ -30,7 +30,7 @@ None.
 
 #### HTTP Response Body
 
-A [WhoisResource](WHOIS REST API WhoisResources) containing the query result.
+A [WhoisResource](WHOIS-REST-API-WhoisResources) containing the query result.
 
 #### HTTP Status Codes
 |code|description|
