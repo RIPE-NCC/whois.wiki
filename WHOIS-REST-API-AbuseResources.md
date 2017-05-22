@@ -9,7 +9,7 @@ The RIPE Database REST API uses a uniform format for transferring structured dat
 <abuse-resources xmlns:xlink="http://www.w3.org/1999/xlink" service="abuse-contact">
     <link xlink:type="..." xlink:href="..."/>
     <parameters>...</parameters>
-    <abuse-contacts email="..."/>
+    <abuse-contacts key="..." email="..."/>
     <terms-and-conditions/>
 </abuse-resources>
 ```
@@ -24,6 +24,7 @@ Example JSON response:
   },
   "parameters" : { ... },
   "abuse-contacts" : {
+    "key" : "..."
     "email" : "..."
   },
   "terms-and-conditions" : { ...}
