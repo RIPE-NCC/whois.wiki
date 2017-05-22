@@ -32,7 +32,7 @@ HTTPS is mandatory.
 Must be empty.
 
 #### HTTP Response Body
-A [WhoisResource](WHOIS REST API WhoisResources) containing the (filtered) deleted object.
+A [WhoisResource](WHOIS-REST-API-WhoisResources) containing the (filtered) deleted object.
 
 
 #### HTTP Status Codes
