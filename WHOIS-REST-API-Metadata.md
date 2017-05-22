@@ -27,7 +27,7 @@ None.
 
 #### HTTP Response Body
 
-A [WhoisResource](WHOIS REST API WhoisResources) containing all available sources.
+A [WhoisResource](WHOIS-REST-API-WhoisResources) containing all available sources.
 
 #### HTTP Status Codes
 
