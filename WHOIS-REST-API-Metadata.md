@@ -117,7 +117,7 @@ Returns the RPSL template for given object type.
 
 #### HTTP Response Body
 
-A [WhoisResource](WHOIS REST API WhoisResources) containing the template of the specified type.
+A [WhoisResource](WHOIS-REST-API-WhoisResources) containing the template of the specified type.
 
 #### HTTP Status Codes
 |code |description                             |
