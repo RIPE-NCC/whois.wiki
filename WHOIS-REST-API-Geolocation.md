@@ -26,7 +26,7 @@ None.
 	
 #### HTTP Response Body
 
-A [WhoisResource](WHOIS REST API WhoisResources) containing locator URIs to matching objects.
+A [WhoisResource](WHOIS-REST-API-WhoisResources) containing locator URIs to matching objects.
 
 For non-200 OK responses, the response body will be in plaintext.
 
