@@ -26,12 +26,12 @@ HTTPS is mandatory.
 |dry-run|Optional. Perform validation but don't perform the update. |
 
 #### HTTP Request Body
-A [WhoisResource](WHOIS REST API WhoisResources) containing the new version of the specified objects.
+A [WhoisResource](WHOIS-REST-API-WhoisResources) containing the new version of the specified objects.
 
 For more details on how an object is composed, please refer to the RIPE Database Update Reference Manual in the Database document library: http://www.ripe.net/data-tools/support/documentation
 
 #### HTTP Response Body
-A [WhoisResource](WHOIS REST API WhoisResources) containing either the newly created, unfiltered object or the error message in case of a bad/unauthorized request.
+A [WhoisResource](WHOIS-REST-API-WhoisResources) containing either the newly created, unfiltered object or the error message in case of a bad/unauthorized request.
 
 
 #### HTTP Status Codes
