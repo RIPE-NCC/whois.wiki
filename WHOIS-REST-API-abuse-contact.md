@@ -23,8 +23,7 @@ None.
 	
 #### HTTP Response Body
 
-An [WHOIS-REST-API-AbuseResources](WHOIS REST API AbuseResources) containing locator URIs to matching objects.
-
+An [AbuseResources](WHOIS-REST-API-AbuseResources) containing locator URIs to matching objects.
 
 #### HTTP Status Codes
 |code|description|
@@ -47,7 +46,7 @@ Example XML response:
     <parameters>
         <primary-key value="AS3333"/>
     </parameters>
-    <abuse-contacts email="abuse@ripe.net"/>
+    <abuse-contacts key="AA1-RIPE" email="abuse@ripe.net"/>
     <terms-and-conditions xlink:type="locator" xlink:href="http://www.ripe.net/db/support/db-terms-conditions.pdf"/>
 </abuse-resources>
 ```
@@ -66,6 +65,7 @@ Example JSON response:
     }
   },
   "abuse-contacts" : {
+    "key": "AS1-RIPE",
     "email" : "abuse@ripe.net"
   },
   "terms-and-conditions" : {
