@@ -31,7 +31,7 @@ Additional resources:
 |unformatted|Return the resource in its original formatting (including spaces, end-of-lines) .|
 
 #### HTTP Response Body
-A [WhoisResource](WHOIS REST API WhoisResources) containing the object, which is filtered by default.
+A [WhoisResource](WHOIS-REST-API-WhoisResources) containing the object, which is filtered by default.
 
 
 #### HTTP status Codes
