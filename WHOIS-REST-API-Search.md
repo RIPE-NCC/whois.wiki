@@ -27,6 +27,12 @@ None.
 | `exclude-tag`          | Optional. Only show RPSL objects that do not have given tags. Can be multiple.|
 | `type-filter`          | Optional. If specified the results will be filtered by object-type, multiple type-filters can be specified.|
 | `flags`                | Optional query-flags. Use separate flags parameters for each option (see examples)|
+|`unformatted`           | Don't reformat RPSL objects, preserve all spaces, tabs and newlines in attribute values. |
+|`managed-attributes`    | Flag which RPSL attributes are managed by the RIPE NCC. |
+|`resource-holder`       | Include the resource holder Organisation (id and name). |
+|`abuse-contact`         | Include the Abuse contact email address of the resource, if applicable. |
+|`limit`                 | Maximum number of RPSL objects to return in the response. |
+|`offset`                | Return RPSL objects from a specified offset. This allows for paging. |
 
 #### HTTP Response Body
 
