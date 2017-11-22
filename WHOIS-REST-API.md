@@ -2,19 +2,19 @@
 
 Welcome to the RIPE Database REST API documentation.
 
-For more information about the REST paradigm, see http://en.wikipedia.org/wiki/Representational_state_transfer.
+For more information about the REST paradigm, see https://en.wikipedia.org/wiki/Representational_state_transfer.
 
 If you used the old (beta) API, consider reading the [migration guide for old API users](WHOIS REST API Migration Guide).
 
-All the services are accessible via HTTPS, and HTTP may only be used for lookups.
+All the services are accessible via HTTPS.
 
-Use of the Whois REST API is governed by the RIPE Database [terms and conditions](http://www.ripe.net/db/support/db-terms-conditions.pdf).
+Use of the Whois REST API is governed by the RIPE Database [terms and conditions](https://www.ripe.net/db/support/db-terms-conditions.pdf).
 
 ### RESTful URI format
 
 Each object in the RIPE Database has a unique locator URI, in the following format:
 
-`http://rest.db.ripe.net/{source}/{objecttype}/{key}`
+`https://rest.db.ripe.net/{source}/{objecttype}/{key}`
 
 Supported methods:
 
@@ -79,11 +79,11 @@ Please take into account the following points to avoid unexpected encoding behav
 
 The RIPE database is available via the URL:
 
-`http://rest.db.ripe.net/ripe`
+`https://rest.db.ripe.net/ripe`
 
 The TEST database is available via the URL:
 
-`http://rest-test.db.ripe.net/test`
+`https://rest-test.db.ripe.net/test`
 
 ### Data Model
 
