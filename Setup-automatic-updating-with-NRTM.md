@@ -69,8 +69,10 @@ There is no support in the NRTM protocol for polling, so a client or server may 
   * Ref: http://tldp.org/HOWTO/TCP-Keepalive-HOWTO/overview.html
 
 * OSX 
-  * set TCP_KEEPALIVE socket option.
+  * set SO_KEEPALIVE socket option.
   * System-wide default is 2 hours. Read the current value in ms using: /usr/sbin/sysctl net.inet.tcp.keepidle
+  * The defaults can be changed on a per-socket basis
+     * TCP_KEEPALIVE
   * Ref: https://developer.apple.com/library/mac/documentation/Darwin/Reference/ManPages/man4/tcp.4.html
 
 * Windows
