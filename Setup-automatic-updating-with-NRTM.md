@@ -59,9 +59,14 @@ select max(serial_id) from WHOIS_MIRROR_RIPE_GRS.serials
 There is no support in the NRTM protocol for polling, so a client or server may not detect a socket disconnection for some time. Clients should set the TCP socket option SO_KEEPALIVE to enable the standard TCP keepalive mechanism. Clients should also set the keepalive interval option on every connection, as the system-wide default is very long. This option is platform-specific.
 
 * Linux
-  * set TCP_KEEPINTVL socket option.
+  * set SO_KEEPALIVE socket option.
   * System-wide default is 2 hours. Read the current value in seconds using: cat /proc/sys/net/ipv4/tcp_keepalive_time
+  * The defaults can be changed on a per-socket basis
+     * TCP_KEEPIDLE (the time to wait on an idle connection, before sending a keepalive probe).
+     * TCP_KEEPINTVL (the time in seconds, between keepalive probes).
+     * TCP_KEEPCNT (the maximum amount of probes to send, before dropping the connection).
   * Ref: http://www.manpages.info/linux/tcp.7.html
+  * Ref: http://tldp.org/HOWTO/TCP-Keepalive-HOWTO/overview.html
 
 * OSX 
   * set TCP_KEEPALIVE socket option.
