@@ -22,7 +22,7 @@ In this section we show how to make a standard setup of whois once you compiled 
 * Adjust the configuration variables at the beginning of `whois.init` script as necessary (e.g. user, jmx port, memory usage, JVM path, etc...)
 * Adjust `properties` to match your setup (e.g. JDBC URLs, port numbers, etc...)
    * for the example below we use port.query=1043 and port.api=1080
-   * Create the databases WHOIS_LOCAL, MAILUPDATES_LOCAL, dnscheck_local, ACL_LOCAL, INTERNALS_LOCAL.
+* Create the databases WHOIS_LOCAL, MAILUPDATES_LOCAL, dnscheck_local, ACL_LOCAL, INTERNALS_LOCAL.
 
    For example:
    ```
@@ -30,7 +30,7 @@ In this section we show how to make a standard setup of whois once you compiled 
    create database WHOIS_LOCAL;
    ```
    <i>Explanation: Firstly connect to mysql server with `mysql` command and then create database one by one with `create database DATABASE_NAME` command</i>
-   * For each of the above databases, run the _schema.sql scripts found in ./whois/whois-commons/src/main/resources/.
+* For each of the above databases, run the _schema.sql scripts found in ./whois/whois-commons/src/main/resources/.
 
    For example:
    ```
@@ -38,7 +38,8 @@ In this section we show how to make a standard setup of whois once you compiled 
    source ./whois-commons/src/main/resources/whois_schema.sql
    ```
    <i>Explanation: Select database with command `use DATABASE_NAME` to be able to run schema on it with command `source PATH_TO_SCHEMA`</i>
-
+* Also run the _data.sql scripts found in ./whois/whois-commons/src/main/resources/.
+   * For example: whois_data.sql, internals_data.sql.
 * Start whois by executing `./whois.init start`
    * If the test query for `193.0.0.1` does not result in an inetnum returned, the init script will return a failure. If your database is empty for example, this is normal. You might want to adjust the test whois query to match your needs.
    * Ignore exceptions in the log starting with [DatabaseVersionCheck] Error checking datasource...  
