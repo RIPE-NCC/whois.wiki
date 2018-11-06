@@ -38,8 +38,14 @@ In this section we show how to make a standard setup of whois once you compiled 
    source ./whois-commons/src/main/resources/whois_schema.sql
    ```
    <i>Explanation: Select database with command `use DATABASE_NAME` to be able to run schema on it with command `source PATH_TO_SCHEMA`</i>
-* Also run the _data.sql scripts found in ./whois/whois-commons/src/main/resources/.
-   * For example: whois_data.sql, internals_data.sql.
+* Also run the matching _data.sql scripts found in ./whois/whois-commons/src/main/resources/.
+   For example: 
+   ```
+   use WHOIS_LOCAL;
+   source ./whois-commons/src/main/resources/whois_data.sql
+   use INTERNALS_LOCAL;
+   source ./whois-commons/src/main/resources/internals_data.sql
+   ```
 * Start whois by executing `./whois.init start`
    * If the test query for `193.0.0.1` does not result in an inetnum returned, the init script will return a failure. If your database is empty for example, this is normal. You might want to adjust the test whois query to match your needs.
    * Ignore exceptions in the log starting with [DatabaseVersionCheck] Error checking datasource...  
