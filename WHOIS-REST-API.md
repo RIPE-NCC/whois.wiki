@@ -35,9 +35,11 @@ Supported methods:
 
 All services support the standard HTTP/1.1 content negotiation method.
 
-The client should specify the desired response format using the `Accept:` header in the HTTP request. If unspecified, the response defaults to XML. The HTTP response will include a `Content-Type:` header, and the response body will be encoded in the requested format.
+The client should specify the desired response format using the `Accept:` header in the HTTP request. If unspecified, the response defaults to XML. 
 
-The possible values that you can specify for the Accept header are:
+The HTTP request must include a `Content-Type:` header for POST, PUT and DELETE. The HTTP response will include a `Content-Type:` header, and the response body will be encoded in the requested format.
+
+The possible values that you can specify for the Accept/Content-Type header are:
 
 * `application/xml` for XML
 * `application/json` for JSON
@@ -55,7 +57,9 @@ HTTP Status Code | Cause
 Bad Request (400) | The service is unable to understand and process the request.
 Forbidden (403) | Query limit exceeded.
 Not Found (404) | No results were found (on a search request), or object specified in URI does not exist.
+Method not Allowed (405) | Invalid resource specified (e.g. trailing slash).
 Conflict (409) | Integrity constraint was violated (e.g. when creating, object already exists).
+Unsupported Media Type (415) | Unsupported/missing value for Accept/Content-Type header.
 Internal Server Error (500) | The server encountered an unexpected condition which prevented it from fulfilling the request.
 
 ### Error Response
