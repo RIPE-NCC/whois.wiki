@@ -16,6 +16,14 @@ Each object in the RIPE Database has a unique locator URI, in the following form
 
 `https://rest.db.ripe.net/{source}/{objecttype}/{key}`
 
+Where:
+* `Source` is the database source (e.g. RIPE).
+* `Objecttype` is the object type (e.g. inetnum)
+* `Key` is the primary key(s)
+** Normally a single attribute value, but can be a composite of two attributes.
+** Use the `nic-hdl` attribute value for person or role object types.
+** Combine the `route(6)` attribute value and `origin` attribute value for route or route6 object types (e.g. 193.0.22.0/23AS3333).
+
 Supported methods:
 
 * [POST](WHOIS-REST-API-Create): create
