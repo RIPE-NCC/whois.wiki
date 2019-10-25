@@ -22,7 +22,7 @@ Where:
 * `Key` is the primary key(s)
   * Normally key is a single attribute value.
   * Use the `nic-hdl` attribute value for person or role object types.
-  * Combine the `route(6)` attribute value and `origin` attribute value for route or route6 object types (e.g. 193.0.22.0/23AS3333).
+  * Combine the `route(6)` attribute value and `origin` attribute value for route or route6 object types (e.g. route 193.0.22.0/23AS3333).
 
 Supported methods:
 
