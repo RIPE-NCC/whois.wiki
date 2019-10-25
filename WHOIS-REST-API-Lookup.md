@@ -40,6 +40,7 @@ A [WhoisResource](WHOIS-REST-API-WhoisResources) containing the object, which is
 |200|Object found for the specified key|
 |400|Bad request|
 |404|The query didn't return any valid object|
+|429|Access denied due to excessive querying for personal data|
 
 #### Examples
 
