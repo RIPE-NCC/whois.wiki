@@ -6,7 +6,7 @@ There are two ways to set up a mirror of the RIPE database.
 
 2. Using [[Bootstrap and NRTM|Setup a RIPE-GRS mirror using Bootstrap and NRTM]]. 
   
-  With this method the mirror database gets updated in near real time. You must be a RIPE member, and to sign an NRTM Mirroring agreement. (http://www.ripe.net/data-tools/db/nrtm-mirroring).
+  With this method the mirror database gets updated in near real time.
 
 A server with 16GB RAM, 8 GB swap, and 160GB disk space is recommended for mirroring.
 
