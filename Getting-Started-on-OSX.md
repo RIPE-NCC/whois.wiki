@@ -53,7 +53,7 @@ Maven needs more memory by default to complete the build.
 PS1='\u@local:\w$(__git_ps1 " (%s)")\$ '
 ````
 
-## MariaDB 5.5
+## MariaDB 10.2
 
 ### Installation
 
