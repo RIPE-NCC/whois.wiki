@@ -17,7 +17,7 @@ Java can be installed on OS X on one of the 3 offered ways
 * Run `port install java`
 
 #### Manually
-* Download and install manually Oracle JDK 1.8 from http://www.oracle.com/technetwork/java/index.html
+* Download and manually install OpenJDK 8 from https://adoptopenjdk.net
 
 Make sure after installation that running 'java -version' reports Java 1.8.
 
