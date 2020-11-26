@@ -19,6 +19,7 @@ In this section we show how to make a standard setup of whois once you compiled 
 * Copy `whois-db/target/whois-db-<version>.jar` to whois root directory and rename to `whois.jar`
 * Copy the files `tools/hazelcast.xml`, `tools/log4j2.xml`, `tools/logrotate.conf`, `tools/whois.init` from the repo to the whois root directory
 * Copy `whois-commons/src/main/resources/whois.properties` from the repo to whois root directory and rename to `properties`
+* Copy downloaded `jmxterm` jar to the Whois root directory.
 * Adjust the configuration variables at the beginning of `whois.init` script as necessary (e.g. user, jmx port, memory usage, JVM path, etc...)
 * Adjust `properties` to match your setup (e.g. JDBC URLs, port numbers, etc...)
    * for the example below we use port.query=1043 and port.api=1080
