@@ -1,5 +1,15 @@
 In this section we show how to make a standard setup of whois once you compiled the shaded `whois.jar`.
 
+## Prerequisite 
+
+Ensure `/export` directory has been created. 
+  - Note on MacOS, Catalina introduced read-only root. Hence creating `export` is not straightforward. See this [post](https://derflounder.wordpress.com/2020/01/18/creating-root-level-directories-and-symbolic-links-on-macos-catalina/), on how to go about doing this. 
+
+Ensure MariaDB and the needed databases are created and populated
+  - See [Getting Started on OSX](https://github.com/RIPE-NCC/whois/wiki/Getting-Started-on-OSX) for installation information.
+  - See [Configure MariaDB](https://github.com/RIPE-NCC/whois/wiki/Configure-MariaDB) for instructions how to create and grant user permission.
+  - See [Installation instructions](https://github.com/RIPE-NCC/whois/wiki/Installation-instructions) for instructions on how to create and populate needed databases.
+
 ## Requirements
 
 * A server with 8GB RAM, 8GB swap, and 120GB disk space is recommended to run Whois.
