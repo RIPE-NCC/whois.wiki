@@ -62,6 +62,7 @@ Also ensure database username and password matches what you have locally. (Norma
 -Dhazelcast.config=./tools/hazelcast.xml
 -Dlog4j.configurationFile=file:./tools/log4j2.xml
 ```
+- Run `mvn clean install -Prelease` to ensure property variables set in `version.properties` is available.
 - Start whois by running the Main class `net.ripe.db.whois.db.WhoisServer`
 
 ### Importing multiple maven sub-projects under one project
