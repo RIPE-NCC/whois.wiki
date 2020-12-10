@@ -38,6 +38,32 @@ If there are compilation errors, make sure to perform a maven build first, since
 mvn clean install
 ````
 
+### Running whois from within Intellij
+
+- Ensure MariaDB and the needed databases are created and populated
+  - See [Getting Started on OSX](https://github.com/RIPE-NCC/whois/wiki/Getting-Started-on-OSX) for installation information.
+  - See [Configure MariaDB](https://github.com/RIPE-NCC/whois/wiki/Configure-MariaDB) for instructions how to create and grant user permission.
+  - See [Installation instructions](https://github.com/RIPE-NCC/whois/wiki/Installation-instructions) for instructions on how to create and populate needed databases.
+- Ensure `whois/tools` directory is populated with the following files.
+  - hazelcast.xml
+  - log4j2.xml
+- Ensure a local property is available in `tools` directory. Copy `whois/whois-commons/src/main/resources/whois.properties` into `whois/tools` directory and ensure the following properties are updated to allow running locally, for example have the following:
+```
+port.query=1043
+port.api=1080
+port.nrtm=1081
+```
+Also ensure database username and password matches what you have locally. (Normally this should be `dbint` with no password)
+
+- In `Run/Debug configuration` Set VM options to:
+
+```
+-Dwhois.config=./tools/whois-local.properties
+-Dhazelcast.config=./tools/hazelcast.xml
+-Dlog4j.configurationFile=file:./tools/log4j2.xml
+```
+- Start whois by running the Main class `net.ripe.db.whois.db.WhoisServer`
+
 ### Importing multiple maven sub-projects under one project
 Unlike other IDEs, in IntelliJ you can have only one project. However, you can import multiple projects as modules. If you want to import the whois project with its modules and also another maven project, e.g. whois-related follow the steps:   
 * From the terminal use mvn clean install to build both projects.
