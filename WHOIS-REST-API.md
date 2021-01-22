@@ -37,6 +37,7 @@ Supported methods:
 * [metadata](WHOIS-REST-API-metadata)
 * [geolocation](WHOIS-REST-API-geolocation)
 * [abuse contact](WHOIS-REST-API-abuse-contact)
+* [versions](WHOIS-REST-API-Versions)
 
 
 ### Content Negotiation
