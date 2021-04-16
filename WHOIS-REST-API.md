@@ -104,9 +104,13 @@ See [Whois Resources](WHOIS-REST-API-WhoisResources).
 
 ### Authentication
 
-Currently only passwords are supported to authenticate updates, using the 'password' query parameter. Multiple passwords can be supplied in the same request.
+Currently *only* passwords are supported to authenticate REST API updates, using the 'password' query parameter. Multiple passwords can be supplied in the same request.
 
-The authentication model is explained in the Whois Update Reference manual: https://www.ripe.net/manage-ips-and-asns/db/support/documentation/update-ref-manual#section-54
+The authentication model is explained in the Whois Update Reference manual: 
+https://www.ripe.net/manage-ips-and-asns/db/support/documentation/update-ref-manual#section-54
+
+See also the explanation in "Protecting Your Data in the RIPE Database":
+https://www.ripe.net/manage-ips-and-asns/db/support/security/protecting-data
 
 ### Update latency
 
