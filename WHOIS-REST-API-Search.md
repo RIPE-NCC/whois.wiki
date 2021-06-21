@@ -52,11 +52,11 @@ Note that search response can be enormous. Hence, it is streamed on the server s
 
 * Valid inverse lookup query on an org value, filtering by inetnum:
 ```
-http://rest.db.ripe.net/search?inverse-attribute=org&type-filter=inetnum&source=ripe&query-string=ORG-NCC1-RIPE
+http://rest.db.ripe.net/search?inverse-attribute=org&type-filter=inetnum&source=ripe&query-string=ORG-RIEN1-RIPE
 ```
 * Search for objects of type organisation on the same query-string and specifying a preference for non recursion:
 ```
-http://rest.db.ripe.net/search?inverse-attribute=org&flags=no-referenced&type-filter=inetnum&source=ripe&query-string=ORG-NCC1-RIPE
+http://rest.db.ripe.net/search?inverse-attribute=org&flags=no-referenced&type-filter=inetnum&source=ripe&query-string=ORG-RIEN1-RIPE
 ```
 * A search on multiple sources:
 ```
